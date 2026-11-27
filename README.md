@@ -22,3 +22,7 @@ Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then
 - No Wikipedia articles used as historical sources. Wikimedia Commons is used only for public-domain artwork records. Grokipedia remains a preferred tertiary reference when independently accessible; primary texts and scholarship take priority.
 
 The adult edition has mature historical themes, but no intentionally graphic imagery. Dates, locations and reconstructed interpretations carry caveats. This is a sourced editorial draft, not an independently peer-reviewed publication.
+
+## Webtoon composition
+
+The [Clip Studio vertical scrolling guide](https://www.clipstudio.net/how-to-draw/archives/157055) informs the adult edition's mobile composition. Each chapter has an editable `direction` object in `en.json`: palette (`tone`), lead illustration, per-scene illustration choices (`shots`), and slower or quicker spacing (`pauses`, `quick`). Text is segmented into short sentence groups at render time; the complete narrative remains in the locale file. Mature and toddler modes are separate. For future production art, compose chapters on a continuous tall canvas, export text-free responsive image segments, and retain accessible HTML text for localization. Review the compositions at phone viewport sizes before finalizing new illustrations. The symbolic art is still placeholder artwork.

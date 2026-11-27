@@ -40,6 +40,17 @@ class ContentTests(unittest.TestCase):
         self.assertIn("function characterPortrait(p)", template)
         self.assertIn("function bioDetails(p)", template)
 
+    def test_storyboard_direction(self):
+        locale = json.loads((ROOT / "en.json").read_text())
+        for chapter in locale["chapters"]:
+            d = chapter["direction"]
+            self.assertIn(d["tone"], {"ember", "bronze", "stone", "crimson", "night", "earth", "gold"})
+            self.assertTrue(d["lead"])
+            self.assertTrue(d["shots"])
+            for i in list(map(int, d["shots"])) + d["pauses"] + d["quick"]:
+                self.assertLess(i, len(chapter["panels"]))
+                self.assertGreaterEqual(i, 0)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
