@@ -64,3 +64,7 @@ Eight further illustrations are catalogued and assigned to the Jerusalem Divided
 ### Batch 04 and artwork transfer
 
 Eight new persecution and early-resistance panels are committed alongside their placements. A private Google Drive staging folder was used to transfer encoded WebP bytes from the image workspace to the GitHub connector. Each Git blob SHA was checked against the locally computed hash before committing. No public sharing, credentials in files, or manual artwork upload is required.
+
+### Batch 05 and editorial pass 03
+
+Eight new panoramic panels (16 responsive assets) are committed. The Emmaus, Beth Zur and Temple dedication chapters have been edited, bringing the total to 98 revised scenes. See `docs/editorial-pass-03.md` and the art bible.

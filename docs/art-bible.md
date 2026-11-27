@@ -95,3 +95,16 @@ Eight 480 × 320 landscape panels, prepared for upload. No text is baked into th
 - `community-support-480.webp`: Imagined Judean households preparing food and supporting their community.
 
 Eight 480 × 318 panels, uploaded automatically. All Git blob hashes were verified against the local WebP bytes. No manual user upload is required.
+
+## Batch 05 — prayer, victory and dedication
+
+- `mizpah-prayer`: Imagined assembly at Mizpah with people praying outdoors and a sacred scroll.
+- `emmaus-aftermath`: Imagined aftermath of Emmaus, with weary men resting near tents.
+- `bethzur-fortress`: Imagined fortified hilltop settlement in the Judean highlands, not a reconstruction of Beth Zur.
+- `royal-succession`: Imagined young Seleucid ruler and older royal official consulting a scroll.
+- `sanctuary-recovery`: Imagined damaged sanctuary with displaced vessels and broken stone.
+- `altar-stones`: Close-up of hands working with limestone blocks during the imagined restoration.
+- `dedication-celebration`: Imagined worshippers celebrating the restored Temple with branches, a horn and sacred light.
+- `household-lamps`: Symbolic later Jewish household gathered by oil lamps, not a model of the ritual arrangement.
+
+Eight panoramic panels, each in 480px and 760px WebP. All 16 blobs verified against the local Git SHA before committing. The final household illustration is symbolic; its lamp arrangement is not instructional. The fortress and sanctuary are imagined, not archaeological reconstructions.
