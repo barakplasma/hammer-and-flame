@@ -60,3 +60,7 @@ Original-language quotations and inline character cards are queued in DOM order,
 ### Artwork batch 03 and editorial pass 01
 
 Eight further illustrations are catalogued and assigned to the Jerusalem Divided and The Tyrant chapters. Upload the batch 03 WebP files to `assets/art/` to activate them. See [editorial pass 01](docs/editorial-pass-01.md) for the first 29 rewritten scenes. The current art is imaginative, not a reconstruction; the Egypt encounter image uses symbolic scenery.
+
+### Batch 04 and artwork transfer
+
+Eight new persecution and early-resistance panels are committed alongside their placements. A private Google Drive staging folder was used to transfer encoded WebP bytes from the image workspace to the GitHub connector. Each Git blob SHA was checked against the locally computed hash before committing. No public sharing, credentials in files, or manual artwork upload is required.

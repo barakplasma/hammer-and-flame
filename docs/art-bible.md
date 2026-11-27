@@ -82,3 +82,16 @@ Single-size landscape panels are intentionally not upscaled. Assets are uploaded
 - `protecting-scroll-480.webp`: Imagined Judean family carefully wrapping a sacred scroll by lamplight. An illustrative family, not a documented individual household; scroll fittings are speculative.
 
 Eight 480 × 320 landscape panels, prepared for upload. No text is baked into the images. Onias, Jason and Menelaus also use their scene images in character cards until dedicated portraits are available.
+
+## Batch 04 — persecution and early resistance
+
+- `eleazar-scribe-480.webp`: Imagined elderly Jewish scholar sitting beside scrolls in subdued light.
+- `mother-seven-sons-480.webp`: Imagined mother surrounded by her seven sons, together in dignity.
+- `modiin-refusal-480.webp`: Imagined Mattathias refusing a royal representative before the villagers.
+- `judean-refugees-480.webp`: Imagined Judean families leaving their homes and walking through the hills.
+- `five-brothers-480.webp`: Imagined group portrait of the five sons of Mattathias.
+- `mattathias-testament-480.webp`: Imagined elderly Mattathias speaking with his sons in his final days.
+- `judah-leadership-480.webp`: Imagined Judah addressing a gathering of Judeans beneath a tree.
+- `community-support-480.webp`: Imagined Judean households preparing food and supporting their community.
+
+Eight 480 × 318 panels, uploaded automatically. All Git blob hashes were verified against the local WebP bytes. No manual user upload is required.

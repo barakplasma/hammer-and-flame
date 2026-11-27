@@ -477,7 +477,11 @@
           9
         ],
         "quick": [],
-        "lead": "dusk"
+        "lead": "dusk",
+        "rasterShots": {
+          "0": "eleazar-scribe",
+          "1": "mother-seven-sons"
+        }
       }
     },
     {
@@ -569,6 +573,7 @@
           "0": "hills",
           "2": "road",
           "4": "shield",
+          "5": "shield",
           "7": "camp"
         },
         "pauses": [
@@ -583,7 +588,10 @@
         "lead": "hills",
         "leadRaster": "mattathias",
         "rasterShots": {
-          "0": "hills"
+          "0": "modiin-refusal",
+          "4": "mattathias-testament",
+          "5": "five-brothers",
+          "7": "judean-refugees"
         }
       }
     },
@@ -669,7 +677,8 @@
           "0": "shield",
           "1": "road",
           "2": "hills",
-          "6": "camp"
+          "6": "camp",
+          "9": "camp"
         },
         "pauses": [
           0,
@@ -684,7 +693,9 @@
         "lead": "shield",
         "leadRaster": "judah",
         "rasterShots": {
-          "2": "hills"
+          "0": "judah-leadership",
+          "2": "hills",
+          "9": "community-support"
         }
       }
     },
