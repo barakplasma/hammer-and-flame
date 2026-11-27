@@ -1402,7 +1402,9 @@
         "lead": "road",
         "leadRaster": "jonathan",
         "rasterShots": {
-          "0": "jonathan"
+          "0": "jonathan-council",
+          "1": "jonathan-diplomacy",
+          "8": "jonathan-priest"
         }
       }
     },
@@ -1487,7 +1489,9 @@
           "0": "coin",
           "1": "fort",
           "4": "crown",
-          "7": "city"
+          "6": "crown",
+          "7": "city",
+          "8": "temple"
         },
         "pauses": [
           0,
@@ -1500,7 +1504,11 @@
         "lead": "coin",
         "leadRaster": "simon",
         "rasterShots": {
-          "7": "jerusalem"
+          "0": "simon-government",
+          "1": "acra-celebration",
+          "6": "hasmonean-legacy",
+          "7": "jerusalem",
+          "8": "simon-assembly"
         }
       }
     },
@@ -1566,7 +1574,7 @@
           "0": "dusk",
           "2": "flame",
           "4": "candles",
-          "6": "temple"
+          "6": "candles"
         },
         "pauses": [
           0,
@@ -1574,7 +1582,10 @@
           7
         ],
         "quick": [],
-        "lead": "flame"
+        "lead": "flame",
+        "rasterShots": {
+          "6": "generations-of-light"
+        }
       }
     }
   ],

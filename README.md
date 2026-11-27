@@ -76,3 +76,7 @@ Eight additional illustrations cover the renewed imperial expedition, negotiatio
 ### Editorial pass complete
 
 The first developmental edit now covers all 16 chapters and 156 narrative scenes. See [the final editorial pass](docs/editorial-pass-05.md). A dedicated source/chronology audit and copyedit remain separate tasks.
+
+### Batch 07
+
+Eight further illustrations cover Jonathan, Simon and the epilogue, bringing the catalog to 57 images. All 16 chapters now have generated art and the first narrative edit is complete.

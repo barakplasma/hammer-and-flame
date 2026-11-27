@@ -121,3 +121,16 @@ Eight panoramic panels, each in 480px and 760px WebP. All 16 blobs verified agai
 - `modiin-mourning`: Imagined mourners beside the family tomb in Modi'in after Judah's death.
 
 Eight wide panels in 480px and 760px WebP, with 16 verified Git blob hashes. The vision is explicitly a depiction of a dream in Second Maccabees, not an eyewitness event. Faces, clothing, architecture and negotiations are interpretive. No manual upload.
+
+## Batch 07 — independence and enduring memory
+
+- `jonathan-council`: Imagined Jonathan meeting elders in the Judean hills.
+- `jonathan-diplomacy`: Imagined exchange of a sealed document between Jonathan and a Hellenistic ruler.
+- `jonathan-priest`: Imagined Jonathan wearing priestly garments before the sanctuary.
+- `simon-government`: Imagined Simon and scribes reviewing documents.
+- `acra-celebration`: Imagined celebration with music and branches near a Jerusalem fortress.
+- `simon-assembly`: Imagined public assembly hearing a decree affirming Simon's leadership.
+- `hasmonean-legacy`: Symbolic arrangement of scrolls, imagined coins and a royal diadem; not genuine artifacts.
+- `generations-of-light`: Symbolic multigenerational Jewish family celebrating Hanukkah by lamplight.
+
+Eight panoramic illustrations in 480px and 760px WebP. All sixteen Git blob hashes verified. The coins, diadem, architecture and ritual arrangements are imaginative and not evidence of historic artifacts or correct ritual practice.
