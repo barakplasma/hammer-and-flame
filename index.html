@@ -117,7 +117,7 @@ function historicalPlate(id,portrait=false){const a=historicalPlates[id];if(!a)r
 document.addEventListener('error',e=>{if(e.target.matches?.('.historical-plate img')){const p=e.target.parentElement;e.target.remove();const fallback=document.createElement('div');fallback.className='plate-fallback';fallback.textContent='Artwork unavailable offline. The credited original is linked below.';p.prepend(fallback)}},true);
 function side(p){return p[3]==='Maccabim'||p[3]==='Hasmonean'||p[3]==='Jewish faithful'?'rebel':p[3].startsWith('Seleucid')?'empire':'other'}
 function bioDetails(p){let d=p[10];return d?`<section class="bio-details"><h3>Life and career</h3><p>${languageMarkup(d[0])}</p><h3>Historical significance</h3><p>${languageMarkup(d[1])}</p><h3>What remains uncertain</h3><p>${languageMarkup(d[2])}</p><p>${link(d[3])}</p></section>`:''}
-function card(p){return `<button class="char" data-person="${p[0]}" data-side="${side(p)}"><div class="card-top"><span>${side(p)==='rebel'?'✦':side(p)==='empire'?'♜':'◆'}</span><span>HISTORICAL FIGURE</span></div><h3>${languageMarkup(p[1])}</h3>${portraitArt(p)}<div class="native" lang="${nativeLanguage(p[2])}" dir="auto">${esc(p[2])}</div><div class="tag">${esc(p[3])} · ${esc(p[5])}</div><p>${languageMarkup(p[6])}</p><div class="read">${esc(p[4])} · Read biography →</div></button>`}
+function card(p){return `<button class="char" data-person="${p[0]}" data-side="${side(p)}"><div class="card-top"><span>${side(p)==='rebel'?'✦':side(p)==='empire'?'♜':'◆'}</span><span>HISTORICAL FIGURE</span></div><h3>${languageMarkup(p[1])}</h3>${portraitArt(p)}<div class="native" lang="${nativeLanguage(p[2])}" dir="auto">${esc(p[2])}</div><div class="tag">${esc(p[3])} · ${esc(p[5])}</div><p>${languageMarkup(p[6])}</p><div class="read"><span class="card-dates">${esc(p[4])}</span> · Read biography →</div></button>`}
 const nativeLanguage=text=>/[\u0590-\u05ff]/u.test(text)?"he":/[\u0370-\u03ff\u1f00-\u1fff]/u.test(text)?"grc":"la";
 const byPerson=id=>people.find(p=>p[0]===id);const byBattle=id=>battles.find(b=>b[0]===id);const WPM=180;const words=ch=>ch.panels.reduce((n,p)=>n+p[1].trim().split(/\s+/).length,0);const chapterMinutes=ch=>Math.max(1,Math.round(words(ch)/WPM));const totalMinutes=()=>Math.round(locale.chapters.reduce((n,ch)=>n+words(ch),0)/WPM);
 const toc=()=>`<nav class="toc" aria-label="Table of contents">${locale.chapters.map((ch,i)=>`<a href="#${ch.id}" data-chapter="${ch.id}"><span class="index">${String(i).padStart(2,'0')}</span><strong>${languageMarkup(ch.title)}</strong><span>${languageMarkup(ch.date)} · ${chapterMinutes(ch)} min</span></a>`).join('')}</nav>`;
@@ -213,7 +213,18 @@ function speechStart(items,blockIndex,offset){
  const item=items[index];
  return {index,offset:item.blockIndex===blockIndex&&!item.native?Math.max(0,offset-item.sourceStart):0};
 }
-function expandSpeechQueue(items,prefs){return items.flatMap(item=>speechParts(item.text,prefs).map(part=>({...item,...part})))}
+// Original-language blocks are not transliterations: preserve every character and
+// request their declared language, regardless of the optional glossary setting.
+function blockSpeechParts(item,prefs){
+ const lang=item.lang||'en';
+ if(languagePrefix(lang)==='en')return speechParts(item.text,prefs);
+ const voices=prefs.voices||[];
+ const exact=pickSpeechVoice(lang,voices);
+ const modernGreek=languagePrefix(lang)==='grc'?pickSpeechVoice('el-GR',voices):undefined;
+ const voice=exact||modernGreek;
+ return [{text:item.text,lang:voice?.lang||lang,voiceURI:voice?.voiceURI,sourceStart:0,sourceEnd:item.text.length,native:false,originalLanguage:true}];
+}
+function expandSpeechQueue(items,prefs){return items.flatMap(item=>blockSpeechParts(item,prefs).map(part=>({...item,...part})))}
 function makeUtterance(item,text,rate=1){
  const u=new SpeechSynthesisUtterance(text);
  const voice=getSpeechVoices().find(v=>v.voiceURI===item.voiceURI)||pickSpeechVoice(item.lang||'en-US',getSpeechVoices());
@@ -251,14 +262,20 @@ function clearNarrationMark(){
  audio.marked=null;
 }
 function audioReset(){
- audio.token++;audio.phase='idle';audio.utterance=null;audio.items=[];audio.index=0;audio.offset=0;
+ audio.token++;audio.phase='idle';audio.utterance=null;audio.items=[];audio.index=0;audio.offset=0;audio.languageWarning=null;
  clearNarrationMark();
  if(canNarrate())window.speechSynthesis.cancel();
 }
 function narrationBlocks(){
- const selector=current==='summary'?'.summary-item > h2,.summary-item > p':'.chapter-head > h2,.chapter-head > .hook,.storyboard-scene > h3,.storyboard-scene > .scene-opening,.storyboard-scene .scroll-beat,.webtoon-chapter .quote > .translation';
+ const selector=current==='summary'?'.summary-item > h2,.summary-item > p':[
+  '.chapter-head > h2','.chapter-head > .hook','.storyboard-scene > h3',
+  '.storyboard-scene > .scene-opening','.storyboard-scene .scroll-beat',
+  '.profile-strip .char > h3','.profile-strip .char > .native',
+  '.profile-strip .char > .tag','.profile-strip .char > p','.profile-strip .char .card-dates',
+  '.webtoon-chapter .quote > .original','.webtoon-chapter .quote > .translation'
+ ].join(',');
  return [...main.querySelectorAll(selector)].filter(el=>el.textContent.trim()).map((el,blockIndex)=>({
-  el,blockIndex,text:el.textContent,label:el.closest('.chapter')?.querySelector('.chapter-head h2')?.textContent||el.closest('.summary-item')?.querySelector('h2')?.textContent||'Read aloud'
+  el,blockIndex,text:el.textContent,lang:el.lang||document.documentElement.lang||'en',label:el.closest('.chapter')?.querySelector('.chapter-head h2')?.textContent||el.closest('.summary-item')?.querySelector('h2')?.textContent||'Read aloud'
  }));
 }
 function audioQueue(mode){return narrationBlocks()}
@@ -290,12 +307,12 @@ function viewportSpeechStart(blocks){
   }
  }
  const {top,bottom,line}=viewportBounds();
- const visible=blocks.filter(b=>{const r=b.el.getBoundingClientRect();return r.bottom>top&&r.top<bottom});
+ const visible=blocks.filter(b=>{const r=b.el.getBoundingClientRect();const strip=b.el.closest('.cards');const clip=strip?.getBoundingClientRect();return r.bottom>top&&r.top<bottom&&r.right>0&&r.left<innerWidth&&(!clip||(r.right>clip.left&&r.left<clip.right))});
  let best=null;
  for(const block of visible){
   for(const word of wordSpans(block.text)){
    const rect=textRange(block.el,word.start,word.end)?.getBoundingClientRect();
-   if(!rect||rect.bottom<=top||rect.top>=bottom||!rect.width)continue;
+   if(!rect||rect.bottom<=top||rect.top>=bottom||rect.right<=0||rect.left>=innerWidth||!rect.width)continue;
    const distance=Math.abs((rect.top+rect.bottom)/2-line);
    // Prefer the first word on the closest line, in document order.
    if(!best||distance<best.distance-2)best={blockIndex:block.blockIndex,offset:word.start,distance};
@@ -308,6 +325,8 @@ function viewportSpeechStart(blocks){
 function followNarration(item,offset,exact=false){
  if(!item.el?.isConnected)return;
  clearNarrationMark();
+ const card=item.el.closest('.char'),strip=card?.closest('.cards');
+ if(strip){const c=card.getBoundingClientRect(),s=strip.getBoundingClientRect();if(c.left<s.left||c.right>s.right)strip.scrollBy({left:c.left-s.left,behavior:'instant'});}
  const word=sourceWord(item,offset);
  // Native-language replacement spans map back to the entire printed term.
  // Until boundary events arrive, highlight the block, not a guessed spoken word.
@@ -323,10 +342,10 @@ function followNarration(item,offset,exact=false){
 }
 function speakAudioItem(){
  if(audio.phase!=='playing')return;
- if(audio.index>=audio.items.length){audioReset();audioUI('Narration finished');return}
+ if(audio.index>=audio.items.length){const warning=audio.languageWarning;audioReset();audioUI(warning||'Narration finished');return}
  const item=audio.items[audio.index],base=Math.max(0,Math.min(audio.offset,item.text.length-1));
  const u=makeUtterance(item,item.text.slice(base));
- const token=++audio.token;audio.utterance=u;audioUI();
+ const token=++audio.token;audio.utterance=u;audioUI(audio.languageWarning);audio.languageWarning=null;
  u.onstart=()=>{if(token===audio.token)followNarration(item,base,item.native||wordSpans(item.text.slice(base)).length===1)};
  u.onboundary=e=>{
   if(token!==audio.token||!Number.isFinite(e.charIndex)||e.charIndex<0)return;
@@ -334,7 +353,16 @@ function speakAudioItem(){
   audio.offset=base+e.charIndex;followNarration(item,audio.offset,true);
  };
  u.onend=()=>{if(token!==audio.token||audio.phase!=='playing')return;audio.index++;audio.offset=0;speakAudioItem()};
- u.onerror=()=>{if(token!==audio.token)return;audioReset();audioUI('Narration interrupted · press Play to restart here')};
+ u.onerror=e=>{
+  if(token!==audio.token)return;
+  // A missing language voice must not prevent the English translation or the
+  // rest of the story from being heard. Report the unsupported segment.
+  if(item.originalLanguage&&['language-unavailable','voice-unavailable','synthesis-unavailable','synthesis-failed'].includes(e?.error)){
+   audio.languageWarning='Could not speak '+item.lang+'; continuing with the next passage';
+   audio.index++;audio.offset=0;speakAudioItem();return;
+  }
+  audioReset();audioUI('Narration interrupted · press Play to restart here');
+ };
  try{window.speechSynthesis.speak(u)}catch(e){u.onerror()}
 }
 function toggleAudio(){

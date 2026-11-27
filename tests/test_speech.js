@@ -32,3 +32,26 @@ assert.deepEqual(speechStart(mapped,0,13),{index:2,offset:1});
 assert.deepEqual(speechStart(mapped,1,5),{index:3,offset:5});
 assert.deepEqual(wordSpans('A Modi’in test.'),[{start:0,end:1},{start:2,end:9},{start:10,end:14}]);
 console.log('Word offsets, native-term mapping and mid-paragraph start passed');
+
+const hebrew='מָסַרְתָּ גִּבּוֹרִים בְּיַד חַלָּשִׁים';
+const greek='τέκνα, ἀνδρίζεσθε';
+const original=expandSpeechQueue([
+ {blockIndex:0,text:hebrew,lang:'he'},
+ {blockIndex:1,text:'You delivered the mighty.',lang:'en'},
+ {blockIndex:2,text:greek,lang:'grc'},
+ {blockIndex:3,text:'מַאי חֲנוּכָּה?',lang:'arc'}
+],{...prefs,native:false});
+assert.equal(original[0].text,hebrew);
+assert.equal(original[0].voiceURI,'he');
+assert.equal(original[0].native,false);
+assert.equal(original[0].originalLanguage,true);
+assert.equal(original[1].text,'You delivered the mighty.');
+assert.equal(original[2].text,greek);
+assert.equal(original[2].voiceURI,'el');
+assert.equal(original[3].lang,'arc');
+assert.deepEqual(sourceWord(original[0],0),{start:0,end:hebrew.indexOf(' ')});
+const missing=expandSpeechQueue([{text:hebrew,lang:'he'}],{voices:[],native:false});
+assert.equal(missing[0].lang,'he');
+assert.equal(missing[0].text,hebrew);
+assert.equal(missing[0].voiceURI,undefined);
+console.log('Original quotations retain their language and word offsets, even without installed voices');

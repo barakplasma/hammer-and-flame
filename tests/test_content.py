@@ -110,6 +110,11 @@ class ContentTests(unittest.TestCase):
         for marker in ("::highlight(narration-word)", "function viewportSpeechStart", "function textRange", "u.onboundary", "function sourceWord", "function speechStart", "Stop narration"):
             self.assertIn(marker, template)
 
+    def test_original_quotes_and_character_cards_are_narrated(self):
+        template = (ROOT / "index.template.html").read_text()
+        for marker in (".webtoon-chapter .quote > .original", ".webtoon-chapter .quote > .translation", ".profile-strip .char > h3", ".profile-strip .char > .native", ".profile-strip .char > .tag", ".profile-strip .char > p", ".profile-strip .char .card-dates", "lang:el.lang", "function blockSpeechParts", "item.originalLanguage"):
+            self.assertIn(marker, template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
