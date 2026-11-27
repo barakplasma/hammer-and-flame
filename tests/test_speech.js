@@ -2,7 +2,7 @@ const {readFileSync}=require('node:fs');
 const assert=require('node:assert/strict');
 const html=readFileSync('index.template.html','utf8');
 const source=html.slice(html.indexOf('const languageGlossary='),html.indexOf('const audio={'));
-const {languageParts,languageMarkup,speechParts,pickSpeechVoice,expandSpeechQueue}=new Function("const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));"+source+';return {languageParts,languageMarkup,speechParts,pickSpeechVoice,expandSpeechQueue};')();
+const {languageParts,languageMarkup,speechParts,pickSpeechVoice,expandSpeechQueue,wordSpans,sourceWord,speechStart}=new Function("const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));"+source+';return {languageParts,languageMarkup,speechParts,pickSpeechVoice,expandSpeechQueue,wordSpans,sourceWord,speechStart};')();
 const voices=[{lang:'en-US',voiceURI:'en'},{lang:'iw-IL',voiceURI:'he'},{lang:'el-GR',voiceURI:'el'}];
 const text="The Seleucids opposed the Maccabim in Modi’in. Antiochus IV Epiphanes.";
 assert.equal(languageParts(text).map(x=>x.text).join(''),text);
@@ -21,3 +21,14 @@ assert.equal(speechParts(text,{...prefs,voices:[]}).map(x=>x.text).join(''),text
 assert.equal(pickSpeechVoice('he-IL',voices).voiceURI,'he');
 assert.equal(expandSpeechQueue([{id:'test',text:'Maccabim'}],prefs)[0].id,'test');
 console.log('Language markup, native voice routing, and unchanged fallback text passed');
+
+const mapped=expandSpeechQueue([{blockIndex:0,text:'The Maccabim won.'},{blockIndex:1,text:'Next paragraph.'}],prefs);
+assert.equal(mapped[1].text,'מַכַּבִּים');
+assert.deepEqual(sourceWord(mapped[1],0),{start:4,end:12});
+assert.deepEqual(sourceWord(mapped[0],0),{start:0,end:3});
+assert.deepEqual(sourceWord(mapped[2],1),{start:13,end:16});
+assert.deepEqual(speechStart(mapped,0,5),{index:1,offset:0});
+assert.deepEqual(speechStart(mapped,0,13),{index:2,offset:1});
+assert.deepEqual(speechStart(mapped,1,5),{index:3,offset:5});
+assert.deepEqual(wordSpans('A Modi’in test.'),[{start:0,end:1},{start:2,end:9},{start:10,end:14}]);
+console.log('Word offsets, native-term mapping and mid-paragraph start passed');

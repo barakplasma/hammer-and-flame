@@ -91,17 +91,23 @@ class ContentTests(unittest.TestCase):
         template = (ROOT / "index.template.html").read_text()
         self.assertNotIn("<svg", template)
         self.assertNotIn("function characterPortrait", template)
-        for marker in ("art-description", 'alt="${esc(label)}"', "audioToggle", "audioStop", "speechSynthesis.speak", "data-audio-scene"):
+        for marker in ("art-description", 'alt="${esc(label)}"', "audioToggle", "speechSynthesis.speak", "data-audio-scene"):
             self.assertIn(marker, template)
 
     def test_language_and_floating_audio(self):
         template = (ROOT / "index.template.html").read_text()
-        for marker in ('<html lang="en" dir="ltr">', 'lang="${nativeLanguage(p[2])}"', 'lang="${q[3]}"', 'aria-labelledby="dialogTitle"', 'class="audio-bar floating-audio"', 'expandSpeechQueue(audioQueue(current),speechPreferences())', 'function languageMarkup', 'he-Latn', 'grc-Latn', 'storyboard-scene.text-scene', 'voice-stress:moderate', 'pause-after:weak', 'speak-as:no-punctuation'):
+        for marker in ('<html lang="en" dir="ltr">', 'lang="${nativeLanguage(p[2])}"', 'lang="${q[3]}"', 'aria-labelledby="dialogTitle"', 'class="audio-bar floating-audio"', 'expandSpeechQueue(blocks,speechPreferences())', 'function languageMarkup', 'he-Latn', 'grc-Latn', 'storyboard-scene.text-scene', 'voice-stress:moderate', 'pause-after:weak', 'speak-as:no-punctuation'):
             self.assertIn(marker, template)
 
     def test_voice_preview_settings(self):
         template = (ROOT / "index.template.html").read_text()
         for marker in ("function speechParts(", "function pickSpeechVoice(", "function makeUtterance(", "u.voice=voice", "data-pronounce", "englishVoice", "nativeNarration", "pronunciation-edit"):
+            self.assertIn(marker, template)
+
+    def test_read_along_controls(self):
+        template = (ROOT / "index.template.html").read_text()
+        self.assertNotIn('id="audioStop"', template)
+        for marker in ("::highlight(narration-word)", "function viewportSpeechStart", "function textRange", "u.onboundary", "function sourceWord", "function speechStart", "Stop narration"):
             self.assertIn(marker, template)
 
     def test_build_matches_committed_site(self):

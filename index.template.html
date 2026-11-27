@@ -76,7 +76,14 @@ body:has(.floating-audio:not([hidden])) .shell{padding-bottom:calc(72px + env(sa
 @media(max-width:520px){.bar{gap:4px;padding:6px 8px}.brand{font-size:.88rem;max-width:95px;min-width:0;line-height:1.05}.bar button:not(.brand){font-size:.65rem;padding:.4rem .42rem;min-height:44px}.floating-audio #audioStatus{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.webtoon-chapter [data-audio-scene]{scroll-margin-top:64px}}
 @media print{.floating-audio{display:none!important}}
 .pronunciation-edit{display:grid;gap:1rem}.pronunciation-edit section{border-top:1px solid var(--line);padding-top:1rem;display:grid;gap:.5rem}.pronunciation-edit label,#englishVoice{display:block;width:100%}.pronunciation-edit input,#englishVoice{background:#1b1e19;color:var(--ink);border:1px solid var(--line);padding:.7rem;border-radius:.4rem;min-height:44px}.pronunciation-edit button{justify-self:start;min-height:44px}.pronunciation-edit .small{font-style:italic}
-</style></head><body><a class="skip" href="#main">Skip to content</a><header class="sitebar" id="sitebar"><nav class="bar" aria-label="Main navigation"><button class="brand" data-go="home">Hammer & Flame</button><button id="tocBtn">Contents</button><button id="castBtn">People</button><button id="mapBtn">Maps</button><button id="settingsBtn" aria-label="Reading settings">Aa</button></nav><div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress"></div></div></header><main id="main" class="shell" tabindex="-1"></main><div id="audioBar" class="audio-bar floating-audio" role="group" aria-label="Narration controls" hidden><button id="audioToggle" type="button" aria-label="Play narration" title="Play narration">▶</button><span id="audioStatus" role="status" aria-live="polite" aria-atomic="true">Read aloud</span><button id="audioStop" type="button" aria-label="Stop narration" title="Stop narration" hidden>■</button></div><dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialog-head"><strong id="dialogTitle">Contents</strong><button id="closeDialog" aria-label="Close dialog">✕</button></div><div id="dialogContent" class="dialog-content"></div></dialog><noscript><div class="no-script">This interactive story requires JavaScript. The English text is available in the accompanying en.json file.</div></noscript>
+
+/* Range-based highlighting does not split text nodes or change accessible names. */
+::highlight(narration-word){background-color:#f5d27c;color:#191711;text-decoration:underline;text-decoration-color:#9b7329}
+.narration-current{outline:1px solid #b99c6580;outline-offset:4px;background-color:#b99c6510}
+.floating-audio #audioStatus{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.floating-audio{padding:4px;gap:0}
+.floating-audio #audioToggle{width:48px;height:48px}
+</style></head><body><a class="skip" href="#main">Skip to content</a><header class="sitebar" id="sitebar"><nav class="bar" aria-label="Main navigation"><button class="brand" data-go="home">Hammer & Flame</button><button id="tocBtn">Contents</button><button id="castBtn">People</button><button id="mapBtn">Maps</button><button id="settingsBtn" aria-label="Reading settings">Aa</button></nav><div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress"></div></div></header><main id="main" class="shell" tabindex="-1"></main><div id="audioBar" class="audio-bar floating-audio" role="group" aria-label="Narration controls" hidden><button id="audioToggle" type="button" aria-label="Play narration" title="Play narration">▶</button><span id="audioStatus" role="status" aria-live="polite" aria-atomic="true">Read aloud</span></div><dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialog-head"><strong id="dialogTitle">Contents</strong><button id="closeDialog" aria-label="Close dialog">✕</button></div><div id="dialogContent" class="dialog-content"></div></dialog><noscript><div class="no-script">This interactive story requires JavaScript. The English text is available in the accompanying en.json file.</div></noscript>
 <script id="locale-data" type="application/json">__LOCALE__</script><script id="character-data" type="application/json">__CHARACTERS__</script><script id="battle-data" type="application/json">__BATTLES__</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
 <script src="assets/art/manifest.js"></script>
@@ -175,14 +182,36 @@ function speechPreferences(){
  return {voices,english,native:storage.get('hanukkah-native-narration')!=='no'};
 }
 function speechParts(text,prefs){
- const out=[];
- const add=(text,lang,voice)=>{if(!text)return;const last=out.at(-1);if(last&&last.lang===lang&&last.voiceURI===voice?.voiceURI)last.text+=text;else out.push({text,lang,voiceURI:voice?.voiceURI})};
+ const out=[];let cursor=0;
  for(const p of languageParts(text)){
+  const start=cursor;cursor+=p.text.length;
   const v=prefs.native&&p.term&&pickSpeechVoice(p.term.voiceLang,prefs.voices||[]);
-  if(v)add(p.term.native,p.term.voiceLang,v);
-  else add(p.text,'en-US',prefs.english);
+  const lang=v?p.term.voiceLang:'en-US',voiceURI=(v||prefs.english)?.voiceURI;
+  const last=out.at(-1);
+  if(!v&&last&&!last.native&&last.lang===lang&&last.voiceURI===voiceURI){
+    last.text+=p.text;last.sourceEnd=cursor;
+  }else out.push({text:v?p.term.native:p.text,lang,voiceURI,sourceStart:start,sourceEnd:cursor,native:!!v});
  }
  return out.filter(p=>/[\p{L}\p{N}]/u.test(p.text));
+}
+// Source offsets use UTF-16, matching SpeechSynthesisEvent.charIndex and DOM Range.
+function wordSpans(text){
+ const spans=[];
+ for(const m of String(text).matchAll(/[\p{L}\p{N}\p{M}]+(?:['’\u05f3\u05f4-][\p{L}\p{N}\p{M}]+)*/gu))spans.push({start:m.index,end:m.index+m[0].length});
+ return spans;
+}
+function sourceWord(item,offset){
+ if(item.native)return {start:item.sourceStart,end:item.sourceEnd};
+ const spans=wordSpans(item.text),pos=Math.max(0,Math.min(offset,item.text.length));
+ const word=spans.find(w=>w.end>pos)||spans.at(-1);
+ return word?{start:item.sourceStart+word.start,end:item.sourceStart+word.end}:null;
+}
+function speechStart(items,blockIndex,offset){
+ let index=items.findIndex(x=>x.blockIndex===blockIndex&&x.sourceEnd>offset);
+ if(index<0)index=items.findIndex(x=>x.blockIndex>blockIndex);
+ if(index<0)return {index:items.length,offset:0};
+ const item=items[index];
+ return {index,offset:item.blockIndex===blockIndex&&!item.native?Math.max(0,offset-item.sourceStart):0};
 }
 function expandSpeechQueue(items,prefs){return items.flatMap(item=>speechParts(item.text,prefs).map(part=>({...item,...part})))}
 function makeUtterance(item,text,rate=1){
@@ -205,32 +234,92 @@ function bindPronunciationSettings(){
  $('#nativeNarration').onchange=e=>{storage.set('hanukkah-native-narration',e.target.checked?'yes':'no');audioReset();audioUI()};
  document.querySelectorAll('[data-pronounce]').forEach(b=>b.onclick=()=>previewPronunciation(b.dataset.pronounce));
 }
-const audio={items:[],index:0,offset:0,phase:'idle',token:0,utterance:null};
+const audio={items:[],index:0,offset:0,phase:'idle',token:0,utterance:null,marked:null};
 const canNarrate=()=>typeof window.speechSynthesis!=='undefined'&&typeof window.SpeechSynthesisUtterance==='function';
 function audioUI(message){
- const bar=$('#audioBar'),toggle=$('#audioToggle'),stop=$('#audioStop'),status=$('#audioStatus');
+ const bar=$('#audioBar'),toggle=$('#audioToggle'),status=$('#audioStatus');
  bar.hidden=!['adult','summary'].includes(current);
- toggle.disabled=!canNarrate();toggle.textContent=audio.phase==='playing'?'Ⅱ':'▶';
- toggle.setAttribute('aria-label',audio.phase==='playing'?'Pause narration':audio.phase==='paused'?'Resume narration':'Play narration');
- toggle.title=toggle.getAttribute('aria-label');bar.dataset.phase=audio.phase;stop.hidden=audio.phase==='idle';
- status.textContent=message||(!canNarrate()?'Read aloud unavailable in this browser':audio.phase==='idle'?'Read aloud':(audio.phase==='paused'?'Paused · ':'')+(audio.items[audio.index]?.label||'Read aloud'));
+ toggle.disabled=!canNarrate();toggle.textContent=audio.phase==='playing'?'■':'▶';
+ toggle.setAttribute('aria-label',audio.phase==='playing'?'Stop narration':'Play narration from current position');
+ toggle.title=toggle.getAttribute('aria-label');bar.dataset.phase=audio.phase;
+ const msg=message||(!canNarrate()?'Read aloud unavailable in this browser':audio.phase==='idle'?'Read aloud':audio.items[audio.index]?.label||'Read aloud');
+ if(status.textContent!==msg)status.textContent=msg;
+}
+function clearNarrationMark(){
+ if(window.CSS?.highlights)CSS.highlights.delete('narration-word');
+ if(audio.marked)audio.marked.classList.remove('narration-current');
+ audio.marked=null;
 }
 function audioReset(){
  audio.token++;audio.phase='idle';audio.utterance=null;audio.items=[];audio.index=0;audio.offset=0;
+ clearNarrationMark();
  if(canNarrate())window.speechSynthesis.cancel();
 }
-function audioQueue(mode){
- if(mode==='summary')return locale.summary.flatMap((p,j)=>[p[0],...textBeats(p[1])].map(text=>({id:'summary:'+j,label:p[0],text})));
- return locale.chapters.flatMap(ch=>[
- {id:ch.id+':0',label:ch.title,text:ch.title+'. '+ch.hook},
- ...ch.panels.flatMap((p,j)=>[p[0],...textBeats(p[1])].map(text=>({id:ch.id+':'+j,label:ch.title,text}))),
- ...[ch.quote,...(ch.extraQuotes||[])].filter(Boolean).map(q=>({id:ch.id+':'+(ch.panels.length-1),label:ch.title,text:q[1]}))
- ]);
+function narrationBlocks(){
+ const selector=current==='summary'?'.summary-item > h2,.summary-item > p':'.chapter-head > h2,.chapter-head > .hook,.storyboard-scene > h3,.storyboard-scene > .scene-opening,.storyboard-scene .scroll-beat,.webtoon-chapter .quote > .translation';
+ return [...main.querySelectorAll(selector)].filter(el=>el.textContent.trim()).map((el,blockIndex)=>({
+  el,blockIndex,text:el.textContent,label:el.closest('.chapter')?.querySelector('.chapter-head h2')?.textContent||el.closest('.summary-item')?.querySelector('h2')?.textContent||'Read aloud'
+ }));
 }
-function visibleAudioScene(){
- const top=($('#sitebar')?.getBoundingClientRect().bottom||0)+12;
- const scenes=[...main.querySelectorAll('[data-audio-scene]')];
- return scenes.find(el=>el.getBoundingClientRect().bottom>top)?.dataset.audioScene||scenes[0]?.dataset.audioScene;
+function audioQueue(mode){return narrationBlocks()}
+function textRange(el,start,end){
+ const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),range=document.createRange();
+ let n,total=0,began=false;
+ while(n=walker.nextNode()){
+  const next=total+n.length;
+  if(!began&&start<next){range.setStart(n,Math.max(0,start-total));began=true}
+  if(began&&end<=next){range.setEnd(n,Math.max(0,end-total));return range}
+  total=next;
+ }
+ if(began){range.setEnd(el,el.childNodes.length);return range}
+ return null;
+}
+function viewportBounds(){
+ const top=Math.max(0,$('#sitebar')?.getBoundingClientRect().bottom||0);
+ const bottom=window.visualViewport?.height||innerHeight;
+ return {top,bottom,line:top+(bottom-top)*.35};
+}
+function viewportSpeechStart(blocks){
+ const selected=window.getSelection();
+ if(selected&&!selected.isCollapsed&&selected.rangeCount){
+  const range=selected.getRangeAt(0),block=blocks.find(x=>x.el.contains(range.startContainer));
+  if(block){
+   const before=document.createRange();before.selectNodeContents(block.el);before.setEnd(range.startContainer,range.startOffset);
+   const word=wordSpans(block.text).find(w=>w.end>before.toString().length);
+   if(word)return {blockIndex:block.blockIndex,offset:word.start};
+  }
+ }
+ const {top,bottom,line}=viewportBounds();
+ const visible=blocks.filter(b=>{const r=b.el.getBoundingClientRect();return r.bottom>top&&r.top<bottom});
+ let best=null;
+ for(const block of visible){
+  for(const word of wordSpans(block.text)){
+   const rect=textRange(block.el,word.start,word.end)?.getBoundingClientRect();
+   if(!rect||rect.bottom<=top||rect.top>=bottom||!rect.width)continue;
+   const distance=Math.abs((rect.top+rect.bottom)/2-line);
+   // Prefer the first word on the closest line, in document order.
+   if(!best||distance<best.distance-2)best={blockIndex:block.blockIndex,offset:word.start,distance};
+  }
+ }
+ if(best)return best;
+ const next=blocks.find(b=>b.el.getBoundingClientRect().bottom>top);
+ return next?{blockIndex:next.blockIndex,offset:0}:{blockIndex:blocks.length,offset:0};
+}
+function followNarration(item,offset,exact=false){
+ if(!item.el?.isConnected)return;
+ clearNarrationMark();
+ const word=sourceWord(item,offset);
+ // Native-language replacement spans map back to the entire printed term.
+ // Until boundary events arrive, highlight the block, not a guessed spoken word.
+ const range=word?textRange(item.el,word.start,word.end):null;
+ if(exact&&range&&window.CSS?.highlights&&typeof Highlight==='function'){
+  CSS.highlights.set('narration-word',new Highlight(range));
+ }else{item.el.classList.add('narration-current');audio.marked=item.el}
+ const rect=range?.getBoundingClientRect()||item.el.getBoundingClientRect();
+ const {top,bottom,line}=viewportBounds(),mid=(rect.top+rect.bottom)/2;
+ if(mid<top+20||mid>top+(bottom-top)*.72){
+  window.scrollBy({top:mid-line,behavior:'instant'});
+ }
 }
 function speakAudioItem(){
  if(audio.phase!=='playing')return;
@@ -238,25 +327,29 @@ function speakAudioItem(){
  const item=audio.items[audio.index],base=Math.max(0,Math.min(audio.offset,item.text.length-1));
  const u=makeUtterance(item,item.text.slice(base));
  const token=++audio.token;audio.utterance=u;audioUI();
- u.onboundary=e=>{if(token===audio.token&&Number.isFinite(e.charIndex)&&e.charIndex>=0)audio.offset=base+e.charIndex};
+ u.onstart=()=>{if(token===audio.token)followNarration(item,base,item.native||wordSpans(item.text.slice(base)).length===1)};
+ u.onboundary=e=>{
+  if(token!==audio.token||!Number.isFinite(e.charIndex)||e.charIndex<0)return;
+  if(e.name&&e.name!=='word')return;
+  audio.offset=base+e.charIndex;followNarration(item,audio.offset,true);
+ };
  u.onend=()=>{if(token!==audio.token||audio.phase!=='playing')return;audio.index++;audio.offset=0;speakAudioItem()};
- u.onerror=()=>{if(token!==audio.token)return;audio.phase='paused';audio.utterance=null;audioUI('Narration interrupted · press Resume')};
+ u.onerror=()=>{if(token!==audio.token)return;audioReset();audioUI('Narration interrupted · press Play to restart here')};
  try{window.speechSynthesis.speak(u)}catch(e){u.onerror()}
-}
-function pauseAudio(){
- audio.token++;audio.phase='paused';audio.utterance=null;window.speechSynthesis.cancel();audioUI();
 }
 function toggleAudio(){
  if(!canNarrate())return;
- if(audio.phase==='playing'){pauseAudio();return}
- if(audio.phase==='idle'){
-  audioReset();audio.items=expandSpeechQueue(audioQueue(current),speechPreferences());const start=visibleAudioScene();
-  audio.index=Math.max(0,audio.items.findIndex(x=>x.id===start));
- }
+ if(audio.phase==='playing'){audioReset();audioUI();return}
+ audioReset();
+ const blocks=audioQueue(current),start=viewportSpeechStart(blocks);
+ audio.items=expandSpeechQueue(blocks,speechPreferences());
+ const pos=speechStart(audio.items,start.blockIndex,start.offset);audio.index=pos.index;audio.offset=pos.offset;
+ if(audio.index>=audio.items.length){audioReset();audioUI('No more narration at this position');return}
  audio.phase='playing';speakAudioItem();
 }
 $('#audioToggle').onclick=toggleAudio;
-$('#audioStop').onclick=()=>{audioReset();audioUI()};
+// Mouse users can retain a selected word when pressing the button.
+$('#audioToggle').addEventListener('mousedown',e=>e.preventDefault());
 function render(mode,chapter){if(observer)observer.disconnect();if(map){map.remove();map=null}audioReset();current=mode;audioUI();$('#sitebar').hidden=mode==='kids';main.innerHTML=({home,adult,summary,kids}[mode]||home)()+`<footer class="footer" ${mode==='kids'?'hidden':''}>The Hammer &amp; the Flame · Long-form editorial edition · English</footer>`;if(mode==='adult'){if('IntersectionObserver'in window){observer=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting)storage.set('hanukkah-chapter',e.target.id)},{rootMargin:'-10% 0px -65% 0px'});document.querySelectorAll('[data-chapter-id]').forEach(e=>observer.observe(e))}}if(chapter){requestAnimationFrame(()=>document.getElementById(chapter)?.scrollIntoView())}else window.scrollTo(0,0);if(mode==='kids')$('#speak').onclick=()=>{if(!('speechSynthesis'in window)){alert('Read-aloud is unavailable in this browser.');return}speechSynthesis.cancel();const items=expandSpeechQueue(locale.toddler.map(p=>({text:p[0]+'. '+p[1]})),speechPreferences());for(const part of items)speechSynthesis.speak(makeUtterance(part,part.text,.85))};if($('#stopSpeak'))$('#stopSpeak').onclick=()=>window.speechSynthesis?.cancel();if($('#homeCast'))$('#homeCast').onclick=showPeople;if($('#homeMap'))$('#homeMap').onclick=showMap;updateProgress()}
 function go(target){if(dialog.open)dialog.close();let hash=target==='home'?'home':target;if(location.hash==='#'+hash)route();else location.hash=hash}
 function route(){let target=location.hash.slice(1)||'home';if(['home','adult','summary','kids'].includes(target))render(target);else if(locale.chapters.some(c=>c.id===target)){if(current==='adult'){audioReset();audioUI();document.getElementById(target)?.scrollIntoView()}else render('adult',target)}else render('home')}
