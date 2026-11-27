@@ -1,6 +1,6 @@
 # Art bible — anchor set 01
 
-Nine generated anchor illustrations have been prepared, but binary files are not yet in GitHub. The renderer is ready for the separate art pack. Use these as visual continuity references, not as verified historical evidence.
+Nine generated anchor illustrations are committed in both WebP sizes and enabled in the renderer. Use these as visual continuity references, not as verified historical evidence.
 
 ## Visual language
 
@@ -55,4 +55,4 @@ Research the pre-Herodian sanctuary, second-century BCE dress, and coin portrait
 
 ## Asset handoff
 
-Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and inline SVG fallback for missing assets. The repository initially has an empty manifest because the binary files have not yet been transferred.
+Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and inline SVG fallback for missing assets. The initial nine image pairs are now committed and listed in the manifest.

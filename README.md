@@ -29,4 +29,4 @@ The [Clip Studio vertical scrolling guide](https://www.clipstudio.net/how-to-dra
 
 ## Generated raster artwork
 
-See [art bible](docs/art-bible.md). The rendering pipeline supports local responsive 480px and 960px WebP illustrations, lazy loading, an explicit artwork manifest and SVG fallback. The first nine image pairs are prepared in a separate asset pack, not yet committed. Extract the pack into the repository root and commit `assets/art/`; no HTML rebuild is needed. The toddler art is intentionally separate.
+See [art bible](docs/art-bible.md). The rendering pipeline supports local responsive 480px and 960px WebP illustrations, lazy loading, an explicit artwork manifest and SVG fallback. The first nine image pairs are committed and enabled in `assets/art/manifest.js`. For future batches, add both WebP sizes for each ID and update the manifest; no HTML rebuild is needed for activating existing catalog IDs. The toddler art is intentionally separate.
