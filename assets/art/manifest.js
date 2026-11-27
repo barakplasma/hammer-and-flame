@@ -1,1 +1,1 @@
-globalThis.HAMMER_ART = ["antiochus","hills","jerusalem","jonathan","judah","mattathias","seleucid","simon","temple"];
+globalThis.HAMMER_ART = ["altar-rebuilding","antiochus","family-meal","gymnasium","hellenistic-market","hills","jerusalem","jonathan","judah","mattathias","oil-lamp","royal-coin","sanctuary-ruins","seleucid","seven-lights","simon","temple"];

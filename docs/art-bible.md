@@ -55,7 +55,7 @@ Research the pre-Herodian sanctuary, second-century BCE dress, and coin portrait
 
 ## Asset handoff
 
-Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and inline SVG fallback for missing assets. The initial nine image pairs are now committed and listed in the manifest.
+Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and accessible text descriptions for missing assets. The initial nine image pairs are now committed and listed in the manifest.
 
 ## Batch 02 — narrative beats
 
@@ -68,4 +68,4 @@ Extract the prepared zip at the repository root, overwriting `assets/art/manifes
 - `family-meal-480.webp`: Imagined Judean family sharing an evening meal by lamplight.
 - `gymnasium-480.webp`: Imagined elder watching activity at a Hellenistic gymnasium.
 
-Single-size landscape panels are intentionally not upscaled. Assets are prepared locally pending upload; Pages automatically discovers complete known image sets during deployment.
+Single-size landscape panels are intentionally not upscaled. Assets are uploaded; Pages automatically discovers complete known image sets during deployment.

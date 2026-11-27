@@ -37,7 +37,7 @@ class ContentTests(unittest.TestCase):
                     self.assertIn(panel[2], chapter["refs"])
             for quote in chapter.get("extraQuotes", []):
                 self.assertIn(quote[4], chapter["refs"])
-        self.assertIn("function characterPortrait(p)", template)
+        self.assertIn("function portraitArt(p)", template)
         self.assertIn("function bioDetails(p)", template)
 
     def test_storyboard_direction(self):
@@ -86,6 +86,13 @@ class ContentTests(unittest.TestCase):
             self.assertIn("https://www.sefaria.org/The_Book_of_Maccabees_", site)
             self.assertIn("https://www.sefaria.org/The_Antiquities_of_the_Jews.12", site)
             self.assertIn("Kahana_Translation", site)
+
+    def test_accessible_art_and_narration(self):
+        template = (ROOT / "index.template.html").read_text()
+        self.assertNotIn("<svg", template)
+        self.assertNotIn("function characterPortrait", template)
+        for marker in ("art-description", 'alt="${esc(label)}"', "audioToggle", "audioStop", "speechSynthesis.speak", "data-audio-scene"):
+            self.assertIn(marker, template)
 
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
