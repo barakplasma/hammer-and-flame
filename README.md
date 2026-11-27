@@ -1,27 +1,24 @@
 # The Hammer & the Flame
 
-A mobile-first illustrated history of Hanukkah and the Maccabean revolt from a sympathetic Jewish perspective. Includes a mature main story, five-minute summary, toddler edition, character encyclopedia and geographic battle atlas.
+A mobile-first illustrated history of Hanukkah and the Maccabean revolt, told from a sympathetic Jewish perspective. The adult saga, TL;DR and toddler editions have independent navigation. No backend or build step needed to read.
 
-Open `index.html` in a browser or serve it on any static host. No build required; CDN fonts, GSAP and Leaflet enhance the experience. Map tiles require connectivity.
+## Read and develop
 
-## Build and check
+[GitHub Pages](https://barakplasma.github.io/hammer-and-flame/) or open `index.html` locally. The site uses CDN fonts, GSAP and Leaflet; geographic map tiles and credited archival artwork require connectivity. Symbolic SVGs and all narrative text remain embedded for offline reading.
 
 ```sh
 python3 build.py
-python3 -m unittest discover -s tests
+python3 -m unittest discover -s tests -v
 ```
 
-Edit the English content in `en.json`, the biographies in `characters.json`, the battle dossiers in `battles.json`, or the interface in `index.template.html`, then rebuild.
+Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then rebuild. Source-linked scene records have the shape `[heading, text, optionalSourceId]`.
 
 ## Editorial status
 
-Expanded draft: 16 chapters, 108 narrative scenes, approximately 6,907 words of main narrative, 31 biographies and 8 battle dossiers. Chapter estimates use 180 words/minute and round up; optional biographies and sources add time. The intended hour-long main narrative and commissioned-quality illustrated panels are not yet complete. Existing symbolic SVGs are not archaeological reconstructions. Historical sources are linked in context; dates and disputed locations remain approximate. No Wikipedia sources. Grokipedia is preferred to Wikipedia but has not been verified; primary texts and academic sources take priority.
+- 16 chapters; 156 scenes; 11,822 main-narrative words; about 66 minutes at 180 words per minute, excluding optional biographies and reference reading.
+- 31 character biographies; eight campaign dossiers; separate TL;DR and toddler editions.
+- Ancient texts, modern scholarly references, short original-language quotations, historical source notes.
+- Public-domain historical illustrations are credited individually. The engravings and symbolic SVGs are not archaeological reconstructions. Original painted comic art and complete Hebrew localization remain outstanding.
+- No Wikipedia articles used as historical sources. Wikimedia Commons is used only for public-domain artwork records. Grokipedia remains a preferred tertiary reference when independently accessible; primary texts and scholarship take priority.
 
-Hebrew localization: translate JSON and remaining interface labels, preserve original quotations, set lang/dir, and test RTL. Current edition is English.
-
-## Next steps
-
-- Expand the narrative and biographies toward the one-hour reading goal.
-- Replace symbolic SVGs with original consistent historical comic panels.
-- Add Hebrew localization and verify RTL on mobile.
-- Validate source references, chronology, browser navigation and live map behavior.
+The adult edition has mature historical themes, but no intentionally graphic imagery. Dates, locations and reconstructed interpretations carry caveats. This is a sourced editorial draft, not an independently peer-reviewed publication.
