@@ -1084,7 +1084,8 @@
           "0": "road",
           "2": "elephant",
           "3": "fort",
-          "7": "broken"
+          "4": "crown",
+          "7": "road"
         },
         "pauses": [
           2,
@@ -1096,7 +1097,14 @@
           2,
           3
         ],
-        "lead": "elephant"
+        "lead": "elephant",
+        "rasterShots": {
+          "2": "royal-elephant",
+          "3": "jerusalem-shortage",
+          "4": "religious-settlement",
+          "7": "galilee-families"
+        },
+        "leadRaster": "royal-elephant"
       }
     },
     {
@@ -1176,6 +1184,7 @@
         "tone": "bronze",
         "shots": {
           "0": "crown",
+          "1": "temple",
           "2": "shield",
           "4": "flame",
           "9": "temple"
@@ -1189,7 +1198,13 @@
           2,
           3
         ],
-        "lead": "banner"
+        "lead": "banner",
+        "rasterShots": {
+          "0": "demetrius-court",
+          "1": "alcimus-priest",
+          "4": "judah-vision"
+        },
+        "leadRaster": "demetrius-court"
       }
     },
     {
@@ -1277,6 +1292,7 @@
           "0": "coin",
           "2": "broken",
           "5": "road",
+          "6": "dusk",
           "9": "dusk"
         },
         "pauses": [
@@ -1289,7 +1305,11 @@
           1,
           2
         ],
-        "lead": "dusk"
+        "lead": "dusk",
+        "rasterShots": {
+          "6": "modiin-mourning"
+        },
+        "leadRaster": "modiin-mourning"
       }
     },
     {

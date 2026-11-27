@@ -108,3 +108,16 @@ Eight 480 × 318 panels, uploaded automatically. All Git blob hashes were verifi
 - `household-lamps`: Symbolic later Jewish household gathered by oil lamps, not a model of the ritual arrangement.
 
 Eight panoramic panels, each in 480px and 760px WebP. All 16 blobs verified against the local Git SHA before committing. The final household illustration is symbolic; its lamp arrangement is not instructional. The fortress and sanctuary are imagined, not archaeological reconstructions.
+
+## Batch 06 — renewed danger and Judah's death
+
+- `galilee-families`: Imagined displaced Jewish families walking through the hills.
+- `royal-elephant`: Imagined Hellenistic army with a distant war elephant in the Judean landscape.
+- `jerusalem-shortage`: Imagined family sitting beside nearly empty food bowls in Jerusalem.
+- `religious-settlement`: Imagined representatives discussing an agreement in a royal hall.
+- `demetrius-court`: Imagined Demetrius I seated in a Hellenistic royal court.
+- `alcimus-priest`: Imagined Alcimus holding a scroll near the sanctuary.
+- `judah-vision`: Symbolic depiction of Judah's dream of Onias and Jeremiah as narrated in Second Maccabees.
+- `modiin-mourning`: Imagined mourners beside the family tomb in Modi'in after Judah's death.
+
+Eight wide panels in 480px and 760px WebP, with 16 verified Git blob hashes. The vision is explicitly a depiction of a dream in Second Maccabees, not an eyewitness event. Faces, clothing, architecture and negotiations are interpretive. No manual upload.

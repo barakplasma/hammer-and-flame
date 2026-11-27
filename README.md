@@ -68,3 +68,7 @@ Eight new persecution and early-resistance panels are committed alongside their 
 ### Batch 05 and editorial pass 03
 
 Eight new panoramic panels (16 responsive assets) are committed. The Emmaus, Beth Zur and Temple dedication chapters have been edited, bringing the total to 98 revised scenes. See `docs/editorial-pass-03.md` and the art bible.
+
+### Batch 06 and editorial pass 04
+
+Eight additional illustrations cover the renewed imperial expedition, negotiations, Nicanor's era and Judah's death. The 30 revised scenes are documented in [editorial pass 04](docs/editorial-pass-04.md). Artwork is automatically transferred and verified before committing.
