@@ -94,6 +94,11 @@ class ContentTests(unittest.TestCase):
         for marker in ("art-description", 'alt="${esc(label)}"', "audioToggle", "audioStop", "speechSynthesis.speak", "data-audio-scene"):
             self.assertIn(marker, template)
 
+    def test_language_and_floating_audio(self):
+        template = (ROOT / "index.template.html").read_text()
+        for marker in ('<html lang="en" dir="ltr">', 'lang="${nativeLanguage(p[2])}"', 'lang="${q[3]}"', 'aria-labelledby="dialogTitle"', 'class="audio-bar floating-audio"', 'text:narrationText(item.text)', 'suh-LOO-sid', 'mah-kah-BEEM', 'storyboard-scene.text-scene', 'voice-stress:moderate', 'pause-after:weak', 'speak-as:no-punctuation'):
+            self.assertIn(marker, template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
