@@ -26,3 +26,6 @@ jobs:
           Path('/tmp/hammer-and-flame.js').write_text('\n'.join(scripts))
           PY
           node --check /tmp/hammer-and-flame.js
+
+      - name: Test pronunciation routing
+        run: node tests/test_speech.js

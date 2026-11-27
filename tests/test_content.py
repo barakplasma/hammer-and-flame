@@ -96,7 +96,12 @@ class ContentTests(unittest.TestCase):
 
     def test_language_and_floating_audio(self):
         template = (ROOT / "index.template.html").read_text()
-        for marker in ('<html lang="en" dir="ltr">', 'lang="${nativeLanguage(p[2])}"', 'lang="${q[3]}"', 'aria-labelledby="dialogTitle"', 'class="audio-bar floating-audio"', 'text:narrationText(item.text)', 'suh-LOO-sid', 'mah-kah-BEEM', 'storyboard-scene.text-scene', 'voice-stress:moderate', 'pause-after:weak', 'speak-as:no-punctuation'):
+        for marker in ('<html lang="en" dir="ltr">', 'lang="${nativeLanguage(p[2])}"', 'lang="${q[3]}"', 'aria-labelledby="dialogTitle"', 'class="audio-bar floating-audio"', 'expandSpeechQueue(audioQueue(current),speechPreferences())', 'suh-LOO-sid', 'mah-kah-BEEM', 'storyboard-scene.text-scene', 'voice-stress:moderate', 'pause-after:weak', 'speak-as:no-punctuation'):
+            self.assertIn(marker, template)
+
+    def test_voice_preview_settings(self):
+        template = (ROOT / "index.template.html").read_text()
+        for marker in ("function speechParts(", "function pickSpeechVoice(", "function makeUtterance(", "u.voice=voice", "data-pronounce", "englishVoice", "pronunciation-edit"):
             self.assertIn(marker, template)
 
     def test_build_matches_committed_site(self):
