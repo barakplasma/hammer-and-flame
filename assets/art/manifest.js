@@ -1,0 +1,1 @@
+globalThis.HAMMER_ART = [];

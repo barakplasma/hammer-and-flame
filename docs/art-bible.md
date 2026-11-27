@@ -1,0 +1,58 @@
+# Art bible — anchor set 01
+
+Nine generated anchor illustrations have been prepared, but binary files are not yet in GitHub. The renderer is ready for the separate art pack. Use these as visual continuity references, not as verified historical evidence.
+
+## Visual language
+
+Cinematic painterly historical realism; limestone, woven fabric, textured skin and warm light. Reserve the most saturated gold for worship and restoration. Use cool blue-gray night, dusty neutral daylight and subdued crimson for persecution, rather than repeating sunset in every panel. Prefer close-ups, objects, establishing shots, silhouettes and changes in camera distance, not repeated full-body poster poses. Keep dialogue and captions in HTML, never painted into images. Do not conflate Jewish identity with stereotyped physical features. Preserve character identifiers, costume continuity and age progression.
+
+## Anchor inventory
+
+### judah
+Imagined portrait of Judah Maccabee in the Judean hills. Dark curls, short beard, worn olive-green cloak, cream linen and practical armor. Reference for future scenes; costume details are speculative.
+Files: `assets/art/judah-480.webp` and `assets/art/judah-960.webp`.
+
+### mattathias
+Imagined portrait of Mattathias in Modi'in. Gray beard, rust-brown mantle, cream robes, wooden staff. Avoid treating the striped shawl as a documented second-century BCE garment.
+Files: `assets/art/mattathias-480.webp` and `assets/art/mattathias-960.webp`.
+
+### antiochus
+Imagined portrait of Antiochus IV in a royal court. Purple and crimson, gold ceremonial details. For subsequent portraits use contemporary coinage and a simple Hellenistic diadem rather than a later crown.
+Files: `assets/art/antiochus-480.webp` and `assets/art/antiochus-960.webp`.
+
+### jonathan
+Imagined portrait of Jonathan with a scroll. Olive cloak, scroll, more restrained diplomat silhouette. Future scenes should differentiate his face and costume more clearly from Judah.
+Files: `assets/art/jonathan-480.webp` and `assets/art/jonathan-960.webp`.
+
+### simon
+Imagined portrait of Simon at the city walls. Mature salt-and-pepper beard, burgundy mantle, scroll. Banners are symbolic rather than documented heraldry.
+Files: `assets/art/simon-480.webp` and `assets/art/simon-960.webp`.
+
+### jerusalem
+Imagined view of ancient Jerusalem and its Temple. Limestone hills and clustered homes. The image is not a reconstruction of the pre-Herodian Temple; future scenes should reduce monumental Herodian-looking architecture.
+Files: `assets/art/jerusalem-480.webp` and `assets/art/jerusalem-960.webp`.
+
+### temple
+Imagined scene of restored worship at the Temple. Warm gold light and white-robed worshippers. Architectural and ritual details are speculative; do not use as a literal reconstruction.
+Files: `assets/art/temple-480.webp` and `assets/art/temple-960.webp`.
+
+### hills
+Rocky Judean hills with olive trees and terraces. Limestone, dry grasses, deep valleys, subdued olive colors.
+Files: `assets/art/hills-480.webp` and `assets/art/hills-960.webp`.
+
+### seleucid
+Imagined view of a Hellenistic royal army. Bronze, purple cloth, formations and long pikes. Future images should simplify armor, shields and standards with reference to Hellenistic archaeological evidence.
+Files: `assets/art/seleucid-480.webp` and `assets/art/seleucid-960.webp`.
+
+## Next production batch
+
+- Prologue: dark, empty sanctuary; hands working on the new altar; close-up of an oil lamp; worship returns.
+- Alexander's Shadow: Hellenistic city market; coin and royal profile; empire map as a separate diagram; Greek-speaking merchants and Judean families.
+- Jerusalem Divided: Onias III, Jason and Menelaus; Temple treasury; civic gymnasium; a quiet family observing the Sabbath.
+- The Tyrant: decree and anxious listeners; a darkened sanctuary; everyday ritual objects. Use non-graphic compositions focused on consequence and human dignity.
+
+Research the pre-Herodian sanctuary, second-century BCE dress, and coin portraiture before making the definitive scene art. No image should be described as an eyewitness depiction. Toddler edition requires a separate soft storybook aesthetic. Keep character cards original rather than copying proprietary card frames.
+
+## Asset handoff
+
+Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and inline SVG fallback for missing assets. The repository initially has an empty manifest because the binary files have not yet been transferred.

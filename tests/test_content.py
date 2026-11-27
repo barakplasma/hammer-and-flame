@@ -51,6 +51,33 @@ class ContentTests(unittest.TestCase):
                 self.assertLess(i, len(chapter["panels"]))
                 self.assertGreaterEqual(i, 0)
 
+    def test_raster_art_manifest(self):
+        template = (ROOT / "index.template.html").read_text()
+        locale = json.loads((ROOT / "en.json").read_text())
+        match = re.search(r'const artworkCatalog=(\{.*?\});', template)
+        catalog = json.loads(match.group(1))
+        self.assertEqual(len(catalog), 9)
+        manifest = (ROOT / "assets/art/manifest.js").read_text()
+        available = json.loads(manifest.split("=", 1)[1].strip().rstrip(";"))
+        for key in available:
+            self.assertIn(key, catalog)
+            for width in (480, 960):
+                path = ROOT / "assets/art" / f"{key}-{width}.webp"
+                self.assertTrue(path.is_file(), str(path))
+                with path.open("rb") as image:
+                    header = image.read(12)
+                self.assertEqual(header[:4], b"RIFF")
+                self.assertEqual(header[8:], b"WEBP")
+        for chapter in locale["chapters"]:
+            d = chapter["direction"]
+            if "leadRaster" in d:
+                self.assertIn(d["leadRaster"], catalog)
+            for idx, key in d.get("rasterShots", {}).items():
+                self.assertIn(key, catalog)
+                self.assertIn(idx, d["shots"])
+        self.assertIn("srcset=", template)
+        self.assertIn("raster-fallback", template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()

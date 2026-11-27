@@ -79,7 +79,11 @@
           8
         ],
         "quick": [],
-        "lead": "flame"
+        "lead": "flame",
+        "leadRaster": "temple",
+        "rasterShots": {
+          "0": "jerusalem"
+        }
       }
     },
     {
@@ -168,7 +172,11 @@
           2,
           3
         ],
-        "lead": "empire"
+        "lead": "empire",
+        "leadRaster": "seleucid",
+        "rasterShots": {
+          "5": "jerusalem"
+        }
       }
     },
     {
@@ -257,7 +265,11 @@
           2,
           3
         ],
-        "lead": "city"
+        "lead": "city",
+        "leadRaster": "jerusalem",
+        "rasterShots": {
+          "0": "temple"
+        }
       }
     },
     {
@@ -348,7 +360,11 @@
           1,
           2
         ],
-        "lead": "crown"
+        "lead": "crown",
+        "leadRaster": "antiochus",
+        "rasterShots": {
+          "3": "jerusalem"
+        }
       }
     },
     {
@@ -532,7 +548,11 @@
           1,
           3
         ],
-        "lead": "hills"
+        "lead": "hills",
+        "leadRaster": "mattathias",
+        "rasterShots": {
+          "0": "hills"
+        }
       }
     },
     {
@@ -624,7 +644,11 @@
           2,
           3
         ],
-        "lead": "shield"
+        "lead": "shield",
+        "leadRaster": "judah",
+        "rasterShots": {
+          "2": "hills"
+        }
       }
     },
     {
@@ -717,7 +741,11 @@
           2,
           3
         ],
-        "lead": "camp"
+        "lead": "camp",
+        "leadRaster": "seleucid",
+        "rasterShots": {
+          "0": "seleucid"
+        }
       }
     },
     {
@@ -796,7 +824,11 @@
           0,
           1
         ],
-        "lead": "fort"
+        "lead": "fort",
+        "leadRaster": "hills",
+        "rasterShots": {
+          "4": "hills"
+        }
       }
     },
     {
@@ -893,7 +925,11 @@
           9
         ],
         "quick": [],
-        "lead": "temple"
+        "lead": "temple",
+        "leadRaster": "temple",
+        "rasterShots": {
+          "9": "jerusalem"
+        }
       }
     },
     {
@@ -1246,7 +1282,11 @@
           1,
           3
         ],
-        "lead": "road"
+        "lead": "road",
+        "leadRaster": "jonathan",
+        "rasterShots": {
+          "0": "jonathan"
+        }
       }
     },
     {
@@ -1336,7 +1376,11 @@
         "quick": [
           1
         ],
-        "lead": "coin"
+        "lead": "coin",
+        "leadRaster": "simon",
+        "rasterShots": {
+          "7": "jerusalem"
+        }
       }
     },
     {
