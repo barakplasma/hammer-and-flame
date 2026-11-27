@@ -261,10 +261,13 @@
         "tone": "stone",
         "shots": {
           "0": "temple",
+          "1": "crown",
           "2": "city",
-          "4": "broken",
+          "3": "coin",
+          "4": "city",
           "5": "city",
-          "6": "crown"
+          "6": "crown",
+          "7": "temple"
         },
         "pauses": [
           3,
@@ -278,8 +281,12 @@
         "lead": "city",
         "leadRaster": "jerusalem",
         "rasterShots": {
-          "0": "temple",
-          "5": "gymnasium"
+          "0": "temple-treasury",
+          "1": "jason-negotiation",
+          "3": "menelaus-coins",
+          "4": "covenant-debate",
+          "5": "gymnasium",
+          "7": "onias-court"
         }
       }
     },
@@ -361,7 +368,7 @@
           "2": "broken",
           "3": "city",
           "6": "flame",
-          "7": "shield"
+          "7": "crown"
         },
         "pauses": [
           2,
@@ -375,8 +382,10 @@
         "lead": "crown",
         "leadRaster": "antiochus",
         "rasterShots": {
-          "3": "jerusalem",
-          "6": "family-meal"
+          "2": "royal-decree",
+          "3": "family-meal",
+          "6": "protecting-scroll",
+          "7": "rome-envoy"
         }
       }
     },

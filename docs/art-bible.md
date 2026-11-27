@@ -69,3 +69,16 @@ Extract the prepared zip at the repository root, overwriting `assets/art/manifes
 - `gymnasium-480.webp`: Imagined elder watching activity at a Hellenistic gymnasium.
 
 Single-size landscape panels are intentionally not upscaled. Assets are uploaded; Pages automatically discovers complete known image sets during deployment.
+
+## Batch 03 — Jerusalem divided and persecution
+
+- `onias-court-480.webp`: Imagined portrait of Onias III in priestly garments beside the Jerusalem sanctuary. Ceremonial clothing and architecture are imaginative, not an archaeological reconstruction.
+- `jason-negotiation-480.webp`: Imagined scene of Jason negotiating with a Hellenistic royal official. An illustrative meeting, not a documented private conversation.
+- `menelaus-coins-480.webp`: Imagined scene of Menelaus beside a sealed document and stacks of coins. Symbolic depiction of financial competition for office, not evidence of his private thoughts.
+- `temple-treasury-480.webp`: Imagined Temple treasury with metal vessels, storage jars, a chest and weighing scales. Illustrative arrangement of objects; not verified inventory.
+- `covenant-debate-480.webp`: Two men in ancient Jerusalem engaged in a serious discussion beneath a colonnade. Composite fictional figures representing disagreement within the Jewish community.
+- `rome-envoy-480.webp`: Imagined encounter between a Hellenistic monarch and a Roman envoy in Egypt. The setting is symbolic; the historical encounter was at Eleusis near Alexandria, not at the pyramids.
+- `royal-decree-480.webp`: Imagined public reading of a royal decree before concerned Judean residents. The scene evokes coercion described in Maccabees without claiming exact details.
+- `protecting-scroll-480.webp`: Imagined Judean family carefully wrapping a sacred scroll by lamplight. An illustrative family, not a documented individual household; scroll fittings are speculative.
+
+Eight 480 × 320 landscape panels, prepared for upload. No text is baked into the images. Onias, Jason and Menelaus also use their scene images in character cards until dedicated portraits are available.
