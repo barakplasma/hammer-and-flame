@@ -56,3 +56,16 @@ Research the pre-Herodian sanctuary, second-century BCE dress, and coin portrait
 ## Asset handoff
 
 Extract the prepared zip at the repository root, overwriting `assets/art/manifest.js`. Commit `assets/art/`. No rebuild is required for the artwork itself. The manifest must list only IDs for which both sizes exist. The browser uses responsive images, lazy loading and inline SVG fallback for missing assets. The initial nine image pairs are now committed and listed in the manifest.
+
+## Batch 02 — narrative beats
+
+- `sanctuary-ruins-480.webp`: Imagined desecrated sanctuary in cool twilight, with displaced ritual objects.
+- `oil-lamp-480.webp`: Close-up of hands tending a clay oil lamp.
+- `altar-rebuilding-480.webp`: Imagined workers restoring a stone altar.
+- `seven-lights-480.webp`: A symbolic seven-branched Temple menorah with seven flames.
+- `hellenistic-market-480.webp`: Imagined bustling Hellenistic marketplace and exchange between merchants.
+- `royal-coin-480.webp`: Illustrative silver royal coin beside a weighing scale, not an artifact photograph.
+- `family-meal-480.webp`: Imagined Judean family sharing an evening meal by lamplight.
+- `gymnasium-480.webp`: Imagined elder watching activity at a Hellenistic gymnasium.
+
+Single-size landscape panels are intentionally not upscaled. Assets are prepared locally pending upload; Pages automatically discovers complete known image sets during deployment.

@@ -34,3 +34,7 @@ See [art bible](docs/art-bible.md). The rendering pipeline supports local respon
 ## Source policy
 
 Use Sefaria first for Tanakh, rabbinic texts, 1–2 Maccabees and Josephus. Prefer Jewish translations when available (including the Kahana Hebrew edition of 1 Maccabees); Sefaria may also host non-Jewish translations, whose provenance should be checked before quoting. For ancient Greek wording, use academic critical editions or scholarly digital transcriptions. Use Jewish historical scholarship, Israeli institutions and other academic sources for historical context. Do not cite Catholic or other Christian religious websites for biblical or Jewish religious texts. The project's English narrative and short original-language quotations are distinct from linked translations.
+
+### Artwork batch 02
+
+Eight landscape narrative panels are prepared for upload. They use a single native-size 480px WebP rather than upscaled duplicates. GitHub Pages runs `python3 scripts/update_art_manifest.py` before deployment to activate every complete known image set; upload the WebP files directly to `assets/art/`, without editing the manifest. Run the same script locally to activate images for local reading. The existing nine portrait/environment anchors retain both sizes.

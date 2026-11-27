@@ -82,7 +82,8 @@
         "lead": "flame",
         "leadRaster": "temple",
         "rasterShots": {
-          "0": "jerusalem"
+          "0": "altar-rebuilding",
+          "4": "oil-lamp"
         }
       }
     },
@@ -160,9 +161,11 @@
         "tone": "bronze",
         "shots": {
           "0": "empire",
+          "1": "city",
           "2": "coin",
           "5": "city",
-          "7": "crown"
+          "7": "crown",
+          "8": "coin"
         },
         "pauses": [
           0,
@@ -175,7 +178,9 @@
         "lead": "empire",
         "leadRaster": "seleucid",
         "rasterShots": {
-          "5": "jerusalem"
+          "1": "hellenistic-market",
+          "5": "jerusalem",
+          "8": "royal-coin"
         }
       }
     },
@@ -254,6 +259,7 @@
           "0": "temple",
           "2": "city",
           "4": "broken",
+          "5": "city",
           "6": "crown"
         },
         "pauses": [
@@ -268,7 +274,8 @@
         "lead": "city",
         "leadRaster": "jerusalem",
         "rasterShots": {
-          "0": "temple"
+          "0": "temple",
+          "5": "gymnasium"
         }
       }
     },
@@ -349,6 +356,7 @@
           "0": "crown",
           "2": "broken",
           "3": "city",
+          "6": "flame",
           "7": "shield"
         },
         "pauses": [
@@ -363,7 +371,8 @@
         "lead": "crown",
         "leadRaster": "antiochus",
         "rasterShots": {
-          "3": "jerusalem"
+          "3": "jerusalem",
+          "6": "family-meal"
         }
       }
     },
@@ -928,6 +937,8 @@
         "lead": "temple",
         "leadRaster": "temple",
         "rasterShots": {
+          "0": "sanctuary-ruins",
+          "1": "seven-lights",
           "9": "jerusalem"
         }
       }

@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Discover uploaded artwork
+        run: python3 scripts/update_art_manifest.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

@@ -56,12 +56,12 @@ class ContentTests(unittest.TestCase):
         locale = json.loads((ROOT / "en.json").read_text())
         match = re.search(r'const artworkCatalog=(\{.*?\});', template)
         catalog = json.loads(match.group(1))
-        self.assertEqual(len(catalog), 9)
+        self.assertGreaterEqual(len(catalog), 17)
         manifest = (ROOT / "assets/art/manifest.js").read_text()
         available = json.loads(manifest.split("=", 1)[1].strip().rstrip(";"))
         for key in available:
             self.assertIn(key, catalog)
-            for width in (480, 960):
+            for width in catalog[key].get('widths', [480, 960]):
                 path = ROOT / "assets/art" / f"{key}-{width}.webp"
                 self.assertTrue(path.is_file(), str(path))
                 with path.open("rb") as image:
