@@ -21,6 +21,25 @@ class ContentTests(unittest.TestCase):
             self.assertTrue(ch["panels"])
             self.assertTrue(set(ch["people"]) <= {p[0] for p in characters})
             self.assertTrue(set(ch.get("battles", [])) <= {b[0] for b in battles})
+    def test_editorial_scope(self):
+        locale = json.loads((ROOT / "en.json").read_text())
+        people = json.loads((ROOT / "characters.json").read_text())
+        template = (ROOT / "index.template.html").read_text()
+        words = sum(len(p[1].split()) for c in locale["chapters"] for p in c["panels"])
+        self.assertGreaterEqual(words, 10800)
+        self.assertGreaterEqual(sum(len(c["panels"]) for c in locale["chapters"]), 120)
+        for person in people:
+            self.assertEqual(len(person[10]), 4)
+            self.assertTrue(all(person[10]))
+        for chapter in locale["chapters"]:
+            for panel in chapter["panels"]:
+                if len(panel) > 2:
+                    self.assertIn(panel[2], chapter["refs"])
+            for quote in chapter.get("extraQuotes", []):
+                self.assertIn(quote[4], chapter["refs"])
+        self.assertIn("function characterPortrait(p)", template)
+        self.assertIn("function bioDetails(p)", template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()

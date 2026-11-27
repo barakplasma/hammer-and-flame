@@ -16,7 +16,7 @@ Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then
 ## Editorial status
 
 - 16 chapters; 156 scenes; 11,822 main-narrative words; about 66 minutes at 180 words per minute, excluding optional biographies and reference reading.
-- 31 character biographies; eight campaign dossiers; separate TL;DR and toddler editions.
+- 31 expanded character dossiers with distinct symbolic portraits, life and career, significance, uncertainties and source links; eight campaign dossiers; separate TL;DR and toddler editions.
 - Ancient texts, modern scholarly references, short original-language quotations, historical source notes.
 - Public-domain historical illustrations are credited individually. The engravings and symbolic SVGs are not archaeological reconstructions. Original painted comic art and complete Hebrew localization remain outstanding.
 - No Wikipedia articles used as historical sources. Wikimedia Commons is used only for public-domain artwork records. Grokipedia remains a preferred tertiary reference when independently accessible; primary texts and scholarship take priority.

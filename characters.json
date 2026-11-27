@@ -9,7 +9,13 @@
     "The conqueror whose campaigns transformed the political and linguistic geography of the eastern Mediterranean.",
     "A son of Philip II of Macedon, Alexander inherited a powerful kingdom and led campaigns against the Persian Empire. His sudden death at Babylon left no stable succession. The kingdoms of his successors formed the world in which the Maccabees later lived. He was not a participant in their revolt.",
     "Empire building · historical context",
-    "oxford"
+    "oxford",
+    [
+      "Philip II's son inherited Macedon's army and claim to leadership of the Greek world. His campaigns across the Persian Empire made Greek-speaking courts and cities prominent across western Asia. The dynasties that emerged after his death were not a single united Greek state.",
+      "His connection to the Maccabean revolt is indirect, through the political and cultural world his successors inherited.",
+      "Do not treat Alexander as the author of Antiochus IV's religious policies.",
+      "metseleucid"
+    ]
   ],
   [
     "antiochus3",
@@ -21,7 +27,13 @@
     "The king who brought Judea under Seleucid rule.",
     "Antiochus III rebuilt much of the kingdom's authority and wrested control of Judea from the Ptolemies around 200 BCE. Rome defeated him at Magnesia in 190 BCE; the resulting settlement constrained his kingdom. His reign provides essential contrast to the persecution ordered by his son Antiochus IV.",
     "Conquest · imperial overstretch",
-    "oxford"
+    "oxford",
+    [
+      "The father of Antiochus IV and Seleucus IV expanded the kingdom's influence and brought Judea under Seleucid authority. The loss to Rome at Magnesia and the subsequent Treaty of Apamea imposed major constraints on his dynasty.",
+      "The shift from Ptolemaic to Seleucid rule set the institutional context for the later dispute in Jerusalem.",
+      "The details of specific privileges granted to Judea in the royal documents preserved by Josephus are debated.",
+      "metseleucid"
+    ]
   ],
   [
     "onias",
@@ -33,7 +45,13 @@
     "The high priest remembered for devotion to the ancestral law.",
     "Onias was displaced by his brother Jason early in the reign of Antiochus IV. Second Maccabees depicts him opposing corruption and being killed after seeking sanctuary. His memory appears in Judah's vision before the final victory over Nicanor. His biography reaches us through a deeply sympathetic ancient account rather than independent personal documents.",
     "Temple legitimacy · martyr-like memory",
-    "2:4"
+    "2:4",
+    [
+      "A member of the Oniad priestly family, Onias is remembered in Second Maccabees as an opponent of abuse of the Temple's resources. His removal and death precede the revolt, and he appears again in a vision attributed to Judah before Nicanor's defeat.",
+      "His story links the defense of the sanctuary to the question of legitimate priesthood.",
+      "Our picture comes predominantly from an ancient account that presents him as exceptionally righteous.",
+      "2:4"
+    ]
   ],
   [
     "jason",
@@ -45,7 +63,13 @@
     "The priest who sought to remake Jerusalem's civic institutions.",
     "Jason, the brother of Onias III, secured royal appointment through financial promises. He sponsored a gymnasium and sought civic privileges associated with Antioch. Displaced by Menelaus, he later attempted to regain Jerusalem by force. His reform agenda is described chiefly by hostile sources, so his personal religious convictions cannot be reconstructed with confidence.",
     "Royal patronage · civic integration",
-    "2:4"
+    "2:4",
+    [
+      "Jason was Onias III's brother and obtained the high priesthood with the approval of Antiochus IV. His civic reforms brought new institutions and status to Jerusalem's elite. After losing the office to Menelaus, he attempted to regain control during the king's Egyptian campaign.",
+      "His rivalry helped turn a dispute over Jewish public life into a wider political crisis.",
+      "Second Maccabees strongly condemns him; his own explanation of his policies does not survive.",
+      "2:4"
+    ]
   ],
   [
     "menelaus",
@@ -57,7 +81,13 @@
     "A controversial royal appointee at the center of Jerusalem's crisis.",
     "He displaced Jason by offering the king more money. Second Maccabees associates him with misuse of sacred property and the murder of Onias. He remained entangled with royal politics during the persecution, and the same book reports his execution under Antiochus V. His ancestry and motives are debated; his portrayal in the text is highly polemical.",
     "Royal patronage · disputed legitimacy",
-    "2:4"
+    "2:4",
+    [
+      "Menelaus displaced Jason through royal patronage and became a focus of opposition over the Temple and high priesthood. Second Maccabees associates his circle with the death of Onias and later describes his own execution under the young king Antiochus V.",
+      "The dispute over his office made the question of royal power over Jewish worship especially urgent.",
+      "His ancestry, motives and precise responsibility for the persecution are disputed.",
+      "2:13"
+    ]
   ],
   [
     "antiochus",
@@ -69,7 +99,13 @@
     "The principal royal antagonist of the revolt.",
     "A son of Antiochus III, he had spent time as a hostage in Rome before taking the throne. His Egyptian campaigns brought him into conflict with Roman diplomacy. The Books of Maccabees attribute the violent suppression of Jewish practices to his government. Historians debate the relative weight of local conflict, state security and royal religious ideology. He died during an eastern campaign in 164 BCE, before the revolt was extinguished.",
     "Imperial authority · persecution",
-    "1:1"
+    "1:1",
+    [
+      "Son of Antiochus III, Antiochus IV succeeded to a kingdom still negotiating the consequences of Roman dominance. He intervened in Egypt and was compelled to withdraw. His rule in Judea became associated with the interruption of traditional worship and coercive decrees. He died during an eastern campaign, leaving a young heir.",
+      "His attempt to impose royal authority on the Jewish religious order produced the crisis commemorated at Hanukkah.",
+      "Scholars disagree about the contribution of religious ideology, fiscal pressure, revolt and local elites to his policies.",
+      "honigman"
+    ]
   ],
   [
     "popillius",
@@ -81,7 +117,13 @@
     "The Roman envoy who confronted Antiochus in Egypt.",
     "A Roman consul and diplomat, Popillius confronted Antiochus IV near Alexandria in 168 BCE and conveyed Rome's demand that he withdraw. Ancient accounts remember the encounter as a striking display of Roman influence. He had no command in the Maccabean revolt, but his role illuminates the external constraints on the Seleucid king.",
     "Diplomacy · geopolitical pressure",
-    "oxford"
+    "oxford",
+    [
+      "A Roman senator and envoy, Popillius represented the republic during its intervention in the conflict between Antiochus IV and the Ptolemies. Polybius describes the encounter in Egypt in which he demanded compliance with the Senate's decision.",
+      "His role reveals that the Seleucid king was constrained by a power greater than himself, even while he dominated Judea.",
+      "The encounter is documented in ancient historical writing; its psychological effect on Antiochus cannot establish the cause of the Judean persecution.",
+      "polybius"
+    ]
   ],
   [
     "scribe",
@@ -93,7 +135,13 @@
     "An elderly teacher remembered for refusing forced apostasy.",
     "In Second Maccabees 6, Eleazar rejects both prohibited food and the proposal to pretend to eat it. The account presents his refusal as a duty toward younger generations. He is not the same person as Eleazar, Judah's brother. His life outside this narrative is unknown.",
     "Conscience · integrity",
-    "2:6"
+    "2:6",
+    [
+      "The elderly Eleazar is the central figure of 2 Maccabees 6. He is offered a way to appear to comply while avoiding the prohibited food, but the author presents him as refusing to mislead the younger generation.",
+      "He embodies resistance through conscience rather than military command.",
+      "His age and speeches belong to the literary narrative; little independent biographical information is available.",
+      "2:6"
+    ]
   ],
   [
     "mother",
@@ -105,7 +153,13 @@
     "The unnamed mother of the martyrdom narrative.",
     "Second Maccabees 7 describes her and her sons refusing the king's demands and dying for their convictions. Their speeches articulate resurrection and trust in God's justice. Later Jewish traditions give her various names, including Hannah. No contemporary independent biography survives. The story honors religious resistance outside the battlefield.",
     "Faith · resurrection · courage",
-    "2:7"
+    "2:7",
+    [
+      "The mother in 2 Maccabees 7 encourages her sons to remain faithful under coercion. The speeches attributed to her appeal to the Creator and the restoration of life. A related narrative is preserved in the Babylonian Talmud.",
+      "She stands for the Jewish families who endured the crisis without being recorded as generals or officials.",
+      "The oldest Maccabean account does not give her the name Hannah. Later traditions name her differently.",
+      "2:7"
+    ]
   ],
   [
     "mattathias",
@@ -117,7 +171,13 @@
     "Father of the revolt and of five sons who carried it forward.",
     "First Maccabees places him in Modi'in and identifies him with the priestly division of Joarib. His rejection of compelled sacrifice led to violence and flight. He gathered supporters, endorsed self-defense on Shabbat and designated Judah for military leadership and Simon for counsel. His resistance founded a movement, though the book also describes coercive acts against fellow Jews.",
     "Covenant · founder · religious resistance",
-    "1:2"
+    "1:2",
+    [
+      "First Maccabees identifies Mattathias as a priest of the family of Joarib who lived at Modi'in. His five sons were John, Simon, Judah, Eleazar and Jonathan. After rejecting royal demands, the family abandoned its home and became the visible leadership of a growing resistance coalition. The book gives him a final testament invoking Israel's ancestors and entrusting leadership to his sons.",
+      "He transformed an immediate religious refusal into a movement that could survive his own death.",
+      "His age, appearance and private life are not independently known. The account also reports coercion against other Jews by his followers.",
+      "1:2"
+    ]
   ],
   [
     "judah",
@@ -129,7 +189,13 @@
     "The Hammer: defender of Jewish worship and military leader of the revolt.",
     "Judah succeeded his father Mattathias around 166 BCE. The sources record victories against Apollonius, Seron, imperial expeditions at Emmaus and Beth Zur, and Nicanor at Adasa. He restored the Temple in 164 BCE, but later suffered defeat at Beth Zechariah and died at Elasa. He pursued Roman friendship and helped turn a local uprising into a durable political movement. His exact birth date and appearance are unknown.",
     "Leadership · faith · endurance",
-    "1:3"
+    "1:3",
+    [
+      "Judah inherited the military leadership after Mattathias's death and became the central commander of the rebellion. The early victories, the defeat of major royal expeditions and the dedication of the Temple established his reputation. He continued to confront royal forces after the festival began, suffered reverses and sought external political recognition. His death at Elasa left the family and movement in danger.",
+      "His achievement was the restoration of Jewish worship and the creation of a resistance movement that could continue under his brothers.",
+      "His birth date, appearance, exact speeches and detailed command decisions are not recoverable. The meaning of his epithet is debated.",
+      "1:9"
+    ]
   ],
   [
     "simon",
@@ -141,7 +207,13 @@
     "The last surviving brother and architect of independence.",
     "Simon served alongside Judah and Jonathan, led regional campaigns and took responsibility for the movement after Jonathan's capture. He obtained tribute relief from Demetrius II, secured the Acra, and was recognized as leader and high priest in 140 BCE. His rule gave the Hasmonean polity durable institutions. He was killed by his son-in-law Ptolemy; John Hyrcanus succeeded him.",
     "Statecraft · fortifications · independence",
-    "1:13"
+    "1:13",
+    [
+      "Simon took responsibility for the movement after Jonathan's capture. The surviving account credits him with consolidating political autonomy, receiving relief from royal demands and ending the continued presence of the hostile stronghold at Jerusalem. A public decree recognized his leadership and high priesthood. He was later killed in a family-related betrayal, and his son John Hyrcanus succeeded him.",
+      "The political independence for which the earlier revolt laid foundations became an institutional reality under Simon.",
+      "The decree is preserved in a dynastic history favorable to him; we have limited evidence about opposition to its terms.",
+      "1:14"
+    ]
   ],
   [
     "jonathan",
@@ -153,7 +225,13 @@
     "The survivor who turned imperial rivalries into Jewish leverage.",
     "After Judah's death he led the resistance through conflict with Bacchides. Competing Seleucid rulers offered him concessions, and Alexander Balas appointed him high priest in 152 BCE. He combined military leadership with diplomacy, strengthening Jewish autonomy. Tryphon captured him under false assurances and later killed him. His career reveals the transition from revolt to government.",
     "Negotiation · resilience · priesthood",
-    "1:9"
+    "1:9",
+    [
+      "Jonathan was chosen to lead the movement after Judah's death. His later career unfolded during the struggles between rival Seleucid claimants, who sought his support. Alexander Balas recognized him as high priest in 152 BCE. Jonathan became a powerful political actor, but was captured and killed in Tryphon's struggle for power.",
+      "He preserved the resistance through its most vulnerable years and broadened its political authority.",
+      "The religious legitimacy of his appointment cannot be assumed from the court's recognition alone.",
+      "1:10"
+    ]
   ],
   [
     "eleazar",
@@ -165,7 +243,13 @@
     "Judah's brother remembered for his death at Beth Zechariah.",
     "One of the five sons of Mattathias, Eleazar appears most prominently in First Maccabees 6. He attacked a war elephant he believed carried the king and died during the battle. The ancient account interprets the act as an attempt to save his people and win enduring honor. Little else is known about his life.",
     "Sacrifice · courage",
-    "1:6"
+    "1:6",
+    [
+      "One of Mattathias's five sons, Eleazar is remembered primarily for his death during the major renewed royal campaign. First Maccabees presents his sacrifice as intended to protect his people, but the larger engagement ended in defeat.",
+      "He represents the limits of individual courage in a conflict whose outcome depended on much more than heroism.",
+      "His earlier military career and personal life are poorly documented.",
+      "1:6"
+    ]
   ],
   [
     "john",
@@ -177,7 +261,13 @@
     "The brother whose death threatened the movement after Elasa.",
     "John is named first among Mattathias's five sons. First Maccabees 9 describes him being sent to safeguard the movement's possessions with Nabataean allies, and being killed by the sons of Jambri. His brothers retaliated. Surviving sources give few details about his earlier life or responsibilities.",
     "Family · logistics · loyalty",
-    "1:9"
+    "1:9",
+    [
+      "John Gaddi was one of the five sons of Mattathias. First Maccabees recounts his death during the period when Jonathan was attempting to preserve the movement after Judah's fall.",
+      "His story shows that the family continued to suffer major losses after Hanukkah's first celebration.",
+      "The sources provide little information about his upbringing or independent responsibilities.",
+      "1:9"
+    ]
   ],
   [
     "apollonius",
@@ -189,7 +279,13 @@
     "An early imperial opponent defeated by Judah.",
     "First Maccabees 3 describes Apollonius assembling a force against the rebels and being killed in the encounter. Judah reportedly took his sword. Several ancient figures bore this common Greek name, making identification with other officials uncertain. The battle's location is not securely known.",
     "Provincial command · uncertain identity",
-    "1:3"
+    "1:3",
+    [
+      "The Apollonius encountered by Judah in First Maccabees is associated with an early royal defeat. Several people named Apollonius appear in the ancient sources, and their identities should not be casually combined.",
+      "His defeat marks an early stage in Judah's emergence as a recognized commander.",
+      "His exact relationship to other officials of the same name and the details of his earlier career are uncertain.",
+      "1:3"
+    ]
   ],
   [
     "seron",
@@ -201,7 +297,13 @@
     "Commander associated with the defeat at Beth Horon.",
     "First Maccabees calls him a commander of the Syrian army and depicts him undertaking an expedition to suppress Judah. The resulting defeat established the rebels' reputation. Beyond this episode, biographical information is sparse; the text does not allow a confident reconstruction of his career or appearance.",
     "Expeditionary command",
-    "1:3"
+    "1:3",
+    [
+      "Seron appears in First Maccabees as a commander of the royal forces who confronted Judah near Beth Horon. The ancient narrative contrasts the material weakness of the rebels with confidence in divine assistance.",
+      "The encounter helped establish the reputation of the new leadership.",
+      "There is little independent evidence for his origins, rank beyond the description given by the source, or private motives.",
+      "1:3"
+    ]
   ],
   [
     "lysias",
@@ -213,7 +315,13 @@
     "Regent and commander of the empire's major campaigns in Judea.",
     "Entrusted with western affairs while Antiochus IV campaigned in the east, Lysias sent expeditions against the rebels and later led armies himself. As regent to Antiochus V, he faced simultaneous pressure in Judea and at the royal court. He negotiated a settlement permitting ancestral law. Demetrius I's seizure of power ended his life.",
     "Imperial command · negotiation",
-    "1:6"
+    "1:6",
+    [
+      "Lysias served in the senior leadership of the Seleucid monarchy during Antiochus IV's eastern absence and later the minority of Antiochus V. He faced the task of maintaining royal authority in Judea while the succession became unstable. His later settlement with the Jews did not end the conflict over political autonomy. Demetrius I displaced the young king and Lysias.",
+      "His campaigns reveal the material advantage of the monarchy as well as the limits imposed by its other commitments.",
+      "The sequence of his campaigns and negotiations is not identical in the two books of Maccabees.",
+      "1:6"
+    ]
   ],
   [
     "ptolemy",
@@ -225,7 +333,13 @@
     "A senior official named among the leaders of the Emmaus expedition.",
     "First Maccabees 3 names Ptolemy alongside Nicanor and Gorgias in the force selected to campaign in Judea. Second Maccabees identifies him in connection with Coele-Syria and Phoenicia. He should not be confused with the Ptolemaic kings of Egypt or Simon's later son-in-law Ptolemy.",
     "Provincial administration · expedition",
-    "1:3"
+    "1:3",
+    [
+      "Ptolemy son of Dorymenes is named by the ancient accounts in connection with the royal response to Judah. He belongs to the network of officials and commanders whose authority linked local conflicts to the Seleucid administration.",
+      "His presence demonstrates that the imperial response was not the work of a single antagonist.",
+      "His exact role differs across the narratives, and the name Ptolemy is shared by other figures.",
+      "2:8"
+    ]
   ],
   [
     "gorgias",
@@ -237,7 +351,13 @@
     "An experienced commander in the imperial expedition at Emmaus.",
     "First Maccabees identifies Gorgias as one of the selected commanders and later associates him with fighting in Idumea. Second Maccabees also describes a governor of Idumea of that name. The sources document episodes of command but leave most of his biography unknown.",
     "Field command · imperial service",
-    "1:4"
+    "1:4",
+    [
+      "Gorgias was among the commanders involved in the royal expedition associated with Emmaus. He reappears in narratives of later conflict in the region. His career illustrates the capacity of the Seleucid state to deploy experienced officers in a provincial conflict.",
+      "He was an important military opponent during the period when Judah's movement began to threaten royal control.",
+      "The surviving narratives do not supply a full biography or independently verified military service record.",
+      "1:4"
+    ]
   ],
   [
     "nicanor",
@@ -249,7 +369,13 @@
     "The general whose defeat was celebrated on 13 Adar.",
     "Nicanor appears in the campaigns against Judah under Antiochus IV and later under Demetrius I. The ancient books give differing accounts of his relations with Judah and his threats against the Temple. His death at Adasa inspired the observance of Nicanor's Day. Second Maccabees ends its main narrative with this victory.",
     "Field command · Temple confrontation",
-    "1:7"
+    "1:7",
+    [
+      "Nicanor appears among royal commanders and later becomes Judah's principal opponent under Demetrius I. Second Maccabees describes an initial accommodation that collapsed amid pressures from the court. His death led to a festival commemorated on 13 Adar.",
+      "His defeat became a separate Jewish commemoration associated with the protection of the Temple.",
+      "The two Maccabean accounts differ in their treatment of his relationship with Judah. His private thoughts and conversations are not independently known.",
+      "2:14"
+    ]
   ],
   [
     "antiochus5",
@@ -261,7 +387,13 @@
     "A young king overshadowed by his regent and rival claimants.",
     "The son of Antiochus IV succeeded to the throne while still a child. Lysias exercised power on his behalf. The reign included the Beth Zechariah campaign and a negotiated settlement with Judea. Demetrius I returned from Rome, seized power and had Antiochus and Lysias killed. The child ruler's personal responsibility should not be conflated with that of his regent.",
     "Dynastic succession · vulnerability",
-    "1:6"
+    "1:6",
+    [
+      "Antiochus V was the young son of Antiochus IV. The regency of Lysias dominated his short reign, during which a major royal campaign against Judea ended in a negotiated settlement. Demetrius I displaced him in 162 BCE.",
+      "The instability surrounding his reign created conditions in which military action and political negotiation became inseparable.",
+      "Policies attributed to the child king must be understood in the context of the adults who governed on his behalf.",
+      "1:6"
+    ]
   ],
   [
     "philip",
@@ -273,7 +405,13 @@
     "A rival to Lysias for authority over the young king's inheritance.",
     "First Maccabees 6 describes Antiochus IV entrusting Philip with royal insignia and responsibility for his son. News of Philip's return from the east influenced Lysias's willingness to settle affairs in Judea. The details of Philip's career and fate are complicated by differing ancient accounts.",
     "Court rivalry · regency",
-    "1:6"
+    "1:6",
+    [
+      "Philip was associated with the dying Antiochus IV and a competing claim to authority over the young king. His conflict with Lysias appears in the narrative of the renewed war in Judea.",
+      "His rivalry contributed to the pressures on the royal administration.",
+      "The accounts provide fragmentary evidence about his office and the chronology of his actions.",
+      "1:6"
+    ]
   ],
   [
     "demetrius",
@@ -285,7 +423,13 @@
     "The returned royal claimant who renewed pressure on Judea.",
     "Son of Seleucus IV, Demetrius had been held in Rome and escaped to claim the throne. His government supported Alcimus and sent commanders including Nicanor and Bacchides against Judah. Alexander Balas challenged his rule; Demetrius died in the resulting civil war. The instability created opportunities later exploited by Jonathan.",
     "Dynastic legitimacy · renewed intervention",
-    "1:7"
+    "1:7",
+    [
+      "A son of Seleucus IV, Demetrius spent years in Rome as a hostage before securing the Seleucid throne. His accession displaced Antiochus V and Lysias. His support of Alcimus and deployment of royal commanders reopened pressure on Judah.",
+      "He restored a more aggressive royal challenge to the movement after the Temple dedication.",
+      "The descriptions of policy in Maccabees represent the experiences and interests of Judean writers, rather than a complete royal archive.",
+      "1:7"
+    ]
   ],
   [
     "alcimus",
@@ -297,7 +441,13 @@
     "A high priest whose claim divided the Jewish community.",
     "He sought Demetrius I's backing and received military support. First Maccabees portrays him as treacherous, while acknowledging that some Jews accepted him as a priest of Aaron's descent. He was an opponent of Judah's faction. The sources are partisan and his private convictions cannot be confidently established.",
     "Priestly legitimacy · collaboration",
-    "1:7"
+    "1:7",
+    [
+      "Alcimus sought the high priesthood with support from Demetrius I. First Maccabees recounts that some religious Jews initially trusted his priestly qualifications, then describes a betrayal and later his death.",
+      "His career exposes the conflict between priestly ancestry, recognition by the monarchy and the trust of the Jewish community.",
+      "The ancient writers strongly oppose him, and no comparable account from his own supporters survives.",
+      "1:7"
+    ]
   ],
   [
     "bacchides",
@@ -309,7 +459,13 @@
     "The commander whose expedition ended Judah's life.",
     "A senior royal official under Demetrius I, Bacchides supported Alcimus and led multiple expeditions in Judea. Judah was killed in the battle of Elasa against his forces. Bacchides established fortified positions, later reached an accommodation with Jonathan and withdrew. The account shows imperial coercion and political settlement as complementary instruments.",
     "Field command · consolidation",
-    "1:9"
+    "1:9",
+    [
+      "Bacchides served Demetrius I and appears repeatedly in the accounts of the struggle after the Temple dedication. His expedition defeated Judah at Elasa, and his later dealings with Jonathan became part of the movement's survival and reorganization.",
+      "He was the royal commander who inflicted the decisive personal loss on the Maccabean leadership.",
+      "His early life, full service record and exact campaign logistics are not preserved.",
+      "1:9"
+    ]
   ],
   [
     "balas",
@@ -321,7 +477,13 @@
     "The pretender whose need for allies empowered Jonathan.",
     "Claiming descent from Antiochus IV, Alexander challenged Demetrius I and gained the throne. Before securing victory he granted Jonathan the high priesthood and royal favor. His reign became embroiled in renewed struggles and ended with his death in 145 BCE. His claims to ancestry were disputed.",
     "Civil war · patronage",
-    "1:10"
+    "1:10",
+    [
+      "Alexander Balas asserted a claim to the Seleucid throne as a purported son of Antiochus IV. In his competition with Demetrius I, he sought the allegiance of Jonathan and offered him the high priesthood.",
+      "His need for regional support helped transform Jonathan from resistance leader into a recognized political and religious authority.",
+      "The authenticity of his claimed ancestry was contested; royal recognition does not itself settle the legitimacy of Jonathan's priesthood.",
+      "1:10"
+    ]
   ],
   [
     "tryphon",
@@ -333,7 +495,13 @@
     "The ambitious general who captured Jonathan.",
     "Tryphon advanced the cause of the young Antiochus VI before assuming royal power himself. First Maccabees recounts how he seized Jonathan after assurances of friendship and later had him killed. The episode exposed the limits of diplomatic trust and prompted Simon's rise to leadership.",
     "Court intrigue · betrayal",
-    "1:12"
+    "1:12",
+    [
+      "Tryphon emerged as a powerful military and political figure after Alexander Balas's fall. He used the claim of the young Antiochus VI before establishing his own royal authority. First Maccabees describes his capture and killing of Jonathan.",
+      "His actions removed another Maccabean brother and accelerated Simon's succession.",
+      "The Judean narrative presents his dealings as treacherous, but the private calculations behind them are not preserved.",
+      "1:13"
+    ]
   ],
   [
     "demetrius2",
@@ -345,7 +513,13 @@
     "The king whose concession helped mark Jewish independence.",
     "Son of Demetrius I, he competed for control of the Seleucid state and benefited from shifting alliances. Simon obtained a remission of tribute under his rule. His own authority was interrupted by captivity in Parthia, and his later return did not restore lasting stability. Judean autonomy grew amid this fragmentation.",
     "Royal concessions · imperial fragmentation",
-    "1:13"
+    "1:13",
+    [
+      "Demetrius II was a son of Demetrius I and a rival of the political faction associated with Tryphon. First Maccabees records his concession of relief from tribute to Simon. His subsequent reigns were interrupted by captivity and renewed dynastic conflict.",
+      "His formal concession is part of the evidence for the emergence of Judean independence around 142 BCE.",
+      "The transition to autonomy was a process, not a single universally agreed moment of statehood.",
+      "1:13"
+    ]
   ],
   [
     "hyrcanus",
@@ -357,7 +531,13 @@
     "Simon's son and consolidator of the Hasmonean state.",
     "He succeeded Simon after the assassination of his father and brothers. His long reign saw territorial expansion and changes in the relationship between Judea and its neighbors. Josephus describes the incorporation of Idumea with requirements of Jewish observance. His career illustrates the difficult transition from resistance to the exercise of sovereign power.",
     "State consolidation · expansion",
-    "oxford"
+    "oxford",
+    [
+      "John Hyrcanus succeeded his father Simon after the latter's death. His long rule expanded the Hasmonean state's power and brought new questions about its territorial policies and the incorporation of neighboring populations. Later sources describe his rule in much greater detail than First Maccabees.",
+      "He inherited the institutions created by the revolt and transformed them into a larger regional state.",
+      "Later literary narratives and archaeological evidence need to be compared; the achievements of the revolt do not imply approval of every later policy.",
+      "posen"
+    ]
   ],
   [
     "jannaeus",
@@ -369,6 +549,12 @@
     "A later Hasmonean king whose rule exposed the costs of dynastic power.",
     "A son of John Hyrcanus, he combined kingship and the high priesthood and expanded Hasmonean territory. His reign also witnessed intense internal Jewish conflict, including opposition associated with the Pharisees. His story belongs to the later dynasty, not the Hanukkah battles, but it provides a sobering epilogue to the struggle for freedom.",
     "Expansion · civil conflict",
-    "oxford"
+    "oxford",
+    [
+      "Alexander Jannaeus was a later Hasmonean king and high priest whose reign featured territorial expansion and violent internal conflicts. He lived well after the events that founded Hanukkah.",
+      "His career illustrates the tension between the revolt's defense of Jewish communal life and the exercise of dynastic power.",
+      "He should not be treated as a participant in the Maccabean revolt or as representative of every Hasmonean ruler.",
+      "posen"
+    ]
   ]
 ]
