@@ -78,6 +78,15 @@ class ContentTests(unittest.TestCase):
         self.assertIn("srcset=", template)
         self.assertIn("raster-fallback", template)
 
+    def test_jewish_text_source_policy(self):
+        for filename in ("index.template.html", "index.html"):
+            site = (ROOT / filename).read_text()
+            for domain in ("usccb.org", "catholiclibrary.org", "openlxx.com"):
+                self.assertNotIn(domain, site)
+            self.assertIn("https://www.sefaria.org/The_Book_of_Maccabees_", site)
+            self.assertIn("https://www.sefaria.org/The_Antiquities_of_the_Jews.12", site)
+            self.assertIn("Kahana_Translation", site)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
