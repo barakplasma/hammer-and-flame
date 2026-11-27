@@ -72,3 +72,7 @@ Eight new panoramic panels (16 responsive assets) are committed. The Emmaus, Bet
 ### Batch 06 and editorial pass 04
 
 Eight additional illustrations cover the renewed imperial expedition, negotiations, Nicanor's era and Judah's death. The 30 revised scenes are documented in [editorial pass 04](docs/editorial-pass-04.md). Artwork is automatically transferred and verified before committing.
+
+### Editorial pass complete
+
+The first developmental edit now covers all 16 chapters and 156 narrative scenes. See [the final editorial pass](docs/editorial-pass-05.md). A dedicated source/chronology audit and copyedit remain separate tasks.
