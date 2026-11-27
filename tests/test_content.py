@@ -115,6 +115,18 @@ class ContentTests(unittest.TestCase):
         for marker in (".webtoon-chapter .quote > .original", ".webtoon-chapter .quote > .translation", ".profile-strip .char > h3", ".profile-strip .char > .native", ".profile-strip .char > .tag", ".profile-strip .char > p", ".profile-strip .char .card-dates", "lang:el.lang", "function blockSpeechParts", "item.originalLanguage"):
             self.assertIn(marker, template)
 
+    def test_toddler_illustrations(self):
+        template = (ROOT / "index.template.html").read_text()
+        locale = json.loads((ROOT / "en.json").read_text())
+        ids = json.loads(re.search(r'const toddlerArtwork=(\[.*?\]);', template).group(1))
+        catalog = json.loads(re.search(r'const artworkCatalog=(\{.*?\});', template).group(1))
+        self.assertEqual(len(ids), len(locale["toddler"]))
+        self.assertEqual(len(ids), len(set(ids)))
+        for key in ids:
+            self.assertEqual(catalog[key]["type"], "storybook")
+            self.assertTrue((ROOT / "assets/art" / f"{key}-480.webp").is_file())
+        self.assertIn("rasterArt(toddlerArtwork[i]", template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()

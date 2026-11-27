@@ -134,3 +134,17 @@ Eight wide panels in 480px and 760px WebP, with 16 verified Git blob hashes. The
 - `generations-of-light`: Symbolic multigenerational Jewish family celebrating Hanukkah by lamplight.
 
 Eight panoramic illustrations in 480px and 760px WebP. All sixteen Git blob hashes verified. The coins, diadem, architecture and ritual arrangements are imaginative and not evidence of historic artifacts or correct ritual practice.
+
+## Batch 08 — toddler storybook
+
+- `kid-family-480.webp`: A happy family in the hills of Israel.
+- `kid-traditions-480.webp`: A family learning from a Torah scroll by candlelight.
+- `kid-hard-time-480.webp`: Parents comforting their worried children.
+- `kid-brave-family-480.webp`: People helping a neighbor with a basket of bread.
+- `kid-clean-temple-480.webp`: People working together to clean the Temple courtyard.
+- `kid-oil-480.webp`: A little clay oil lamp shining beside a jug.
+- `kid-celebration-480.webp`: Families celebrating the restored Temple and its glowing menorah.
+- `kid-hanukkah-480.webp`: A family smiling together while lighting Hanukkah candles.
+- `kid-goodnight-480.webp`: A candle shining beside a window filled with stars.
+
+Nine watercolor-style panels for the nine toddler pages, cropped from a 3×3 sheet and modestly resized to 480px square. All hashes verified. Ancient scenes include symbolic, later ritual conventions; the illustrations are not historical or instructional reconstructions. Separate from adult art.
