@@ -155,6 +155,15 @@ class ContentTests(unittest.TestCase):
             self.assertEqual(image[8:12], b"WEBP")
             self.assertEqual(hashlib.sha256(image).hexdigest(), entry["sha256"])
 
+    def test_methodology_and_inline_references(self):
+        template = (ROOT / "index.template.html").read_text()
+        for marker in ("How this story was created", "Numbered references", "Additional recorded research lookups", "function footnote(k)", "footnote(p[2])", "footnote(q[4])", "footnotes(summaryReferences[i])", "data-footnote", "projectRepo"):
+            self.assertIn(marker, template)
+        records = json.loads(re.search(r'const auditResearch=(\[.*?\]);', template).group(1))
+        self.assertGreater(len(records), 40)
+        self.assertEqual(len(records), len({r["url"] for r in records}))
+        self.assertTrue(all(r["url"].startswith("https://") for r in records))
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
