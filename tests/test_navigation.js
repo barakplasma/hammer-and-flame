@@ -27,6 +27,17 @@ const {chromium,webkit,devices}=require('playwright');
    await page.waitForFunction(()=>document.querySelector('#expandedImage').naturalWidth>0);
    await page.locator('#closeImageViewer').tap();
    await page.waitForSelector('#imageViewer[open]',{state:'detached'});
+   const note=page.locator('[data-audio-scene="prologue:0"] .footnote a').first();
+   await note.scrollIntoViewIfNeeded();
+   const target=await note.getAttribute('data-footnote');
+   assert(target.startsWith('adult-ref-'));
+   await note.tap();
+   await page.waitForFunction(id=>location.hash==='#'+id&&!restoringReading,target);
+   assert(await page.locator('#'+target+' a').count());
+   await page.goBack();
+   await page.waitForFunction(()=>!location.hash.startsWith('#adult-ref-')&&!restoringReading);
+   assert(await note.count());
+   assert(await page.locator('.methodology a[href="https://github.com/barakplasma/hammer-and-flame"]').count());
    assert.deepEqual(errors,[]);
    console.log(name+' bookmark and touch image viewer passed ('+hash+')');
   }finally{await browser.close()}
