@@ -29,3 +29,9 @@ jobs:
 
       - name: Test pronunciation routing
         run: node tests/test_speech.js
+      - name: Test touch navigation in Chromium and WebKit
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium webkit
+          python -m http.server 8765 --bind 127.0.0.1 &
+          node tests/test_navigation.js
