@@ -33,6 +33,42 @@ SOURCES = {
         "id": "1916.975.a",
     },
 }
+SOURCES.update({
+    "antiochus-iii-coin": {
+        "person": "antiochus3",
+        "title": "Antiochus III the Great on a royal coin",
+        "date": "222–187 BCE",
+        "credit": "British Museum; photograph by Marco Prins / Livius",
+        "license": "CC0 1.0",
+        "record": "https://www.livius.org/pictures/a/greek-portraits/antiochus-iii-the-great-coin/",
+        "description": "The diademed royal profile is an ancient official portrait.",
+        "provider": "direct",
+        "url": "https://www.livius.org/site/assets/files/17382/coin_antiochus_iii_the_great.jpg"
+    },
+    "antiochus-iv-coin": {
+        "person": "antiochus",
+        "title": "Royal portrait of Antiochus IV Epiphanes",
+        "date": "175–164 BCE",
+        "credit": "Antioch Museum; photograph by Marco Prins / Livius",
+        "license": "CC0 1.0",
+        "record": "https://www.livius.org/pictures/a/greek-portraits/antiochus-iv-epiphanes-coin/",
+        "description": "Ancient coin portrait of the Seleucid ruler associated with the persecution in Judea.",
+        "provider": "direct",
+        "url": "https://www.livius.org/site/assets/files/37212/coin_antiochus_iv_musant.jpg"
+    },
+    "demetrius-ii-drachm": {
+        "person": "demetrius2",
+        "title": "Silver drachm of Demetrius II Nicator",
+        "date": "c. 145–141 BCE",
+        "credit": "The Metropolitan Museum of Art, Bequest of Charles K. Wilkinson, 1986, 1987.481.1",
+        "license": "Public Domain",
+        "record": "https://www.metmuseum.org/art/collection/search/328095",
+        "description": "Probably depicts Demetrius II; clean-shaven portrait from his first reign, relevant to the Maccabean narrative.",
+        "provider": "met",
+        "id": 328095
+    }
+})
+
 def fetch(url):
     req = Request(url, headers={"User-Agent": "Hammer-and-Flame historical art importer (educational open-access website)"})
     with urlopen(req, timeout=45) as response:
@@ -40,8 +76,12 @@ def fetch(url):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    manifest = {}
+    manifest_path = OUT / 'sources.json'
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
     for key, entry in SOURCES.items():
+        path = OUT / f'{key}.webp'
+        if key in manifest and path.exists() and hashlib.sha256(path.read_bytes()).hexdigest() == manifest[key]['sha256']:
+            continue
         if entry["provider"] == "met":
             data = json.loads(fetch(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{entry['id']}"))
             assert data["isPublicDomain"] is True
@@ -51,6 +91,10 @@ def main():
             item = next(x for x in data if x["accession_number"] == entry["id"])
             assert item["share_license_status"] == "CC0"
             url = item["images"]["web"]["url"]
+        elif entry["provider"] == "direct":
+            if entry['license'] != 'CC0 1.0' or not entry['url'].startswith('https://www.livius.org/site/assets/files/'):
+                raise ValueError('Unapproved direct image source')
+            url = entry['url']
         else:
             raise ValueError(entry["provider"])
         assert url.startswith("https://")
