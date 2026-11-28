@@ -56,7 +56,7 @@ assert.equal(missing[0].text,hebrew);
 assert.equal(missing[0].voiceURI,undefined);
 console.log('Original quotations retain their language and word offsets, even without installed voices');
 
-const artSource=html.slice(html.indexOf('function missingArt('),html.indexOf("document.addEventListener('error',event=>"));
+const artSource=html.slice(html.indexOf('function placeholderText('),html.indexOf("document.addEventListener('error',event=>"));
 const {missingArt,rasterArt}=new Function('const esc=s=>String(s).replace(/[&"<>]/g,c=>({"&":"&amp;","\\\"":"&quot;","<":"&lt;",">":"&gt;"}[c]));const artworkCatalog={known:{alt:"Known art",caption:"A specific caption",height:320}};const availableArtwork=new Set(["known"]);'+artSource+';return {missingArt,rasterArt};')();
 assert.match(missingArt('A flame & darkness'),/https:\/\/placehold\.co\/480x270/);
 assert.match(missingArt('A flame & darkness'),/alt="A flame &amp; darkness"/);
@@ -70,3 +70,13 @@ assert.match(rasterArt('known','Ignored'),/<figcaption>A specific caption<\/figc
 const catalog=JSON.parse(html.match(/const artworkCatalog=(\{.*?\});/s)[1]);
 assert(Object.values(catalog).every(a=>a.caption && a.alt));
 assert(!html.includes('Generated historical interpretation · not a reconstruction'));
+
+assert.match(missingArt('A flame shines in darkness'),/text=A%20flame%20shines%20in%20darkness/);
+assert.match(missingArt('A detailed illustration description',{caption:'The planned caption'}),/text=The%20planned%20caption/);
+assert.match(missingArt('A detailed illustration description',{caption:'The planned caption'}),/alt="A detailed illustration description"/);
+assert.match(missingArt('A long caption with enough words to wrap over multiple lines'),/%5Cn/);
+assert(!html.includes('Illustration+pending'));
+const planned=JSON.parse(html.match(/const plannedArtCaptions=(\{.*?\});/s)[1]);
+const locale=JSON.parse(readFileSync('en.json','utf8'));
+for(const ch of locale.chapters){if(!ch.direction.leadRaster)assert(planned[ch.id+':lead']);for(const j of Object.keys(ch.direction.shots)){if(!ch.direction.rasterShots?.[j])assert(planned[ch.id+':'+j]);}}
+console.log('Every planned missing scene has a descriptive placeholder caption');
