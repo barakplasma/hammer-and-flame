@@ -53,5 +53,137 @@
     "width": 752,
     "height": 1392,
     "sha256": "5f92cb59e986cff2edaed9ecd1b1c817896e41c8a63f42df742255312dffa0c7"
+  },
+  "v-altar": {
+    "id": "p1vyt74rn9rmw0d24d3vg9kz2m",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/altar-rebuilding-480.webp",
+    "description": "Priests at the rebuilt altar.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "91505b9b4708231b0a7953e3c56d89fef9b0d76890b75be4764d29d7ce5cf5c0"
+  },
+  "v-lamps": {
+    "id": "d6qz865q0nrmw0d24d3rs0q5jm",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seven-lights-480.webp",
+    "description": "The seven-branched menorah shines.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "ff78144cfa41afc3021bf877f9670ff68fa5684ec1b3362706ebbf448f5ef66a"
+  },
+  "v-garrison": {
+    "id": "28fjrcenpdrmy0d24d3sz6v0k8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A distant fortified citadel seen beyond the restored sanctuary.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "bd2d64ee4753c1815659abdec4977930f960316cfb9357fcc446df629c404ba7"
+  },
+  "v-kingdoms": {
+    "id": "nnedp4zmy5rmt0d24d3st20g7m",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seleucid-480.webp",
+    "description": "A vertical illustrated map-like vista linking Egypt, Syria and Judea, without labels.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "b228568e6b13f66df1ca3e97292e43a6781a72c4bf204b112fa06b44f3dc5cde"
+  },
+  "v-judea": {
+    "id": "tyms9nrp3nrmw0d24d4896p3q8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "Tall limestone hills, terraces and a small settlement.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "4a7a324f71c25fc917638aa9bec1deade8a83a7c9ca9911c7ff0a1d170dcf59f"
+  },
+  "v-throne": {
+    "id": "es47r79q0drmr0d24d4891spqm",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/antiochus-480.webp",
+    "description": "An empty Hellenistic throne in shadow.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "b80fe942cdeba3d6cae039e928e7b65da80643a20a8984640d3e4b12a85303c3"
+  },
+  "v-temple-court": {
+    "id": "b004d3tq2xrmy0d24d4bp22evm",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A towering Temple court with priests and worshippers.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "27a867e8fef7b7b9fa6bf4eaa94e2f7094fbca088c77c7b1b651e16ebf9a41c2"
+  },
+  "v-onias": {
+    "id": "gbng653js1rmw0d24d4912sah8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/onias-court-480.webp",
+    "description": "An abandoned priestly mantle in a quiet sanctuary courtyard; no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "94f4498fed6f4c3075229f84b905e00063b896705310bf1118dda350b28f88c7"
+  },
+  "v-temple-door": {
+    "id": "yd6zpwn4xdrmy0d24d48v1erxr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A closed sanctuary door with light seeping beneath it.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "e5dba3d88fbf970db7b4aed9134b7c27b89b9dca3b1e5a35bfaf7ba52cd9cd5c"
+  },
+  "v-city-unrest": {
+    "id": "82bv2xy30drmy0d24d49wy371m",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A tense, deserted Jerusalem street with closed doors.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "75387c052ae6900c803cbf92c2dda2e61a56e03ab7f3c3df6993ef5d32dabb11"
+  },
+  "v-sanctuary-dark": {
+    "id": "06e2qhz2csrmy0d24d4anmy5k8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/sanctuary-ruins-480.webp",
+    "description": "The desecrated sanctuary, empty and dark.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "725cc2057645043853ef8c35a08b9b22235e7364236a54682655af5e15c87c9a"
+  },
+  "v-flight": {
+    "id": "hjsxrt818srmw0d24d4s7qjvng",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "Figures departing a village into the hills, symbolic not a documented household.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "f1bed294d1c2ed0bebd9dd555720e46048dd1f4a9e52ca5b344aad380ac81802"
   }
 }
