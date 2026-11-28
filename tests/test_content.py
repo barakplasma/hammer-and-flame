@@ -172,6 +172,17 @@ class ContentTests(unittest.TestCase):
         self.assertIn("text:narrationText(el)", template)
         self.assertIn("for(const n of narrationTextNodes(el))", template)
 
+    def test_hebrew_translation_coverage(self):
+        en = json.loads((ROOT / "en.json").read_text())
+        he = json.loads((ROOT / "he.json").read_text())
+        self.assertEqual(len(he["summary"]), len(en["summary"]))
+        self.assertEqual(len(he["toddler"]), len(en["toddler"]))
+        for chapter in he["chapters"]:
+            original = next(c for c in en["chapters"] if c["id"] == chapter["id"])
+            self.assertEqual(len(chapter["panels"]), len(original["panels"]))
+        self.assertTrue(all(re.search(r"[א-ת]", p[1]) for p in he["summary"] + he["toddler"]))
+        self.assertIn("hebrew-data", (ROOT / "index.html").read_text())
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
