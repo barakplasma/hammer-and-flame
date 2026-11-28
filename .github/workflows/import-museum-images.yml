@@ -1,14 +1,14 @@
 name: Import open-access museum images
 on:
   push:
-    branches: ["editorial/museum-images"]
+    branches: ["editorial/museum-images-02"]
     paths: ["scripts/import_museum_images.py", ".github/workflows/import-museum-images.yml"]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   import:
-    if: github.ref == 'refs/heads/editorial/museum-images'
+    if: github.ref == 'refs/heads/editorial/museum-images-02'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,5 +24,5 @@ jobs:
           git add assets/historical
           if ! git diff --cached --quiet; then
             git commit -m 'Import open-access museum photographs with credits and hashes'
-            git push origin HEAD:editorial/museum-images
+            git push origin HEAD:editorial/museum-images-02
           fi
