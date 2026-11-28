@@ -84,3 +84,7 @@ Eight further illustrations cover Jonathan, Simon and the epilogue, bringing the
 ### Batch 08 — illustrated toddler edition
 
 All nine bedtime-story pages now have their own gentle storybook illustrations, with revised read-aloud prose and accessible alt text. The art is symbolic rather than archaeological or ritual instruction. The catalog contains 66 illustrations; all transfers are verified and committed automatically.
+
+### Batch 09
+
+Nine new character portraits; 75 illustrations in total, and 21 of 31 character cards illustrated.

@@ -148,3 +148,17 @@ Eight panoramic illustrations in 480px and 760px WebP. All sixteen Git blob hash
 - `kid-goodnight-480.webp`: A candle shining beside a window filled with stars.
 
 Nine watercolor-style panels for the nine toddler pages, cropped from a 3×3 sheet and modestly resized to 480px square. All hashes verified. Ancient scenes include symbolic, later ritual conventions; the illustrations are not historical or instructional reconstructions. Separate from adult art.
+
+## Batch 09 — character portraits
+
+- `alexander-480.webp`: Imagined Alexander III with wavy hair and a purple mantle.
+- `antiochus3-480.webp`: Imagined Antiochus III with a royal diadem and purple cloak.
+- `popillius-480.webp`: Imagined older Roman envoy Popillius Laenas in a light toga.
+- `eleazar-480.webp`: Imagined Eleazar Avaran in a striped mantle in the Judean hills.
+- `john-480.webp`: Imagined John Gaddi with a beard and earth-colored cloak.
+- `apollonius-480.webp`: Imagined Apollonius in armor with a red mantle.
+- `seron-480.webp`: Imagined Seron with dark wavy hair and a red cloak.
+- `lysias-480.webp`: Imagined gray-bearded Lysias in a blue mantle.
+- `ptolemy-480.webp`: Imagined Ptolemy son of Dorymenes in an ochre mantle.
+
+Nine square portraits resized to 480px. Imagined likenesses, not verified portraits.
