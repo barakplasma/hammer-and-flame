@@ -317,5 +317,137 @@
     "width": 752,
     "height": 1392,
     "sha256": "d71f07586e89114e03d88d77122c3eb6031007945cb7f29a35c0b1c4cfeaa2ae"
+  },
+  "v-camp": {
+    "id": "v3ncv98n95rmt0d24d5tnk2v48",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/emmaus-aftermath-480.webp",
+    "description": "A distant encampment viewed after the conflict; no tactical detail.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "706b7cab5624de61411eb114a8271eb9f935792fb7d15aeaa1679c8c260db378"
+  },
+  "v-refuge": {
+    "id": "58nzh1hmgdrmt0d24d5v015xq0",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A family reunited, a symbolic scene.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "048e1bbf38182341fea9b794164ed90c26798d98306b3e361f0eeabf88af72cf"
+  },
+  "v-exodus": {
+    "id": "d455tpjp45rmw0d24d5rahwe40",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Symbolic towering waters and light, no figures identifiable.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "159441a4944497ce2406ad441a79a3275ba6332b746f5094cc5f1204cad08546"
+  },
+  "v-road-jerusalem": {
+    "id": "6g4f5h3rshrmr0d24d5syrgsyr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A steep road opens toward Jerusalem in warm morning light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "916098a097e40fd650d6bc3f38e7ee82d6dfa2612ac6891b13852f19cb5b4137"
+  },
+  "v-regent": {
+    "id": "91gqxncsvnrmw0d24d5v59gt74",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/lysias-480.webp",
+    "description": "Regent beside an empty throne, symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "b90b7db86f1a64061f1451427b1d4cf60f0939784532ca32dfb1068265de85b0"
+  },
+  "v-temple-return": {
+    "id": "khhpgcxm09rmt0d24d5vwvrdyc",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "Tall gates of the sanctuary in early light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "d388269c7b055e83533aece1a3735e87c2d77a3b9dce0a625bd6e8cf79d352b0"
+  },
+  "v-oil": {
+    "id": "k8tkye6h5srmr0d24d5tk3fjwc",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "A small sealed oil jar in golden lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "62f5a740ffb7648ee4b327633faa11d63ad1cb171214d1467c65aa8d47235e01"
+  },
+  "v-hanukkah": {
+    "id": "bdcx2qzg4nrmy0d24d5tvpmbec",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/household-lamps-480.webp",
+    "description": "Hanukkah lamp in a window.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "c602dab25f256c9a2c55adcb551c53272163eeec392a58f923c06be331da14eb"
+  },
+  "v-elephant": {
+    "id": "rmmmxe0dx1rmy0d24d688ywrfc",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/royal-elephant-480.webp",
+    "description": "An imposing war elephant in tall profile, viewed from a distance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "2f49ed8e951b2e4cfccd7161a3cadb9f0c634662ce80290119677e28aff3a2f1"
+  },
+  "v-empty-robe": {
+    "id": "sgz8z1sd91rmr0d24d69jtjmwm",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/modiin-mourning-480.webp",
+    "description": "An empty cloak near a family lamp, symbolic remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "62b159472e8da2c12a90310d640ff240fa264e24188fb38fe54220d4860d5cf1"
+  },
+  "v-golden-sword": {
+    "id": "ex6s13tjfhrmt0d24d69ypcv08",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-vision-480.webp",
+    "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "776c93f75d320a95ef7a14af13a9b8d3e2e098374fde8346f480aff961b81e25"
+  },
+  "v-adasa": {
+    "id": "ktdjwbbnh5rmt0d24d699882qw",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A quiet ridge after the conflict, site disputed.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "8b52352113cecd131409a6069bc1ef348520d71a0a3c9e3aca5e268a6d18d490"
   }
 }
