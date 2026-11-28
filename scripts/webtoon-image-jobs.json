@@ -43,5 +43,113 @@
     "type": "coin-derived portrait",
     "source": "assets/historical/demetrius-ii-drachm.webp",
     "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "v-altar": {
+    "id": "p1vyt74rn9rmw0d24d3vg9kz2m",
+    "url": "https://replicate.delivery/xezq/BkbeIK9xEu0eWkvz9RTslPh9800FJfzc0rCjHES6uH6LzYMvA/tmpozgzyha6.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/altar-rebuilding-480.webp",
+    "description": "Priests at the rebuilt altar.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-lamps": {
+    "id": "d6qz865q0nrmw0d24d3rs0q5jm",
+    "url": "https://replicate.delivery/xezq/ZdYA2xsYwfVUe0luxjqJIcsc5Bm8okmsIhfWiRuMBsCazYMvA/tmptxz_eny2.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seven-lights-480.webp",
+    "description": "The seven-branched menorah shines.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-garrison": {
+    "id": "28fjrcenpdrmy0d24d3sz6v0k8",
+    "url": "https://replicate.delivery/xezq/eUufmaX4l3qbh0NezAGcxy5sKL2LfiwwYfmBykn9x06pOjx8C/tmpjyx8hz6d.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A distant fortified citadel seen beyond the restored sanctuary.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-kingdoms": {
+    "id": "nnedp4zmy5rmt0d24d3st20g7m",
+    "url": "https://replicate.delivery/xezq/5vjJz9Adfk1zFKWHCf5chBBxZdgpmfhNZkaPezMrvQv4nxYeC/tmpkzy5yw63.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seleucid-480.webp",
+    "description": "A vertical illustrated map-like vista linking Egypt, Syria and Judea, without labels.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-judea": {
+    "id": "tyms9nrp3nrmw0d24d4896p3q8",
+    "url": "https://replicate.delivery/xezq/NsrLCIKWhh5CLFEM6ue1BiQIUsNyu1M6HemOvi6qDVhGaMmXA/tmpddwavjb2.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "Tall limestone hills, terraces and a small settlement.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-throne": {
+    "id": "es47r79q0drmr0d24d4891spqm",
+    "url": "https://replicate.delivery/xezq/8ColCXVjZZ4CNJKo0ElTYIkbqJUqzIP4zFZ4fALZyf0NaMmXA/tmp_ajitru0.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/antiochus-480.webp",
+    "description": "An empty Hellenistic throne in shadow.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-court": {
+    "id": "b004d3tq2xrmy0d24d4bp22evm",
+    "url": "https://replicate.delivery/xezq/Tfkm4RckEUy0FKnLZVuq9Tj4ba9OgCZqetb2moOd7ibWaMmXA/tmp95yf6m5w.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A towering Temple court with priests and worshippers.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-onias": {
+    "id": "gbng653js1rmw0d24d4912sah8",
+    "url": "https://replicate.delivery/xezq/DSzSUro9hTKZO5lbZDfucPHMIs9nkdJeRYlZN0Iko1GiaMmXA/tmp_hrkcx4h.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/onias-court-480.webp",
+    "description": "An abandoned priestly mantle in a quiet sanctuary courtyard; no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-door": {
+    "id": "yd6zpwn4xdrmy0d24d48v1erxr",
+    "url": "https://replicate.delivery/xezq/bPeTf6L1aMmg1k7aeBXLXk5dQX2OI9W163NTnJ6nkBaV1YMvA/tmppz76op10.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A closed sanctuary door with light seeping beneath it.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-city-unrest": {
+    "id": "82bv2xy30drmy0d24d49wy371m",
+    "url": "https://replicate.delivery/xezq/wqfvbVsIPcyVWSW70vbeXovzWcBHOU8VpfcEezXmQ5CErxYeC/tmpvjcvsmsk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A tense, deserted Jerusalem street with closed doors.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-sanctuary-dark": {
+    "id": "06e2qhz2csrmy0d24d4anmy5k8",
+    "url": "https://replicate.delivery/xezq/TZUbz9yHwvY7G1WPcJBBYLppUdZVhDkJ6W5rA3q6IquuGj5F/tmpoudeou49.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/sanctuary-ruins-480.webp",
+    "description": "The desecrated sanctuary, empty and dark.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-flight": {
+    "id": "hjsxrt818srmw0d24d4s7qjvng",
+    "url": "https://replicate.delivery/xezq/2WlrKIp8CxJhDtCyRKJnsImEPL4jarVsBu24reAa7n4gNGzLA/tmpken_6j9m.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "Figures departing a village into the hills, symbolic not a documented household.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
   }
 }
