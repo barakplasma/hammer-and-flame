@@ -24,5 +24,44 @@
     "id": "1916.975.a",
     "image_source": "https://openaccess-cdn.clevelandart.org/1916.975.a/1916.975.a_web.jpg",
     "sha256": "c6108aa900a2058d89cc897b05eec3fc332b6950d305599ff0a19a82fddc4fdf"
+  },
+  "antiochus-iii-coin": {
+    "person": "antiochus3",
+    "title": "Antiochus III the Great on a royal coin",
+    "date": "222–187 BCE",
+    "credit": "British Museum; photograph by Marco Prins / Livius",
+    "license": "CC0 1.0",
+    "record": "https://www.livius.org/pictures/a/greek-portraits/antiochus-iii-the-great-coin/",
+    "description": "The diademed royal profile is an ancient official portrait.",
+    "provider": "direct",
+    "url": "https://www.livius.org/site/assets/files/17382/coin_antiochus_iii_the_great.jpg",
+    "image_source": "https://www.livius.org/site/assets/files/17382/coin_antiochus_iii_the_great.jpg",
+    "sha256": "1eac1e573b6a4da5616401acf51288d3cf8b99ec64fa0d63e9b83a8df28b79c6"
+  },
+  "antiochus-iv-coin": {
+    "person": "antiochus",
+    "title": "Royal portrait of Antiochus IV Epiphanes",
+    "date": "175–164 BCE",
+    "credit": "Antioch Museum; photograph by Marco Prins / Livius",
+    "license": "CC0 1.0",
+    "record": "https://www.livius.org/pictures/a/greek-portraits/antiochus-iv-epiphanes-coin/",
+    "description": "Ancient coin portrait of the Seleucid ruler associated with the persecution in Judea.",
+    "provider": "direct",
+    "url": "https://www.livius.org/site/assets/files/37212/coin_antiochus_iv_musant.jpg",
+    "image_source": "https://www.livius.org/site/assets/files/37212/coin_antiochus_iv_musant.jpg",
+    "sha256": "ac673667d0cd984e49a55c4350a6465e0285d1c241e91eb58e99c516ce06d457"
+  },
+  "demetrius-ii-drachm": {
+    "person": "demetrius2",
+    "title": "Silver drachm of Demetrius II Nicator",
+    "date": "c. 145–141 BCE",
+    "credit": "The Metropolitan Museum of Art, Bequest of Charles K. Wilkinson, 1986, 1987.481.1",
+    "license": "Public Domain",
+    "record": "https://www.metmuseum.org/art/collection/search/328095",
+    "description": "Probably depicts Demetrius II; clean-shaven portrait from his first reign, relevant to the Maccabean narrative.",
+    "provider": "met",
+    "id": 328095,
+    "image_source": "https://images.metmuseum.org/CRDImages/an/web-large/DP-40315-001.jpg",
+    "sha256": "bd767e2323c85d2dd29b6fd81e4c13ec72448849c736d043de42799f1fe52175"
   }
 }
