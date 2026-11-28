@@ -27,11 +27,11 @@
         {
           "id": "prologue-3",
           "key": "altar-rebuilding",
-          "text": "The priests rebuilt the altar.",
+          "text": "",
           "description": "Priests restore the sanctuary.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "prologue-4",
@@ -150,11 +150,11 @@
         {
           "id": "alexander-8",
           "key": "v-throne",
-          "text": "But the next king would test that balance.",
+          "text": "",
           "description": "An empty Hellenistic throne in shadow.",
           "source": "1:1",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "quiet"
         }
       ]
     },
@@ -219,11 +219,11 @@
         {
           "id": "division-7",
           "key": "covenant-debate",
-          "text": "Jerusalem was divided over its future.",
+          "text": "",
           "description": "A restrained debate among Judeans.",
           "source": "honigman",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "division-8",
@@ -384,11 +384,11 @@
         {
           "id": "martyrs-8",
           "key": "judean-refugees",
-          "text": "Jewish life also had to survive.",
+          "text": "",
           "description": "Families leaving danger behind.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "reveal"
+          "pause": "quiet"
         }
       ]
     },
@@ -531,20 +531,20 @@
         {
           "id": "hammer-7",
           "key": "v-scroll",
-          "text": "First Maccabees celebrates Judah's courage.",
+          "text": "",
           "description": "A scroll illuminated by lamplight.",
           "source": "1:3",
           "shape": "detail",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "hammer-8",
           "key": "seleucid",
-          "text": "The royal government could no longer ignore him.",
+          "text": "",
           "description": "A Seleucid imperial scene.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "reveal"
+          "pause": "quiet"
         }
       ]
     },
@@ -600,11 +600,11 @@
         {
           "id": "emmaus-6",
           "key": "v-refuge",
-          "text": "For threatened families, deliverance meant freedom from captivity.",
+          "text": "",
           "description": "A family reunited, a symbolic scene.",
           "source": "2:8",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "emmaus-7",
@@ -618,11 +618,11 @@
         {
           "id": "emmaus-8",
           "key": "hills",
-          "text": "Jerusalem's sanctuary was still unrestored.",
+          "text": "",
           "description": "Hills leading toward Jerusalem.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "reveal"
+          "pause": "quiet"
         }
       ]
     },
@@ -696,11 +696,11 @@
         {
           "id": "bethzur-8",
           "key": "v-temple-return",
-          "text": "For now, the road to the sanctuary was open.",
+          "text": "",
           "description": "Tall gates of the sanctuary in early light.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "quiet"
         }
       ]
     },
@@ -711,11 +711,11 @@
         {
           "id": "light-1",
           "key": "sanctuary-recovery",
-          "text": "The sanctuary was recovered.",
+          "text": "",
           "description": "Priests enter a damaged sanctuary.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "light-2",
@@ -729,11 +729,11 @@
         {
           "id": "light-3",
           "key": "v-altar",
-          "text": "A new altar. Restored sacred furnishings.",
+          "text": "",
           "description": "Priests at the rebuilt altar.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "light-4",
@@ -1087,7 +1087,7 @@
           "id": "brothers-7",
           "key": "v-letter",
           "text": "",
-          "description": "A torn letter and a extinguished lamp, symbolic betrayal.",
+          "description": "A torn letter and an extinguished lamp, symbolic betrayal.",
           "source": "1:13",
           "shape": "detail",
           "pause": "quiet"
@@ -1242,11 +1242,11 @@
         {
           "id": "epilogue-7",
           "key": "v-hanukkah",
-          "text": "The freedom to remain ourselves.",
+          "text": "",
           "description": "Hanukkah lamp in a window.",
           "source": "talmud",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "quiet"
         },
         {
           "id": "epilogue-8",
