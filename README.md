@@ -88,3 +88,7 @@ All nine bedtime-story pages now have their own gentle storybook illustrations, 
 ### Batch 09
 
 Nine new character portraits; 75 illustrations in total, and 21 of 31 character cards illustrated.
+
+### Batch 10 — character coverage complete
+
+Ten remaining character portraits are committed and enabled. All 31 character cards have generated artwork (including seven reused scene illustrations). Total: 85 unique illustrations. A dedicated portrait for each of the seven scene-backed cards remains an optional refinement.

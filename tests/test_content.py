@@ -127,6 +127,20 @@ class ContentTests(unittest.TestCase):
             self.assertTrue((ROOT / "assets/art" / f"{key}-480.webp").is_file())
         self.assertIn("rasterArt(toddlerArtwork[i]", template)
 
+    def test_all_character_cards_have_art(self):
+        template = (ROOT / "index.template.html").read_text()
+        people = json.loads((ROOT / "characters.json").read_text())
+        catalog = json.loads(re.search(r'const artworkCatalog=(\{.*?\});', template).group(1))
+        manifest = (ROOT / "assets/art/manifest.js").read_text()
+        available = set(json.loads(manifest.split("=", 1)[1].strip().rstrip(";")))
+        aliases = {"onias":"onias-court","jason":"jason-negotiation","menelaus":"menelaus-coins","scribe":"eleazar-scribe","mother":"mother-seven-sons","demetrius":"demetrius-court","alcimus":"alcimus-priest"}
+        self.assertEqual(len(people), 31)
+        for person in people:
+            key = aliases.get(person[0], person[0])
+            self.assertIn(key, catalog)
+            self.assertIn(key, available)
+            self.assertTrue((ROOT / "assets/art" / f"{key}-480.webp").is_file())
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()

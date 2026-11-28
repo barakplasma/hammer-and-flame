@@ -162,3 +162,18 @@ Nine watercolor-style panels for the nine toddler pages, cropped from a 3×3 she
 - `ptolemy-480.webp`: Imagined Ptolemy son of Dorymenes in an ochre mantle.
 
 Nine square portraits resized to 480px. Imagined likenesses, not verified portraits.
+
+## Batch 10 — remaining character portraits
+
+- `gorgias-480.webp`: Imagined Gorgias wearing an olive mantle.
+- `nicanor-480.webp`: Imagined Nicanor in a crimson mantle.
+- `antiochus5-480.webp`: Imagined child king Antiochus V Eupator wearing a diadem and purple mantle.
+- `philip-480.webp`: Imagined Philip with a gray beard and dark blue mantle.
+- `bacchides-480.webp`: Imagined Bacchides with gray hair and a brown cloak.
+- `balas-480.webp`: Imagined Alexander Balas with a golden diadem and purple mantle.
+- `tryphon-480.webp`: Imagined Diodotus Tryphon wearing a red mantle and a diadem.
+- `demetrius2-480.webp`: Imagined Demetrius II Nicator with a dark beard and blue mantle.
+- `hyrcanus-480.webp`: Imagined John Hyrcanus I in a cream head covering and green mantle.
+- `jannaeus-480.webp`: Imagined Alexander Jannaeus with a dark beard and ochre mantle.
+
+Ten square portraits cropped from a two-column sheet and resized to 480px. All ten blobs hash-verified. All 31 character cards now have art, though seven still reuse existing scene illustrations. These are imagined likenesses; the ages, costume and accessories should not be treated as independently verified historical evidence.
