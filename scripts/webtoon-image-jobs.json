@@ -259,5 +259,113 @@
     "source": "assets/art/mizpah-prayer-480.webp",
     "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
     "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-camp": {
+    "id": "v3ncv98n95rmt0d24d5tnk2v48",
+    "url": "https://replicate.delivery/xezq/i31s3cD7xVIqOdzH7oJSubf22vJbk6gfG50yewNTMx7V6YMvA/tmpkfnq1bov.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/emmaus-aftermath-480.webp",
+    "description": "A distant encampment viewed after the conflict; no tactical detail.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-refuge": {
+    "id": "58nzh1hmgdrmt0d24d5v015xq0",
+    "url": "https://replicate.delivery/xezq/sUJeL2yJfUqg9UHmfiPmKRMBCS3ecNfaDQc6rVddcBXWqjx8C/tmp1wtcknlr.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A family reunited, a symbolic scene.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-exodus": {
+    "id": "d455tpjp45rmw0d24d5rahwe40",
+    "url": "https://replicate.delivery/xezq/9MT4YH7ynN4DMBJMqmjplUk1v954ZU4YXw5qc3plYzCXHj5F/tmpqnq4m8tb.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Symbolic towering waters and light, no figures identifiable.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-road-jerusalem": {
+    "id": "6g4f5h3rshrmr0d24d5syrgsyr",
+    "url": "https://replicate.delivery/xezq/8sP4IGvMgzIfeEwP4ynwDSIDwG82OyYqrCAWkYUQ4zTjdMmXA/tmpmn4q9szz.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A steep road opens toward Jerusalem in warm morning light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-regent": {
+    "id": "91gqxncsvnrmw0d24d5v59gt74",
+    "url": "https://replicate.delivery/xezq/eJp6ntVEkQSzS6U6C8GT8oJ7LE3xnv2cFy2zhinpMa41OGzLA/tmp468doosq.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/lysias-480.webp",
+    "description": "Regent beside an empty throne, symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-return": {
+    "id": "khhpgcxm09rmt0d24d5vwvrdyc",
+    "url": "https://replicate.delivery/xezq/ILRMC1l9N27rC9Qt0r3xb1NdiVO6herL6QdlDtPFMjP5OGzLA/tmp2nbk3zry.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "Tall gates of the sanctuary in early light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-oil": {
+    "id": "k8tkye6h5srmr0d24d5tk3fjwc",
+    "url": "https://replicate.delivery/xezq/tGMLoIHkeF1kYaJPglCQMTVKrOmF7P3guVk9Lf6OVuv6dMmXA/tmpoitr3u_0.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "A small sealed oil jar in golden lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hanukkah": {
+    "id": "bdcx2qzg4nrmy0d24d5tvpmbec",
+    "url": "https://replicate.delivery/xezq/IKy7xoXxBdbHGB8IDrlcIsYgsNDtzIMS2Xiw2wle1fSCeYMvA/tmp09qtkgid.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/household-lamps-480.webp",
+    "description": "Hanukkah lamp in a window.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-elephant": {
+    "id": "rmmmxe0dx1rmy0d24d688ywrfc",
+    "url": "https://replicate.delivery/xezq/NaXSuLqSbXLZO1ctoCY0ORhNAPeJZccI9PPp0ViZPZTFPGzLA/tmp_m3fsx4n.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/royal-elephant-480.webp",
+    "description": "An imposing war elephant in tall profile, viewed from a distance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-empty-robe": {
+    "id": "sgz8z1sd91rmr0d24d69jtjmwm",
+    "url": "https://replicate.delivery/xezq/StLeMaqAMmQ3Ea1VZ1SHbTKYLeOgVnvdFffwCfkt8w9Zyjx8C/tmpx75nlupr.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/modiin-mourning-480.webp",
+    "description": "An empty cloak near a family lamp, symbolic remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-golden-sword": {
+    "id": "ex6s13tjfhrmt0d24d69ypcv08",
+    "url": "https://replicate.delivery/xezq/LljdBiqMLQ4qJhaSMfPFC93QeqoO4apmWORO6Af6CHq48YMvA/tmphqn3ks9j.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-vision-480.webp",
+    "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-adasa": {
+    "id": "ktdjwbbnh5rmt0d24d699882qw",
+    "url": "https://replicate.delivery/xezq/pBh8iTYTft0TeE6Kjeh5hYLqf7mlSdg1Mfl99SOfrIoEpHj5F/tmp15i48138.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A quiet ridge after the conflict, site disputed.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
   }
 }
