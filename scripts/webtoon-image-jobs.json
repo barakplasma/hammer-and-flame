@@ -1,0 +1,47 @@
+{
+  "coin-alexander": {
+    "coin": "alexander-stater",
+    "id": "eht4s9hpyhrmy0d24d2v2nter4",
+    "url": "https://replicate.delivery/xezq/Igbe1zhm611yUKzSjWU0ho1HoO3AxjnKVMJqZS1VeoyJXMmXA/tmpkiybp0fk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/alexander-stater.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus3": {
+    "coin": "antiochus-iii-coin",
+    "id": "wc580sbvb5rmw0d24d2s05y2qr",
+    "url": "https://replicate.delivery/xezq/8GypE5ykf5RFUqOrrK2NNhKPJp9KAbEyrDt8XiuDsvvtLGzLA/tmp4xoaauxx.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-iii-coin.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus": {
+    "coin": "antiochus-iv-coin",
+    "id": "2pytqrfpx9rmy0d24d2a4k7v28",
+    "url": "https://replicate.delivery/xezq/ceu3971fyknEUUR2HKsjuFYSnxVCVkwnE2j4828fA4WztYMvA/tmpveakm3a9.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-iv-coin.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus5": {
+    "coin": "antiochus-v-tetradrachm",
+    "id": "79692fjqbdrmr0d24d2r70j0qr",
+    "url": "https://replicate.delivery/xezq/GFFtz7Y5on6IIxlYsslumsfDNCd9O2H9EWs2NePacbuTXMmXA/tmpmckxnc7e.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-v-tetradrachm.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-demetrius2": {
+    "coin": "demetrius-ii-drachm",
+    "id": "2tjx1j4twsrmw0d24d2smtack0",
+    "url": "https://replicate.delivery/xezq/EWoC63qReK2FaSfIgeZerRyyWwN4VL3F55uoQZoFsUySeix8C/tmp2j_3_61f.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/demetrius-ii-drachm.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  }
+}
