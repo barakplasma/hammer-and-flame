@@ -141,6 +141,20 @@ class ContentTests(unittest.TestCase):
             self.assertIn(key, available)
             self.assertTrue((ROOT / "assets/art" / f"{key}-480.webp").is_file())
 
+    def test_local_museum_portraits(self):
+        import hashlib
+        template = (ROOT / "index.template.html").read_text()
+        manifest = json.loads((ROOT / "assets/historical/sources.json").read_text())
+        portraits = json.loads(re.search(r'const museumPortraits=(\{.*?\});', template).group(1))
+        for key, entry in manifest.items():
+            self.assertIn(entry["license"], ("CC0", "CC0 1.0", "Public Domain"))
+            self.assertEqual(portraits[entry["person"]]["key"], key)
+            self.assertEqual(portraits[entry["person"]]["record"], entry["record"])
+            image = (ROOT / "assets/historical" / (key + ".webp")).read_bytes()
+            self.assertEqual(image[:4], b"RIFF")
+            self.assertEqual(image[8:12], b"WEBP")
+            self.assertEqual(hashlib.sha256(image).hexdigest(), entry["sha256"])
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
