@@ -151,5 +151,113 @@
     "source": "assets/art/judean-refugees-480.webp",
     "description": "Figures departing a village into the hills, symbolic not a documented household.",
     "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-eleazar": {
+    "id": "2xn6raa4n1rmy0d24d4tqh0zp4",
+    "url": "https://replicate.delivery/xezq/oIkTfaSSBc2bHqe6XuwIFppizK1K63RDIqtTsR0LYgUVbMmXA/tmp8e1o8w7s.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An elderly Jewish scholar in a tall close portrait, dignified, no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-empty-seat": {
+    "id": "gcew71k9phrmy0d24d4sasmb4c",
+    "url": "https://replicate.delivery/xezq/9JvN4GIiQRarOVH3uoM8vk7md0mir82doJm5iWIFHSfvNGzLA/tmpfsx3v5qi.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An empty wooden seat, scroll and lamp.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-mother": {
+    "id": "c6wqen4k7nrmt0d24d4ryh88hg",
+    "url": "https://replicate.delivery/xezq/rrQTCf5G7KRwMKZ8TUKSieR0alZtEUBUEOTG0vWC0HNobMmXA/tmpqc19uvf_.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mother-seven-sons-480.webp",
+    "description": "The mother's face in restrained sorrow and resolve.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-memorial": {
+    "id": "ny64f85mg5rmt0d24d4v5rg550",
+    "url": "https://replicate.delivery/xezq/aBTYK7XWnFpkIhkdmqmugZBsmyce0DoSlbTcabtWw0w4NGzLA/tmpbae0vhgv.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Seven small lamps in a dark space.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hands": {
+    "id": "tapc1t6wxdrmy0d24d4ta3rzv4",
+    "url": "https://replicate.delivery/xezq/v9ZeOhEkBMSiUiXRBoQrpUbrun7KwQkF2pOGXus21bRfbMmXA/tmpudaxmlvq.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Hands shelter a small flame.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-modiin-road": {
+    "id": "qvy31ggcrxrmr0d24d59mzxrvr",
+    "url": "https://replicate.delivery/xezq/a8Ke51lCMy0lHSDXQu5rYFsDzC1EKZR0YxdRf53XCeHP4YMvA/tmpu97cc876.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A narrow road climbing into the Judean hills.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-shabbat": {
+    "id": "kash8dhg9drmt0d24d5amjz71w",
+    "url": "https://replicate.delivery/xezq/qhYJopmyOG5dO94gaAtKIoPL5LLZspWHCRf7ceCWuWwPcMmXA/tmpmoju1rrk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A wilderness gathering by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-judah": {
+    "id": "av3pjc2ff9rmr0d24d5bt8x0kr",
+    "url": "https://replicate.delivery/xezq/oa9Jffe5LFXR5pgc7uAQC1sB7dvqSvrDoQYXgzXGxqJ24YMvA/tmprj7vzhvm.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Portrait of Judah in warm light, remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hammer": {
+    "id": "rc8vb1bxndrmt0d24d59cs8ew0",
+    "url": "https://replicate.delivery/xezq/0Tj7gUGhQrZQEFmUeEMed7gSw1I7STPlR8etQ6myqUoH5YMvA/tmp6ojdktez.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Judah in a portrait, olive cloak, no literal hammer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hill-village": {
+    "id": "bpqwpnmx0drmt0d24d5b5b7q68",
+    "url": "https://replicate.delivery/xezq/Xfl1Vfuc41vGkUX5ClWFnDfVuD9wdIJaDnD9Q0p8NYHW5YMvA/tmp0azrrf5x.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A tall view of a village, stone terraces and orchards.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-scroll": {
+    "id": "m6hr0w5t4drmw0d24d5a9221nm",
+    "url": "https://replicate.delivery/xezq/ekAnshSj4aXcPCW2hprvnvQfrsP39QHulTrJgp4t7hjycMmXA/tmp__bs8ann.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/protecting-scroll-480.webp",
+    "description": "A scroll illuminated by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-prayer": {
+    "id": "7vwe06ymj9rmy0d24d5abcqf4m",
+    "url": "https://replicate.delivery/xezq/aKq3SeeRmPt8ZEzYaE4ZvzAKNewyC8h6bQXxcdFNAXQz5YMvA/tmpx3umxi8g.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
   }
 }
