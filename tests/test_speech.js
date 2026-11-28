@@ -55,3 +55,18 @@ assert.equal(missing[0].lang,'he');
 assert.equal(missing[0].text,hebrew);
 assert.equal(missing[0].voiceURI,undefined);
 console.log('Original quotations retain their language and word offsets, even without installed voices');
+
+const artSource=html.slice(html.indexOf('function missingArt('),html.indexOf("document.addEventListener('error',event=>"));
+const {missingArt,rasterArt}=new Function('const esc=s=>String(s).replace(/[&"<>]/g,c=>({"&":"&amp;","\\\"":"&quot;","<":"&lt;",">":"&gt;"}[c]));const artworkCatalog={known:{alt:"Known art",caption:"A specific caption",height:320}};const availableArtwork=new Set(["known"]);'+artSource+';return {missingArt,rasterArt};')();
+assert.match(missingArt('A flame & darkness'),/https:\/\/placehold\.co\/480x270/);
+assert.match(missingArt('A flame & darkness'),/alt="A flame &amp; darkness"/);
+assert.match(missingArt('Portrait',{portrait:true}),/480x600/);
+assert.match(rasterArt('missing','Missing illustration'),/class="placeholder-image"/);
+assert.match(rasterArt('known','Ignored'),/assets\/art\/known-480\.webp/);
+assert.match(rasterArt('known','Ignored'),/480x320/);
+console.log('Accessible image placeholders and original artwork fallback passed');
+
+assert.match(rasterArt('known','Ignored'),/<figcaption>A specific caption<\/figcaption>/);
+const catalog=JSON.parse(html.match(/const artworkCatalog=(\{.*?\});/s)[1]);
+assert(Object.values(catalog).every(a=>a.caption && a.alt));
+assert(!html.includes('Generated historical interpretation · not a reconstruction'));
