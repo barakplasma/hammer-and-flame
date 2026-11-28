@@ -185,5 +185,137 @@
     "width": 752,
     "height": 1392,
     "sha256": "f1bed294d1c2ed0bebd9dd555720e46048dd1f4a9e52ca5b344aad380ac81802"
+  },
+  "v-eleazar": {
+    "id": "2xn6raa4n1rmy0d24d4tqh0zp4",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An elderly Jewish scholar in a tall close portrait, dignified, no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "6dc72dbd7f9dcb5ffacacf6cbf7084dc70be97c4e3708f0248f2fb56422bc138"
+  },
+  "v-empty-seat": {
+    "id": "gcew71k9phrmy0d24d4sasmb4c",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An empty wooden seat, scroll and lamp.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "7196fa233cdd1e35b7ba4e7d35ecead664dcf16e5da4a57cd3cc296e0c691578"
+  },
+  "v-mother": {
+    "id": "c6wqen4k7nrmt0d24d4ryh88hg",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mother-seven-sons-480.webp",
+    "description": "The mother's face in restrained sorrow and resolve.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "3c94f2b69e421066ba76eecb4b6b16bbc4ab2d65cba4c5fc290134b5af092e9d"
+  },
+  "v-memorial": {
+    "id": "ny64f85mg5rmt0d24d4v5rg550",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Seven small lamps in a dark space.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "4e935c015728bb548b272803ad5034818973c755199919e1f830bce74e2075cd"
+  },
+  "v-hands": {
+    "id": "tapc1t6wxdrmy0d24d4ta3rzv4",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Hands shelter a small flame.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "7633a861f366a9545901ae96a9872eb7b701dfca6f760511a85085c60b8feb02"
+  },
+  "v-modiin-road": {
+    "id": "qvy31ggcrxrmr0d24d59mzxrvr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A narrow road climbing into the Judean hills.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "a38951674437505177492b7496a16177576e9f7f6d1b1642b47f9ca16aad5aa7"
+  },
+  "v-shabbat": {
+    "id": "kash8dhg9drmt0d24d5amjz71w",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A wilderness gathering by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "2d9ce7ed7b07ac8a24a3799fd44b65b2c118d94832196419d6ea35350c8428f8"
+  },
+  "v-judah": {
+    "id": "av3pjc2ff9rmr0d24d5bt8x0kr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Portrait of Judah in warm light, remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "8d15b735e090ea70bcbea6aba86445a56bedc0d089d3e200cf78e5217d4bcf53"
+  },
+  "v-hammer": {
+    "id": "rc8vb1bxndrmt0d24d59cs8ew0",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Judah in a portrait, olive cloak, no literal hammer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "22082dc3b1ff279b55741bb1bc275823f7ee593ef7340b646ccc4e86a81e4f86"
+  },
+  "v-hill-village": {
+    "id": "bpqwpnmx0drmt0d24d5b5b7q68",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A tall view of a village, stone terraces and orchards.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "f5ba68fd363b225f987871fb210d45af60317a980c52b4cecfbbb9a5bd3730d8"
+  },
+  "v-scroll": {
+    "id": "m6hr0w5t4drmw0d24d5a9221nm",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/protecting-scroll-480.webp",
+    "description": "A scroll illuminated by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "176eb5716c49e48731e2243137c70cfa139becf169bde7b4b1ca284b26c866b6"
+  },
+  "v-prayer": {
+    "id": "7vwe06ymj9rmy0d24d5abcqf4m",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "d71f07586e89114e03d88d77122c3eb6031007945cb7f29a35c0b1c4cfeaa2ae"
   }
 }
