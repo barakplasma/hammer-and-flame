@@ -1,0 +1,28 @@
+{
+  "alexander-stater": {
+    "person": "alexander",
+    "title": "Posthumous portrait of Alexander III on a gold stater",
+    "date": "286–281 BCE",
+    "credit": "The Metropolitan Museum of Art, Gift of Edmund Kerper, 1952, 52.127.4",
+    "license": "Public Domain",
+    "record": "https://www.metmuseum.org/art/collection/search/254719",
+    "description": "Issued by Lysimachos; an idealized portrait of Alexander, not a lifetime likeness.",
+    "provider": "met",
+    "id": 254719,
+    "image_source": "https://images.metmuseum.org/CRDImages/gr/web-large/DP102283.jpg",
+    "sha256": "fd18cc7a24a97b8f64f776b54a83d34c39473873c8cc87dab08cbe29e02b90e4"
+  },
+  "antiochus-v-tetradrachm": {
+    "person": "antiochus5",
+    "title": "Antiochus V Eupator on a silver tetradrachm (obverse)",
+    "date": "164–162 BCE",
+    "credit": "The Cleveland Museum of Art, Gift of J. H. Wade, 1916.975.a",
+    "license": "CC0",
+    "record": "https://www.clevelandart.org/art/1916.975.a",
+    "description": "Royal portrait of the child king, wearing a diadem.",
+    "provider": "cleveland",
+    "id": "1916.975.a",
+    "image_source": "https://openaccess-cdn.clevelandart.org/1916.975.a/1916.975.a_web.jpg",
+    "sha256": "c6108aa900a2058d89cc897b05eec3fc332b6950d305599ff0a19a82fddc4fdf"
+  }
+}
