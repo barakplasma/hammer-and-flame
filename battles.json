@@ -18,7 +18,7 @@
     "Maccabean victory",
     31.88,
     35.1,
-    "The ascent linked the coastal approaches with the Judean highlands. The precise engagement site is uncertain.",
+    "The Beth Horon area is identifiable; the pin locates the general area, not the precise ancient engagement.",
     "1:3"
   ],
   [
@@ -51,7 +51,7 @@
     "Seleucid victory",
     31.66,
     35.13,
-    "Approximate traditional identification. Eleazar died, and the imperial force continued toward Jerusalem.",
+    "The pin indicates a traditional identification of the settlement, not an archaeologically established battlefield. First Maccabees records Eleazar's death.",
     "1:6"
   ],
   [
@@ -69,22 +69,22 @@
     "adasa",
     "Adasa",
     "161 BCE",
-    "חדשה",
+    "Site disputed",
     "Maccabean victory",
-    31.86,
-    35.22,
-    "Approximate location north of Jerusalem; Nicanor was killed and the victory commemorated on 13 Adar.",
+    null,
+    null,
+    "First Maccabees records the victory commemorated on 13 Adar. Adasa's precise identification is disputed, so no exact map pin is shown.",
     "1:7"
   ],
   [
     "elasa",
     "Elasa",
     "160 BCE",
-    "אלעשה",
+    "Site disputed",
     "Seleucid victory",
-    31.91,
-    35.23,
-    "Approximate conventional placement in the highlands near the region of Beeroth. Identification is disputed. Judah died in the battle.",
+    null,
+    null,
+    "First Maccabees records Judah's final defeat near Elasa. The ancient place's modern identification remains disputed, so no exact map pin is shown.",
     "1:9"
   ]
 ]
