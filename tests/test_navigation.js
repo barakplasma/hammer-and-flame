@@ -38,6 +38,24 @@ const {chromium,webkit,devices}=require('playwright');
    await page.waitForFunction(()=>!location.hash.startsWith('#adult-ref-')&&!restoringReading);
    assert(await note.count());
    assert(await page.locator('.methodology a[href="https://github.com/barakplasma/hammer-and-flame"]').count());
+
+   const firstCard=page.locator('.profile-strip article.char').first();
+   assert(await firstCard.locator('h3').count());
+   assert(await firstCard.locator('.native[lang]').count());
+   assert(await firstCard.getByRole('button',{name:/Read biography of/}).count());
+   const speechAudit=await page.evaluate(()=>{
+    const blocks=narrationBlocks();
+    const cited=blocks.find(b=>b.el.querySelector('.footnote'));
+    const original=blocks.filter(b=>['he','grc','arc'].includes(b.lang));
+    const cardNames=blocks.filter(b=>b.el.matches('.char > .native'));
+    const last=cited&&textRange(cited.el,0,cited.text.length)?.toString();
+    return {cited:!!cited,citationOmitted:!cited?.text.match(/\\[\\d+\\]/),rangeMatches:last===cited?.text,original:original.length,cardNames:cardNames.length};
+   });
+   assert(speechAudit.cited&&speechAudit.citationOmitted&&speechAudit.rangeMatches);
+   assert(speechAudit.original>0&&speechAudit.cardNames>0);
+   await firstCard.getByRole('button',{name:/Read biography of/}).click();
+   await page.waitForSelector('#dialog[open] .bio-native[lang]');
+   await page.locator('#closeDialog').click();
    assert.deepEqual(errors,[]);
    console.log(name+' bookmark and touch image viewer passed ('+hash+')');
   }finally{await browser.close()}

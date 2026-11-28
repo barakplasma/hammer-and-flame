@@ -164,6 +164,14 @@ class ContentTests(unittest.TestCase):
         self.assertEqual(len(records), len({r["url"] for r in records}))
         self.assertTrue(all(r["url"].startswith("https://") for r in records))
 
+    def test_semantic_cards_and_narration_text(self):
+        template = (ROOT / "index.template.html").read_text()
+        self.assertIn('<article class="char"', template)
+        self.assertIn('class="bio-link"', template)
+        self.assertIn("function narrationTextNodes(el)", template)
+        self.assertIn("text:narrationText(el)", template)
+        self.assertIn("for(const n of narrationTextNodes(el))", template)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()
