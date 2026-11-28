@@ -183,6 +183,29 @@ class ContentTests(unittest.TestCase):
         self.assertTrue(all(re.search(r"[א-ת]", p[1]) for p in he["summary"] + he["toddler"]))
         self.assertIn("hebrew-data", (ROOT / "index.html").read_text())
 
+    def test_webtoon_content_and_assets(self):
+        import hashlib
+        story = json.loads((ROOT / "webtoon.json").read_text())
+        source = json.loads((ROOT / "en.json").read_text())
+        self.assertEqual([c["id"] for c in story["chapters"]], [c["id"] for c in source["chapters"]])
+        panels = [p for c in story["chapters"] for p in c["beats"]]
+        self.assertEqual(len(panels), 129)
+        self.assertTrue(all(re.search(r"[א-ת]", c["titleHe"]) for c in story["chapters"]))
+        self.assertTrue(all(re.search(r"[א-ת]", p["descriptionHe"]) and bool(p["text"]) == bool(p["textHe"]) for p in panels))
+        self.assertEqual(len({p["id"] for p in panels}), len(panels))
+        self.assertLessEqual(max(len(p["text"].split()) for p in panels), 20)
+        self.assertGreaterEqual(sum(not p["text"] for p in panels) / len(panels), .30)
+        original = set(json.loads((ROOT / "assets/art/manifest.js").read_text().split("=",1)[1].strip().rstrip(";")))
+        generated = json.loads((ROOT / "assets/webtoon/manifest.json").read_text())
+        self.assertTrue({p["key"] for p in panels} <= original | set(generated))
+        for key, entry in generated.items():
+            payload = (ROOT / "assets/webtoon" / (key + ".webp")).read_bytes()
+            self.assertEqual(hashlib.sha256(payload).hexdigest(), entry["sha256"])
+            self.assertGreater(entry["height"], entry["width"])
+            self.assertTrue((ROOT / entry["source"]).exists())
+        self.assertEqual(sum(v["type"] == "coin-derived portrait" for v in generated.values()), 5)
+        self.assertEqual(json.loads((ROOT / "assets/webtoon/manifest.js").read_text().split("=",1)[1].strip().rstrip(";")), generated)
+
     def test_build_matches_committed_site(self):
         html = ROOT / "index.html"
         before = html.read_bytes()

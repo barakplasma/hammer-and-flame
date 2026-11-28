@@ -28,6 +28,8 @@ jobs:
           mkdir -p _site/assets/historical
           cp assets/historical/*.webp assets/historical/sources.json _site/assets/historical/
           cp assets/art/*.webp assets/art/manifest.js _site/assets/art/
+          mkdir -p _site/assets/webtoon
+          cp assets/webtoon/*.webp assets/webtoon/manifest.js assets/webtoon/manifest.json _site/assets/webtoon/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

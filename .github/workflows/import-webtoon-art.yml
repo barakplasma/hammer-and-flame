@@ -1,0 +1,32 @@
+name: Import generated Webtoon artwork
+on:
+  push:
+    branches: ["feature/visual-webtoon"]
+    paths: ["scripts/webtoon-image-jobs.json", ".github/workflows/import-webtoon-art.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: webtoon-art-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/feature/visual-webtoon'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - run: python scripts/import_webtoon_art.py
+      - name: Commit downloaded artwork and provenance
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/webtoon
+          if ! git diff --cached --quiet; then
+            git commit -m 'Import generated Webtoon artwork and provenance'
+            git pull --rebase origin feature/visual-webtoon
+            git push origin HEAD:feature/visual-webtoon
+          fi

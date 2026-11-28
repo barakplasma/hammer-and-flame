@@ -1,0 +1,488 @@
+{
+  "coin-alexander": {
+    "coin": "alexander-stater",
+    "id": "eht4s9hpyhrmy0d24d2v2nter4",
+    "url": "https://replicate.delivery/xezq/Igbe1zhm611yUKzSjWU0ho1HoO3AxjnKVMJqZS1VeoyJXMmXA/tmpkiybp0fk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/alexander-stater.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus3": {
+    "coin": "antiochus-iii-coin",
+    "id": "wc580sbvb5rmw0d24d2s05y2qr",
+    "url": "https://replicate.delivery/xezq/8GypE5ykf5RFUqOrrK2NNhKPJp9KAbEyrDt8XiuDsvvtLGzLA/tmp4xoaauxx.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-iii-coin.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus": {
+    "coin": "antiochus-iv-coin",
+    "id": "2pytqrfpx9rmy0d24d2a4k7v28",
+    "url": "https://replicate.delivery/xezq/ceu3971fyknEUUR2HKsjuFYSnxVCVkwnE2j4828fA4WztYMvA/tmpveakm3a9.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-iv-coin.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-antiochus5": {
+    "coin": "antiochus-v-tetradrachm",
+    "id": "79692fjqbdrmr0d24d2r70j0qr",
+    "url": "https://replicate.delivery/xezq/GFFtz7Y5on6IIxlYsslumsfDNCd9O2H9EWs2NePacbuTXMmXA/tmpmckxnc7e.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/antiochus-v-tetradrachm.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "coin-demetrius2": {
+    "coin": "demetrius-ii-drachm",
+    "id": "2tjx1j4twsrmw0d24d2smtack0",
+    "url": "https://replicate.delivery/xezq/EWoC63qReK2FaSfIgeZerRyyWwN4VL3F55uoQZoFsUySeix8C/tmp2j_3_61f.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "coin-derived portrait",
+    "source": "assets/historical/demetrius-ii-drachm.webp",
+    "note": "AI interpretation; source coin is idealized royal imagery; color, frontal anatomy and clothing are conjectural."
+  },
+  "v-altar": {
+    "id": "p1vyt74rn9rmw0d24d3vg9kz2m",
+    "url": "https://replicate.delivery/xezq/BkbeIK9xEu0eWkvz9RTslPh9800FJfzc0rCjHES6uH6LzYMvA/tmpozgzyha6.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/altar-rebuilding-480.webp",
+    "description": "Priests at the rebuilt altar.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-lamps": {
+    "id": "d6qz865q0nrmw0d24d3rs0q5jm",
+    "url": "https://replicate.delivery/xezq/ZdYA2xsYwfVUe0luxjqJIcsc5Bm8okmsIhfWiRuMBsCazYMvA/tmptxz_eny2.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seven-lights-480.webp",
+    "description": "The seven-branched menorah shines.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-garrison": {
+    "id": "28fjrcenpdrmy0d24d3sz6v0k8",
+    "url": "https://replicate.delivery/xezq/eUufmaX4l3qbh0NezAGcxy5sKL2LfiwwYfmBykn9x06pOjx8C/tmpjyx8hz6d.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A distant fortified citadel seen beyond the restored sanctuary.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-kingdoms": {
+    "id": "nnedp4zmy5rmt0d24d3st20g7m",
+    "url": "https://replicate.delivery/xezq/5vjJz9Adfk1zFKWHCf5chBBxZdgpmfhNZkaPezMrvQv4nxYeC/tmpkzy5yw63.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/seleucid-480.webp",
+    "description": "A vertical illustrated map-like vista linking Egypt, Syria and Judea, without labels.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-judea": {
+    "id": "tyms9nrp3nrmw0d24d4896p3q8",
+    "url": "https://replicate.delivery/xezq/NsrLCIKWhh5CLFEM6ue1BiQIUsNyu1M6HemOvi6qDVhGaMmXA/tmpddwavjb2.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "Tall limestone hills, terraces and a small settlement.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-throne": {
+    "id": "es47r79q0drmr0d24d4891spqm",
+    "url": "https://replicate.delivery/xezq/8ColCXVjZZ4CNJKo0ElTYIkbqJUqzIP4zFZ4fALZyf0NaMmXA/tmp_ajitru0.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/antiochus-480.webp",
+    "description": "An empty Hellenistic throne in shadow.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-court": {
+    "id": "b004d3tq2xrmy0d24d4bp22evm",
+    "url": "https://replicate.delivery/xezq/Tfkm4RckEUy0FKnLZVuq9Tj4ba9OgCZqetb2moOd7ibWaMmXA/tmp95yf6m5w.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A towering Temple court with priests and worshippers.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-onias": {
+    "id": "gbng653js1rmw0d24d4912sah8",
+    "url": "https://replicate.delivery/xezq/DSzSUro9hTKZO5lbZDfucPHMIs9nkdJeRYlZN0Iko1GiaMmXA/tmp_hrkcx4h.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/onias-court-480.webp",
+    "description": "An abandoned priestly mantle in a quiet sanctuary courtyard; no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-door": {
+    "id": "yd6zpwn4xdrmy0d24d48v1erxr",
+    "url": "https://replicate.delivery/xezq/bPeTf6L1aMmg1k7aeBXLXk5dQX2OI9W163NTnJ6nkBaV1YMvA/tmppz76op10.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "A closed sanctuary door with light seeping beneath it.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-city-unrest": {
+    "id": "82bv2xy30drmy0d24d49wy371m",
+    "url": "https://replicate.delivery/xezq/wqfvbVsIPcyVWSW70vbeXovzWcBHOU8VpfcEezXmQ5CErxYeC/tmpvjcvsmsk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "A tense, deserted Jerusalem street with closed doors.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-sanctuary-dark": {
+    "id": "06e2qhz2csrmy0d24d4anmy5k8",
+    "url": "https://replicate.delivery/xezq/TZUbz9yHwvY7G1WPcJBBYLppUdZVhDkJ6W5rA3q6IquuGj5F/tmpoudeou49.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/sanctuary-ruins-480.webp",
+    "description": "The desecrated sanctuary, empty and dark.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-flight": {
+    "id": "hjsxrt818srmw0d24d4s7qjvng",
+    "url": "https://replicate.delivery/xezq/2WlrKIp8CxJhDtCyRKJnsImEPL4jarVsBu24reAa7n4gNGzLA/tmpken_6j9m.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "Figures departing a village into the hills, symbolic not a documented household.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-eleazar": {
+    "id": "2xn6raa4n1rmy0d24d4tqh0zp4",
+    "url": "https://replicate.delivery/xezq/oIkTfaSSBc2bHqe6XuwIFppizK1K63RDIqtTsR0LYgUVbMmXA/tmp8e1o8w7s.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An elderly Jewish scholar in a tall close portrait, dignified, no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-empty-seat": {
+    "id": "gcew71k9phrmy0d24d4sasmb4c",
+    "url": "https://replicate.delivery/xezq/9JvN4GIiQRarOVH3uoM8vk7md0mir82doJm5iWIFHSfvNGzLA/tmpfsx3v5qi.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/eleazar-scribe-480.webp",
+    "description": "An empty wooden seat, scroll and lamp.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-mother": {
+    "id": "c6wqen4k7nrmt0d24d4ryh88hg",
+    "url": "https://replicate.delivery/xezq/rrQTCf5G7KRwMKZ8TUKSieR0alZtEUBUEOTG0vWC0HNobMmXA/tmpqc19uvf_.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mother-seven-sons-480.webp",
+    "description": "The mother's face in restrained sorrow and resolve.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-memorial": {
+    "id": "ny64f85mg5rmt0d24d4v5rg550",
+    "url": "https://replicate.delivery/xezq/aBTYK7XWnFpkIhkdmqmugZBsmyce0DoSlbTcabtWw0w4NGzLA/tmpbae0vhgv.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Seven small lamps in a dark space.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hands": {
+    "id": "tapc1t6wxdrmy0d24d4ta3rzv4",
+    "url": "https://replicate.delivery/xezq/v9ZeOhEkBMSiUiXRBoQrpUbrun7KwQkF2pOGXus21bRfbMmXA/tmpudaxmlvq.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "Hands shelter a small flame.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-modiin-road": {
+    "id": "qvy31ggcrxrmr0d24d59mzxrvr",
+    "url": "https://replicate.delivery/xezq/a8Ke51lCMy0lHSDXQu5rYFsDzC1EKZR0YxdRf53XCeHP4YMvA/tmpu97cc876.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A narrow road climbing into the Judean hills.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-shabbat": {
+    "id": "kash8dhg9drmt0d24d5amjz71w",
+    "url": "https://replicate.delivery/xezq/qhYJopmyOG5dO94gaAtKIoPL5LLZspWHCRf7ceCWuWwPcMmXA/tmpmoju1rrk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A wilderness gathering by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-judah": {
+    "id": "av3pjc2ff9rmr0d24d5bt8x0kr",
+    "url": "https://replicate.delivery/xezq/oa9Jffe5LFXR5pgc7uAQC1sB7dvqSvrDoQYXgzXGxqJ24YMvA/tmprj7vzhvm.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Portrait of Judah in warm light, remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hammer": {
+    "id": "rc8vb1bxndrmt0d24d59cs8ew0",
+    "url": "https://replicate.delivery/xezq/0Tj7gUGhQrZQEFmUeEMed7gSw1I7STPlR8etQ6myqUoH5YMvA/tmp6ojdktez.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-480.webp",
+    "description": "Judah in a portrait, olive cloak, no literal hammer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hill-village": {
+    "id": "bpqwpnmx0drmt0d24d5b5b7q68",
+    "url": "https://replicate.delivery/xezq/Xfl1Vfuc41vGkUX5ClWFnDfVuD9wdIJaDnD9Q0p8NYHW5YMvA/tmp0azrrf5x.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A tall view of a village, stone terraces and orchards.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-scroll": {
+    "id": "m6hr0w5t4drmw0d24d5a9221nm",
+    "url": "https://replicate.delivery/xezq/ekAnshSj4aXcPCW2hprvnvQfrsP39QHulTrJgp4t7hjycMmXA/tmp__bs8ann.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/protecting-scroll-480.webp",
+    "description": "A scroll illuminated by lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-prayer": {
+    "id": "7vwe06ymj9rmy0d24d5abcqf4m",
+    "url": "https://replicate.delivery/xezq/aKq3SeeRmPt8ZEzYaE4ZvzAKNewyC8h6bQXxcdFNAXQz5YMvA/tmpx3umxi8g.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-camp": {
+    "id": "v3ncv98n95rmt0d24d5tnk2v48",
+    "url": "https://replicate.delivery/xezq/i31s3cD7xVIqOdzH7oJSubf22vJbk6gfG50yewNTMx7V6YMvA/tmpkfnq1bov.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/emmaus-aftermath-480.webp",
+    "description": "A distant encampment viewed after the conflict; no tactical detail.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-refuge": {
+    "id": "58nzh1hmgdrmt0d24d5v015xq0",
+    "url": "https://replicate.delivery/xezq/sUJeL2yJfUqg9UHmfiPmKRMBCS3ecNfaDQc6rVddcBXWqjx8C/tmp1wtcknlr.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judean-refugees-480.webp",
+    "description": "A family reunited, a symbolic scene.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-exodus": {
+    "id": "d455tpjp45rmw0d24d5rahwe40",
+    "url": "https://replicate.delivery/xezq/9MT4YH7ynN4DMBJMqmjplUk1v954ZU4YXw5qc3plYzCXHj5F/tmpqnq4m8tb.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/mizpah-prayer-480.webp",
+    "description": "Symbolic towering waters and light, no figures identifiable.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-road-jerusalem": {
+    "id": "6g4f5h3rshrmr0d24d5syrgsyr",
+    "url": "https://replicate.delivery/xezq/8sP4IGvMgzIfeEwP4ynwDSIDwG82OyYqrCAWkYUQ4zTjdMmXA/tmpmn4q9szz.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A steep road opens toward Jerusalem in warm morning light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-regent": {
+    "id": "91gqxncsvnrmw0d24d5v59gt74",
+    "url": "https://replicate.delivery/xezq/eJp6ntVEkQSzS6U6C8GT8oJ7LE3xnv2cFy2zhinpMa41OGzLA/tmp468doosq.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/lysias-480.webp",
+    "description": "Regent beside an empty throne, symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-temple-return": {
+    "id": "khhpgcxm09rmt0d24d5vwvrdyc",
+    "url": "https://replicate.delivery/xezq/ILRMC1l9N27rC9Qt0r3xb1NdiVO6herL6QdlDtPFMjP5OGzLA/tmp2nbk3zry.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/temple-480.webp",
+    "description": "Tall gates of the sanctuary in early light.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-oil": {
+    "id": "k8tkye6h5srmr0d24d5tk3fjwc",
+    "url": "https://replicate.delivery/xezq/tGMLoIHkeF1kYaJPglCQMTVKrOmF7P3guVk9Lf6OVuv6dMmXA/tmpoitr3u_0.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/oil-lamp-480.webp",
+    "description": "A small sealed oil jar in golden lamplight.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-hanukkah": {
+    "id": "bdcx2qzg4nrmy0d24d5tvpmbec",
+    "url": "https://replicate.delivery/xezq/IKy7xoXxBdbHGB8IDrlcIsYgsNDtzIMS2Xiw2wle1fSCeYMvA/tmp09qtkgid.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/household-lamps-480.webp",
+    "description": "Hanukkah lamp in a window.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-elephant": {
+    "id": "rmmmxe0dx1rmy0d24d688ywrfc",
+    "url": "https://replicate.delivery/xezq/NaXSuLqSbXLZO1ctoCY0ORhNAPeJZccI9PPp0ViZPZTFPGzLA/tmp_m3fsx4n.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/royal-elephant-480.webp",
+    "description": "An imposing war elephant in tall profile, viewed from a distance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-empty-robe": {
+    "id": "sgz8z1sd91rmr0d24d69jtjmwm",
+    "url": "https://replicate.delivery/xezq/StLeMaqAMmQ3Ea1VZ1SHbTKYLeOgVnvdFffwCfkt8w9Zyjx8C/tmpx75nlupr.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/modiin-mourning-480.webp",
+    "description": "An empty cloak near a family lamp, symbolic remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-golden-sword": {
+    "id": "ex6s13tjfhrmt0d24d69ypcv08",
+    "url": "https://replicate.delivery/xezq/LljdBiqMLQ4qJhaSMfPFC93QeqoO4apmWORO6Af6CHq48YMvA/tmphqn3ks9j.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/judah-vision-480.webp",
+    "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-adasa": {
+    "id": "ktdjwbbnh5rmt0d24d699882qw",
+    "url": "https://replicate.delivery/xezq/pBh8iTYTft0TeE6Kjeh5hYLqf7mlSdg1Mfl99SOfrIoEpHj5F/tmp15i48138.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A quiet ridge after the conflict, site disputed.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-adar": {
+    "id": "d7w51jnvq9rmr0d24d6bqctjc8",
+    "url": "https://replicate.delivery/xezq/lGjZIvScgeSTTiiQ9tkRAEfF9inOeFHffFowsmdkzR122jx8C/tmpaljn003y.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/dedication-celebration-480.webp",
+    "description": "A small group marking a day of remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-rome": {
+    "id": "dy588r6trsrmt0d24d68bt2xbr",
+    "url": "https://replicate.delivery/xezq/X3A6eUihaNRhNS0fujwALhKZOuKiYucHf3m3EmqTZ0O69YMvA/tmpfetiwonf.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/rome-envoy-480.webp",
+    "description": "A distant view of the Roman Republic, envoys in a columned hall.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-elasa": {
+    "id": "xmy9kj7re1rmw0d24d687qypc8",
+    "url": "https://replicate.delivery/xezq/brcDCACIfV1jdSjOanW3HoMcu3N2A8hlaKfebfanZfn24jx8C/tmpi4zln6gm.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "Empty hills with an abandoned shield, site disputed, no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-broken-shield": {
+    "id": "3tpn8j0vb9rmr0d24d6rc6aet4",
+    "url": "https://replicate.delivery/xezq/G0aJsJ848sIFAJnwKeMlDFCKAvAObJ2Ps1yOBGqO8gsnPGzLA/tmp4s4fx_p5.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A weathered broken shield on stone.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-tomb": {
+    "id": "6zs3771z4srmw0d24d6rzrtx3m",
+    "url": "https://replicate.delivery/xezq/JJN70tpaD1ZKDZyNaQESl0Ipl5pJF4PLfeegwSf2tJCv9xYeC/tmp00u2ki3r.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/modiin-mourning-480.webp",
+    "description": "A quiet rock-cut tomb entrance, imagined.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-john": {
+    "id": "x3dve8kbfxrmr0d24d6r7hn3c0",
+    "url": "https://replicate.delivery/xezq/KeTVGvnjM3xiKK9OXeAr39AiMTOzR0w2JhFY88kSxRrjfYMvA/tmpbhggigzu.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/john-480.webp",
+    "description": "A quiet memorial to John.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-letter": {
+    "id": "hgme7gwca1rmr0d24d6rv5z724",
+    "url": "https://replicate.delivery/xezq/SYHJ6IhhQTLlLdfj68tBAqHwAWrWinehUz0HchinxxAvfYMvA/tmpbt1gzowp.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jonathan-diplomacy-480.webp",
+    "description": "A torn letter and a extinguished lamp, symbolic betrayal.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-documents": {
+    "id": "twd49kdvgsrmr0d24d6vdvetmr",
+    "url": "https://replicate.delivery/xezq/n0B1Cj0v1lqxLJi0iWuDMdIUc0DjNTLaCpSvYJKCy0rAIj5F/tmpzo6pdj5q.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/simon-government-480.webp",
+    "description": "A scribe writing on a scroll, symbolic, no readable invented script.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-simon": {
+    "id": "fffd6q83g5rmy0d24d7bwja07r",
+    "url": "https://replicate.delivery/xezq/b48NF13B2FI3IVMS32pjwXIuARVrX3MMxMafhUKHm4CGQGzLA/tmpn9laatm7.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/simon-480.webp",
+    "description": "Simon in mature priestly and civic leadership attire, imagined.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-scales": {
+    "id": "8xfw239bsdrmw0d24d7aaps7sc",
+    "url": "https://replicate.delivery/xezq/8JXTNllVDWJeHKxwrCbBv8uipFNljfVfatL2yzVn3ccoAZMvA/tmpe5uxr7wl.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/royal-coin-480.webp",
+    "description": "A symbolic balance scale and lamp.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-ruins": {
+    "id": "nv31p5tba1rmw0d24d78zhd11w",
+    "url": "https://replicate.delivery/xezq/wvrQS7NnLf0taqSn7cM1v4bEs9rIUM3xfjeSqMpYZi25AZMvA/tmpn61j5pss.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "An ancient Jerusalem skyline under distant imperial influence; symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-dark": {
+    "id": "edvcsvk8nxrmy0d24d7bbydxer",
+    "url": "https://replicate.delivery/xezq/wJgWJnv7wJKlKl1pV2YlTAcWDXaZr5Ip2z23B3P9w2JJIj5F/tmpwt_m1flk.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/sanctuary-ruins-480.webp",
+    "description": "A darkened sanctuary window, symbolic loss.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  },
+  "v-final-flame": {
+    "id": "npn06kc86srmt0d24d79c5jmvw",
+    "url": "https://replicate.delivery/xezq/lTb5QO5cKp4eDaFeEbQvxTTnyffT8ZatvviQqTufgPHmFkx8C/tmp0aqa5272.png",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/household-lamps-480.webp",
+    "description": "A child's hands near a glowing Hanukkah lamp, safe and symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction."
+  }
+}
