@@ -1,0 +1,1263 @@
+{
+  "title": "The Hammer & the Flame",
+  "subtitle": "A visual history of the Maccabean revolt",
+  "chapters": [
+    {
+      "id": "prologue",
+      "title": "The Last Flame",
+      "beats": [
+        {
+          "id": "prologue-1",
+          "key": "sanctuary-ruins",
+          "text": "164 BCE. Jerusalem.",
+          "description": "A dark, desecrated sanctuary before dawn.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "prologue-2",
+          "key": "v-altar",
+          "text": "",
+          "description": "Priests carry away the old altar stones, a tall sanctuary wall rises behind them.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "prologue-3",
+          "key": "altar-rebuilding",
+          "text": "The priests rebuilt the altar.",
+          "description": "Priests restore the sanctuary.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "prologue-4",
+          "key": "v-lamps",
+          "text": "On the twenty-fifth of Kislev, the lamps burned again.",
+          "description": "A tall golden seven-branched menorah glowing in the sanctuary.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "prologue-5",
+          "key": "oil-lamp",
+          "text": "",
+          "description": "A single small flame in darkness.",
+          "source": null,
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "prologue-6",
+          "key": "v-garrison",
+          "text": "But a royal garrison remained in Jerusalem.",
+          "description": "A distant fortified citadel seen beyond the restored sanctuary.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "prologue-7",
+          "key": "five-brothers",
+          "text": "Judah would not live to see independence.",
+          "description": "Five brothers standing together, an uncertain future ahead.",
+          "source": null,
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "prologue-8",
+          "key": "generations-of-light",
+          "text": "The story of Hanukkah was only beginning.",
+          "description": "Lamps in Jewish households across generations.",
+          "source": null,
+          "shape": "wide",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "alexander",
+      "title": "Alexander’s Shadow",
+      "beats": [
+        {
+          "id": "alexander-1",
+          "key": "coin-alexander",
+          "text": "323 BCE. Alexander is dead.",
+          "description": "An imagined portrait based on ancient coinage.",
+          "source": "1:1",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "alexander-2",
+          "key": "v-kingdoms",
+          "text": "His empire broke into rival kingdoms.",
+          "description": "A vertical illustrated map-like vista linking Egypt, Syria and Judea, without labels.",
+          "source": "1:1",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "alexander-3",
+          "key": "hellenistic-market",
+          "text": "",
+          "description": "A busy Hellenistic market with Judean merchants.",
+          "source": "posen",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "alexander-4",
+          "key": "v-judea",
+          "text": "Judea lay between the Ptolemies and the Seleucids.",
+          "description": "Tall limestone hills, terraces and a small settlement.",
+          "source": "posen",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "alexander-5",
+          "key": "coin-antiochus3",
+          "text": "Around 198 BCE, Antiochus III secured Judea for the Seleucid kingdom.",
+          "description": "Coin-derived interpretation of Antiochus III.",
+          "source": "posen",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "alexander-6",
+          "key": "royal-coin",
+          "text": "",
+          "description": "A royal coin passing between hands.",
+          "source": "metseleucid",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "alexander-7",
+          "key": "family-meal",
+          "text": "Greek culture did not mean abandoning Jewish life.",
+          "description": "A Jewish household preparing a meal.",
+          "source": "posen",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "alexander-8",
+          "key": "v-throne",
+          "text": "But the next king would test that balance.",
+          "description": "An empty Hellenistic throne in shadow.",
+          "source": "1:1",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "division",
+      "title": "Jerusalem Divided",
+      "beats": [
+        {
+          "id": "division-1",
+          "key": "v-temple-court",
+          "text": "Jerusalem. The high priesthood carried sacred and political authority.",
+          "description": "A towering Temple court with priests and worshippers.",
+          "source": "2:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "division-2",
+          "key": "onias-court",
+          "text": "Onias III defended the sanctuary.",
+          "description": "Onias in priestly robes.",
+          "source": "2:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "division-3",
+          "key": "jason-negotiation",
+          "text": "His brother Jason secured the office through royal payments.",
+          "description": "Jason before a royal official.",
+          "source": "2:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "division-4",
+          "key": "gymnasium",
+          "text": "",
+          "description": "A Greek-style gymnasium in Jerusalem.",
+          "source": "2:4",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "division-5",
+          "key": "menelaus-coins",
+          "text": "Menelaus offered the king more.",
+          "description": "Coins and a royal appointment.",
+          "source": "2:4",
+          "shape": "detail",
+          "pause": "normal"
+        },
+        {
+          "id": "division-6",
+          "key": "v-onias",
+          "text": "According to Second Maccabees, Onias was murdered.",
+          "description": "An abandoned priestly mantle in a quiet sanctuary courtyard; no violence.",
+          "source": "2:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "division-7",
+          "key": "covenant-debate",
+          "text": "Jerusalem was divided over its future.",
+          "description": "A restrained debate among Judeans.",
+          "source": "honigman",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "division-8",
+          "key": "v-temple-door",
+          "text": "",
+          "description": "A closed sanctuary door with light seeping beneath it.",
+          "source": "2:4",
+          "shape": "portrait",
+          "pause": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "tyrant",
+      "title": "The Tyrant",
+      "beats": [
+        {
+          "id": "tyrant-1",
+          "key": "coin-antiochus",
+          "text": "175 BCE. Antiochus IV takes the throne.",
+          "description": "Coin-derived portrait of Antiochus IV.",
+          "source": "1:1",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "tyrant-2",
+          "key": "rome-envoy",
+          "text": "168 BCE. Rome demands his withdrawal from Egypt.",
+          "description": "Roman envoy and Seleucid king near Alexandria.",
+          "source": "polybius",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "tyrant-3",
+          "key": "v-city-unrest",
+          "text": "Jerusalem's struggle for the high priesthood turns violent.",
+          "description": "A tense, deserted Jerusalem street with closed doors.",
+          "source": "2:5",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "tyrant-4",
+          "key": "royal-decree",
+          "text": "The king's decrees target Jewish worship and observance.",
+          "description": "A royal decree being proclaimed.",
+          "source": "2:6",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "tyrant-5",
+          "key": "protecting-scroll",
+          "text": "",
+          "description": "A sacred scroll held close in a darkened room.",
+          "source": "1:1",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "tyrant-6",
+          "key": "family-meal",
+          "text": "Shabbat. Circumcision. The festivals. Ordinary Jewish life was threatened.",
+          "description": "A family gathered around a simple table.",
+          "source": "1:1",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "tyrant-7",
+          "key": "v-sanctuary-dark",
+          "text": "",
+          "description": "The desecrated sanctuary, empty and dark.",
+          "source": "2:6",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "tyrant-8",
+          "key": "v-flight",
+          "text": "Some fled. Others refused.",
+          "description": "Figures departing a village into the hills, symbolic not a documented household.",
+          "source": "1:2",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "martyrs",
+      "title": "Death Before Apostasy",
+      "beats": [
+        {
+          "id": "martyrs-1",
+          "key": "eleazar-scribe",
+          "text": "Eleazar was offered a way to pretend to obey.",
+          "description": "An elderly scribe in solemn contemplation.",
+          "source": "2:6",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "martyrs-2",
+          "key": "v-eleazar",
+          "text": "He refused to mislead the young, according to Second Maccabees.",
+          "description": "An elderly Jewish scholar in a tall close portrait, dignified, no violence.",
+          "source": "2:6",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "martyrs-3",
+          "key": "v-empty-seat",
+          "text": "",
+          "description": "An empty wooden seat, scroll and lamp.",
+          "source": "2:6",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "martyrs-4",
+          "key": "mother-seven-sons",
+          "text": "An unnamed mother and her seven sons are remembered for their refusal.",
+          "description": "A mother with her sons, solemn and non-graphic.",
+          "source": "2:7",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "martyrs-5",
+          "key": "v-mother",
+          "text": "",
+          "description": "The mother's face in restrained sorrow and resolve.",
+          "source": "2:7",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "martyrs-6",
+          "key": "v-memorial",
+          "text": "The account finds hope in resurrection and divine justice.",
+          "description": "Seven small lamps in a dark space.",
+          "source": "2:7",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "martyrs-7",
+          "key": "v-hands",
+          "text": "Their courage is not a demand that every victim make the same choice.",
+          "description": "Hands shelter a small flame.",
+          "source": null,
+          "shape": "detail",
+          "pause": "normal"
+        },
+        {
+          "id": "martyrs-8",
+          "key": "judean-refugees",
+          "text": "Jewish life also had to survive.",
+          "description": "Families leaving danger behind.",
+          "source": "1:2",
+          "shape": "wide",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "modiin",
+      "title": "The Fire of Modi’in",
+      "beats": [
+        {
+          "id": "modiin-1",
+          "key": "mattathias",
+          "text": "167 BCE. Modi’in.",
+          "description": "Mattathias, a priest of the family of Joarib.",
+          "source": "1:2",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-2",
+          "key": "modiin-refusal",
+          "text": "Mattathias rejects a royal demand for sacrifice.",
+          "description": "The priest's public refusal, non-graphic.",
+          "source": "1:2",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-3",
+          "key": "v-modiin-road",
+          "text": "",
+          "description": "A narrow road climbing into the Judean hills.",
+          "source": "1:2",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "modiin-4",
+          "key": "judean-refugees",
+          "text": "His family fled into the wilderness.",
+          "description": "Refugees with possessions.",
+          "source": "1:2",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-5",
+          "key": "v-shabbat",
+          "text": "The resistance resolved that it could defend itself on Shabbat.",
+          "description": "A wilderness gathering by lamplight.",
+          "source": "1:2",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-6",
+          "key": "five-brothers",
+          "text": "Others joined. The revolt also divided Jews.",
+          "description": "The five brothers, standing together.",
+          "source": "1:2",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-7",
+          "key": "mattathias-testament",
+          "text": "Mattathias entrusted counsel to Simon and leadership to Judah.",
+          "description": "The old priest with his sons.",
+          "source": "1:2",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "modiin-8",
+          "key": "v-judah",
+          "text": "The father died. His sons carried the struggle forward.",
+          "description": "Judah in a vertical portrait, plain cloak, solemn expression.",
+          "source": "1:2",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "hammer",
+      "title": "The Hammer",
+      "beats": [
+        {
+          "id": "hammer-1",
+          "key": "judah-leadership",
+          "text": "166 BCE. Judah takes leadership.",
+          "description": "Judah with members of the resistance.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-2",
+          "key": "v-hammer",
+          "text": "His epithet would become the name of a movement.",
+          "description": "Judah in a portrait, olive cloak, no literal hammer.",
+          "source": "1:3",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-3",
+          "key": "apollonius",
+          "text": "Apollonius fell in an early encounter.",
+          "description": "Portrait of the imperial official.",
+          "source": "1:3",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-4",
+          "key": "hills",
+          "text": "At Beth Horon, Judah's followers won another victory.",
+          "description": "Judean hills, not a battle reconstruction.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-5",
+          "key": "v-hill-village",
+          "text": "",
+          "description": "A tall view of a village, stone terraces and orchards.",
+          "source": null,
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "hammer-6",
+          "key": "community-support",
+          "text": "Victory depended on people who supplied and sustained the resistance.",
+          "description": "Community members carrying provisions.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-7",
+          "key": "v-scroll",
+          "text": "First Maccabees celebrates Judah's courage.",
+          "description": "A scroll illuminated by lamplight.",
+          "source": "1:3",
+          "shape": "detail",
+          "pause": "normal"
+        },
+        {
+          "id": "hammer-8",
+          "key": "seleucid",
+          "text": "The royal government could no longer ignore him.",
+          "description": "A Seleucid imperial scene.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "emmaus",
+      "title": "Against the Empire",
+      "beats": [
+        {
+          "id": "emmaus-1",
+          "key": "seleucid",
+          "text": "Around 165 BCE. A royal expedition threatens Judea.",
+          "description": "Seleucid army in the distance.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "emmaus-2",
+          "key": "mizpah-prayer",
+          "text": "The people gathered at Mizpah to fast and pray.",
+          "description": "Prayer at Mizpah.",
+          "source": "1:3",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "emmaus-3",
+          "key": "v-prayer",
+          "text": "",
+          "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
+          "source": "1:3",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "emmaus-4",
+          "key": "v-camp",
+          "text": "The ancient account describes the victory at Emmaus.",
+          "description": "A distant encampment viewed after the conflict; no tactical detail.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "emmaus-5",
+          "key": "emmaus-aftermath",
+          "text": "",
+          "description": "A quiet aftermath at Emmaus.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "emmaus-6",
+          "key": "v-refuge",
+          "text": "For threatened families, deliverance meant freedom from captivity.",
+          "description": "A family reunited, a symbolic scene.",
+          "source": "2:8",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "emmaus-7",
+          "key": "v-exodus",
+          "text": "The people remembered the God of the Exodus.",
+          "description": "Symbolic towering waters and light, no figures identifiable.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "emmaus-8",
+          "key": "hills",
+          "text": "Jerusalem's sanctuary was still unrestored.",
+          "description": "Hills leading toward Jerusalem.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "bethzur",
+      "title": "The Road to Jerusalem",
+      "beats": [
+        {
+          "id": "bethzur-1",
+          "key": "lysias",
+          "text": "Around 164 BCE. Lysias returns.",
+          "description": "Imagined portrait of the Seleucid regent.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-2",
+          "key": "bethzur-fortress",
+          "text": "The royal campaign failed to end the resistance.",
+          "description": "Beth Zur fortress, approximate interpretation.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-3",
+          "key": "v-road-jerusalem",
+          "text": "",
+          "description": "A steep road opens toward Jerusalem in warm morning light.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "bethzur-4",
+          "key": "royal-succession",
+          "text": "Antiochus IV died during an eastern campaign.",
+          "description": "Royal succession imagery.",
+          "source": "1:6",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-5",
+          "key": "coin-antiochus5",
+          "text": "His young son inherited the throne.",
+          "description": "Coin-derived interpretation of Antiochus V.",
+          "source": "1:6",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-6",
+          "key": "v-regent",
+          "text": "Lysias now faced rival responsibilities at court.",
+          "description": "Regent beside an empty throne, symbolic.",
+          "source": "1:6",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-7",
+          "key": "hills",
+          "text": "The ancient accounts differ on the order of events.",
+          "description": "Hills outside Jerusalem.",
+          "source": "2:10",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "bethzur-8",
+          "key": "v-temple-return",
+          "text": "For now, the road to the sanctuary was open.",
+          "description": "Tall gates of the sanctuary in early light.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "title": "Let There Be Light",
+      "beats": [
+        {
+          "id": "light-1",
+          "key": "sanctuary-recovery",
+          "text": "The sanctuary was recovered.",
+          "description": "Priests enter a damaged sanctuary.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "light-2",
+          "key": "altar-stones",
+          "text": "",
+          "description": "Old altar stones placed aside.",
+          "source": "1:4",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "light-3",
+          "key": "v-altar",
+          "text": "A new altar. Restored sacred furnishings.",
+          "description": "Priests at the rebuilt altar.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "light-4",
+          "key": "v-lamps",
+          "text": "25 Kislev, 164 BCE. The dedication begins.",
+          "description": "The seven-branched menorah shines.",
+          "source": "1:4",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "light-5",
+          "key": "dedication-celebration",
+          "text": "Eight days of celebration.",
+          "description": "Worshippers celebrating the dedication.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "light-6",
+          "key": "v-oil",
+          "text": "A later rabbinic tradition tells of one jar of pure oil.",
+          "description": "A small sealed oil jar in golden lamplight.",
+          "source": "talmud",
+          "shape": "detail",
+          "pause": "normal"
+        },
+        {
+          "id": "light-7",
+          "key": "seven-lights",
+          "text": "",
+          "description": "The sanctuary's seven lights.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "light-8",
+          "key": "household-lamps",
+          "text": "The festival became an annual remembrance.",
+          "description": "A household lighting Hanukkah lamps.",
+          "source": "1:4",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "light-9",
+          "key": "v-hanukkah",
+          "text": "A light in every generation.",
+          "description": "A nine-light Hanukkah lamp in a window, distinct from the Temple menorah.",
+          "source": "talmud",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "elephants",
+      "title": "The Elephants",
+      "beats": [
+        {
+          "id": "elephants-1",
+          "key": "galilee-families",
+          "text": "Jewish communities beyond Jerusalem were also in danger.",
+          "description": "Families leaving Galilee.",
+          "source": "1:5",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-2",
+          "key": "coin-antiochus5",
+          "text": "The young king's government renewed the campaign.",
+          "description": "Coin-derived portrait of Antiochus V.",
+          "source": "1:6",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-3",
+          "key": "v-elephant",
+          "text": "",
+          "description": "An imposing war elephant in tall profile, viewed from a distance.",
+          "source": "1:6",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "elephants-4",
+          "key": "royal-elephant",
+          "text": "Beth Zechariah. A bitter defeat.",
+          "description": "A distant scene of the royal forces.",
+          "source": "1:6",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-5",
+          "key": "eleazar",
+          "text": "Judah's brother Eleazar did not return.",
+          "description": "Imagined portrait of Eleazar Avaran.",
+          "source": "1:6",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-6",
+          "key": "jerusalem-shortage",
+          "text": "A siege and food shortages threatened Jerusalem.",
+          "description": "Residents with scarce provisions.",
+          "source": "1:6",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-7",
+          "key": "religious-settlement",
+          "text": "A settlement permitted ancestral religious practice.",
+          "description": "A negotiated agreement.",
+          "source": "2:13",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "elephants-8",
+          "key": "v-empty-robe",
+          "text": "",
+          "description": "An empty cloak near a family lamp, symbolic remembrance.",
+          "source": "1:6",
+          "shape": "detail",
+          "pause": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "nicanor",
+      "title": "The Day of Nicanor",
+      "beats": [
+        {
+          "id": "nicanor-1",
+          "key": "demetrius-court",
+          "text": "162 BCE. Demetrius I seizes the throne.",
+          "description": "Demetrius I in royal court.",
+          "source": "1:7",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-2",
+          "key": "alcimus-priest",
+          "text": "Alcimus seeks the king's support for the high priesthood.",
+          "description": "Alcimus in priestly robes.",
+          "source": "1:7",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-3",
+          "key": "nicanor",
+          "text": "Nicanor becomes Judah's opponent.",
+          "description": "Imagined portrait of Nicanor.",
+          "source": "2:14",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-4",
+          "key": "judah-vision",
+          "text": "Second Maccabees describes Judah's dream of Onias and Jeremiah.",
+          "description": "A vision of righteous figures from the past.",
+          "source": "2:15",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-5",
+          "key": "v-golden-sword",
+          "text": "",
+          "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
+          "source": "2:15",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "nicanor-6",
+          "key": "v-adasa",
+          "text": "161 BCE. Nicanor is defeated at Adasa.",
+          "description": "A quiet ridge after the conflict, site disputed.",
+          "source": "1:7",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-7",
+          "key": "v-adar",
+          "text": "13 Adar became Nicanor's Day.",
+          "description": "A small group marking a day of remembrance.",
+          "source": "2:15",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "nicanor-8",
+          "key": "oil-lamp",
+          "text": "Its observance faded. Hanukkah endured.",
+          "description": "A lamp burning alone.",
+          "source": "2:15",
+          "shape": "detail",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "title": "The Fall of the Hammer",
+      "beats": [
+        {
+          "id": "fall-1",
+          "key": "v-rome",
+          "text": "Judah sought friendship with Rome.",
+          "description": "A distant view of the Roman Republic, envoys in a columned hall.",
+          "source": "1:8",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "fall-2",
+          "key": "bacchides",
+          "text": "Bacchides returned under Demetrius I.",
+          "description": "Imagined portrait of Bacchides.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "fall-3",
+          "key": "v-elasa",
+          "text": "160 BCE. Judah fell at Elasa.",
+          "description": "Empty hills with an abandoned shield, site disputed, no violence.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "fall-4",
+          "key": "v-broken-shield",
+          "text": "",
+          "description": "A weathered broken shield on stone.",
+          "source": "1:9",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "fall-5",
+          "key": "modiin-mourning",
+          "text": "His brothers brought him home to Modi’in.",
+          "description": "Mourners at the family tomb.",
+          "source": "1:9",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "fall-6",
+          "key": "v-tomb",
+          "text": "",
+          "description": "A quiet rock-cut tomb entrance, imagined.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "fall-7",
+          "key": "v-judah",
+          "text": "The dedication outlived the man who helped make it possible.",
+          "description": "Portrait of Judah in warm light, remembrance.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "fall-8",
+          "key": "jonathan",
+          "text": "The struggle passed to Jonathan and Simon.",
+          "description": "Imagined portrait of Jonathan.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "brothers",
+      "title": "The Brothers Who Remained",
+      "beats": [
+        {
+          "id": "brothers-1",
+          "key": "jonathan-council",
+          "text": "Jonathan takes leadership after Judah's death.",
+          "description": "A council of the remaining resistance.",
+          "source": "1:9",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "brothers-2",
+          "key": "v-john",
+          "text": "The family lost another brother, John Gaddi.",
+          "description": "A quiet memorial to John.",
+          "source": "1:9",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "brothers-3",
+          "key": "balas",
+          "text": "Rival Seleucid claimants sought Jonathan's support.",
+          "description": "Imagined portrait of Alexander Balas.",
+          "source": "1:10",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "brothers-4",
+          "key": "jonathan-diplomacy",
+          "text": "152 BCE. Alexander Balas recognizes Jonathan as high priest.",
+          "description": "Jonathan in diplomatic negotiations.",
+          "source": "1:10",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "brothers-5",
+          "key": "jonathan-priest",
+          "text": "",
+          "description": "Jonathan in priestly robes.",
+          "source": "1:10",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "brothers-6",
+          "key": "tryphon",
+          "text": "Tryphon captured Jonathan, then killed him.",
+          "description": "Imagined portrait of Tryphon.",
+          "source": "1:13",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "brothers-7",
+          "key": "v-letter",
+          "text": "",
+          "description": "A torn letter and a extinguished lamp, symbolic betrayal.",
+          "source": "1:13",
+          "shape": "detail",
+          "pause": "quiet"
+        },
+        {
+          "id": "brothers-8",
+          "key": "simon",
+          "text": "Simon inherited the unfinished work.",
+          "description": "Imagined portrait of Simon.",
+          "source": "1:13",
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "nation",
+      "title": "A Nation Reborn",
+      "beats": [
+        {
+          "id": "nation-1",
+          "key": "simon-government",
+          "text": "Around 142 BCE. Simon gains relief from royal tribute.",
+          "description": "Simon overseeing government.",
+          "source": "1:13",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-2",
+          "key": "coin-demetrius2",
+          "text": "Demetrius II grants the concession.",
+          "description": "Coin-derived interpretation of Demetrius II.",
+          "source": "1:13",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-3",
+          "key": "v-documents",
+          "text": "Documents are dated in Simon's name.",
+          "description": "A scribe writing on a scroll, symbolic, no readable invented script.",
+          "source": "1:13",
+          "shape": "detail",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-4",
+          "key": "acra-celebration",
+          "text": "The hostile stronghold in Jerusalem finally surrendered.",
+          "description": "People celebrating near the Acra.",
+          "source": "1:13",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-5",
+          "key": "simon-assembly",
+          "text": "Around 141–140 BCE, an assembly recognizes Simon's authority.",
+          "description": "An assembly in Jerusalem.",
+          "source": "1:14",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-6",
+          "key": "v-simon",
+          "text": "",
+          "description": "Simon in mature priestly and civic leadership attire, imagined.",
+          "source": "1:14",
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "nation-7",
+          "key": "hasmonean-legacy",
+          "text": "The dynasty acquired power. Its later rulers did not always wield it justly.",
+          "description": "Hasmonean legacy imagery.",
+          "source": "posen",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "nation-8",
+          "key": "v-scales",
+          "text": "Freedom brings responsibility.",
+          "description": "A symbolic balance scale and lamp.",
+          "source": null,
+          "shape": "detail",
+          "pause": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "epilogue",
+      "title": "A Flame That Never Died",
+      "beats": [
+        {
+          "id": "epilogue-1",
+          "key": "hyrcanus",
+          "text": "The Hasmonean state expanded.",
+          "description": "Imagined portrait of John Hyrcanus.",
+          "source": "posen",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "epilogue-2",
+          "key": "jannaeus",
+          "text": "Later kings faced bitter internal conflict.",
+          "description": "Imagined portrait of Alexander Jannaeus.",
+          "source": "posen",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "epilogue-3",
+          "key": "v-ruins",
+          "text": "63 BCE: Rome intervened. 37 BCE: the dynasty ended.",
+          "description": "An ancient Jerusalem skyline under distant imperial influence; symbolic.",
+          "source": "posen",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "epilogue-4",
+          "key": "v-dark",
+          "text": "",
+          "description": "A darkened sanctuary window, symbolic loss.",
+          "source": null,
+          "shape": "portrait",
+          "pause": "quiet"
+        },
+        {
+          "id": "epilogue-5",
+          "key": "household-lamps",
+          "text": "The holiday did not depend on a throne.",
+          "description": "A family lighting lamps.",
+          "source": "talmud",
+          "shape": "wide",
+          "pause": "normal"
+        },
+        {
+          "id": "epilogue-6",
+          "key": "generations-of-light",
+          "text": "",
+          "description": "Jewish households across generations.",
+          "source": "talmud",
+          "shape": "wide",
+          "pause": "quiet"
+        },
+        {
+          "id": "epilogue-7",
+          "key": "v-hanukkah",
+          "text": "The freedom to remain ourselves.",
+          "description": "Hanukkah lamp in a window.",
+          "source": "talmud",
+          "shape": "portrait",
+          "pause": "normal"
+        },
+        {
+          "id": "epilogue-8",
+          "key": "v-final-flame",
+          "text": "The next generation is here. Light the lamps.",
+          "description": "A child's hands near a glowing Hanukkah lamp, safe and symbolic.",
+          "source": null,
+          "shape": "portrait",
+          "pause": "reveal"
+        }
+      ]
+    }
+  ]
+}
