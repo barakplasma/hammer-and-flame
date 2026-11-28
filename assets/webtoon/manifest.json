@@ -449,5 +449,148 @@
     "width": 752,
     "height": 1392,
     "sha256": "8b52352113cecd131409a6069bc1ef348520d71a0a3c9e3aca5e268a6d18d490"
+  },
+  "v-adar": {
+    "id": "d7w51jnvq9rmr0d24d6bqctjc8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/dedication-celebration-480.webp",
+    "description": "A small group marking a day of remembrance.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "e3ee45d8d12ac409fd3bc0a017384edc720c9ecf74d07e5c3071e57c3d14a4ae"
+  },
+  "v-rome": {
+    "id": "dy588r6trsrmt0d24d68bt2xbr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/rome-envoy-480.webp",
+    "description": "A distant view of the Roman Republic, envoys in a columned hall.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "3a435fbe70dd751a7762800c2179b7d59221f53920fb50f9a9b5625397722c90"
+  },
+  "v-elasa": {
+    "id": "xmy9kj7re1rmw0d24d687qypc8",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "Empty hills with an abandoned shield, site disputed, no violence.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "99d15e26c0447eeae0587fe5f825a0692ba9161b832e52388e6e8285f99c0057"
+  },
+  "v-broken-shield": {
+    "id": "3tpn8j0vb9rmr0d24d6rc6aet4",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/hills-480.webp",
+    "description": "A weathered broken shield on stone.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "ba12212cbde871aae88fa4dc20e15f777fc5a075bc90ffb324a4da5aaa259e02"
+  },
+  "v-tomb": {
+    "id": "6zs3771z4srmw0d24d6rzrtx3m",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/modiin-mourning-480.webp",
+    "description": "A quiet rock-cut tomb entrance, imagined.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "56f0083dcd85834c4641344e7f4a3b085ea17b8cf8d679f443351ade042dbedb"
+  },
+  "v-john": {
+    "id": "x3dve8kbfxrmr0d24d6r7hn3c0",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/john-480.webp",
+    "description": "A quiet memorial to John.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "29dbc8a3851689c14cf739ff429bde2fe186228ef0fc66e0af912d3f5c65246c"
+  },
+  "v-letter": {
+    "id": "hgme7gwca1rmr0d24d6rv5z724",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jonathan-diplomacy-480.webp",
+    "description": "A torn letter and a extinguished lamp, symbolic betrayal.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "9163a0f2e356e405e1700ca6123dd62e334ffe1454f2fe00142fbb79a2b0d089"
+  },
+  "v-documents": {
+    "id": "twd49kdvgsrmr0d24d6vdvetmr",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/simon-government-480.webp",
+    "description": "A scribe writing on a scroll, symbolic, no readable invented script.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "889eda1c9d3efea61bea075eb648e64f9e966b683eff2923d60519e8a7a5357e"
+  },
+  "v-simon": {
+    "id": "fffd6q83g5rmy0d24d7bwja07r",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/simon-480.webp",
+    "description": "Simon in mature priestly and civic leadership attire, imagined.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "d450b0ed26536769bb8aca08005d3e2015625cf423ab505288559a7eb61f4ddb"
+  },
+  "v-scales": {
+    "id": "8xfw239bsdrmw0d24d7aaps7sc",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/royal-coin-480.webp",
+    "description": "A symbolic balance scale and lamp.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "ace3d09cded32f3a8be45b140ce1d02982a1e032db5fab4845077bea9dad6c9b"
+  },
+  "v-ruins": {
+    "id": "nv31p5tba1rmw0d24d78zhd11w",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/jerusalem-480.webp",
+    "description": "An ancient Jerusalem skyline under distant imperial influence; symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "75f1567216add8523452226ba61ff126a739f84c6d193818264d92ab3b31c9e2"
+  },
+  "v-dark": {
+    "id": "edvcsvk8nxrmy0d24d7bbydxer",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/sanctuary-ruins-480.webp",
+    "description": "A darkened sanctuary window, symbolic loss.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "2775bf8958cc11e1860c14dc464bfb9ea08313b30776f223fd248740ceacbf46"
+  },
+  "v-final-flame": {
+    "id": "npn06kc86srmt0d24d79c5jmvw",
+    "model": "black-forest-labs/flux-kontext-pro",
+    "type": "vertical narrative illustration",
+    "source": "assets/art/household-lamps-480.webp",
+    "description": "A child's hands near a glowing Hanukkah lamp, safe and symbolic.",
+    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
+    "width": 752,
+    "height": 1392,
+    "sha256": "2119d39995db6684c658d5ecc4c5e0ce98c1ade922bf1b989072f90e11ad7a23"
   }
 }
