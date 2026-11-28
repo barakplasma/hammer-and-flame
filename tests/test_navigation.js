@@ -89,6 +89,18 @@ const {chromium,webkit,devices}=require('playwright');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    const pos=await page.evaluate(()=>{const r=document.querySelector('#wt-light-4').getBoundingClientRect();return Math.abs((viewportBounds().line-r.top)/r.height-.3)});
    assert(pos<.2,'Webtoon bookmark not restored: '+pos);
+   await page.goto('http://127.0.0.1:8765/#he-webtoon');
+   await page.waitForSelector('#he-wt-prologue-1');
+   assert.equal(await page.locator('html').getAttribute('lang'),'he');
+   assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
+   assert.equal(await page.locator('[data-visual-beat]').count(),129);
+   assert.equal(await page.locator('.visual-beat:not(:has(.visual-caption))').count(),39);
+   assert(await page.evaluate(()=>narrationBlocks().every(b=>b.lang==='he')));
+   assert(await page.locator('#he-wt-prologue-2 .vertical-art img').getAttribute('alt').then(x=>/[א-ת]/.test(x)));
+   await page.goto('http://127.0.0.1:8765/#he-wt-light-4~300');
+   await page.waitForSelector('#he-wt-light-4');
+   await page.waitForFunction(()=>!restoringReading);
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.deepEqual(errors,[]);
    console.log(name+' bookmark and touch image viewer passed ('+hash+')');
   }finally{await browser.close()}

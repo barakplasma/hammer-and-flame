@@ -8,3 +8,6 @@ All new artwork is generated historical interpretation. For coin-grounded rulers
 
 ## Implemented metrics
 129 panels, 39 silent (30.2%), 650 words of caption narration. 49 new vertical narrative compositions and five coin-derived portraits are imported from FLUX Kontext Pro jobs. The generated WebP files, source-image paths, prediction IDs and hashes are recorded in assets/webtoon/manifest.json. Existing wide images are retained where appropriate rather than forcibly cropping. No visual or numismatic authenticity is implied by successful generation. The long-form reference and the partial Hebrew edition are preserved.
+
+## Hebrew visual edition
+The same complete storyboard is available in Hebrew, including all chapter titles, every caption and all 129 alternative-text descriptions. Reading anchors and narration are language-specific. The long Hebrew reference edition remains a separate partial translation.

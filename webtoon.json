@@ -13,7 +13,9 @@
           "description": "A dark, desecrated sanctuary before dawn.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "שנת 164 לפנה״ס. ירושלים.",
+          "descriptionHe": "המקדש המחולל והחשוך לפני עלות השחר."
         },
         {
           "id": "prologue-2",
@@ -22,7 +24,9 @@
           "description": "Priests carry away the old altar stones, a tall sanctuary wall rises behind them.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כוהנים מפנים את אבני המזבח הישן, ומאחוריהם מתנשא קיר המקדש."
         },
         {
           "id": "prologue-3",
@@ -31,7 +35,9 @@
           "description": "Priests restore the sanctuary.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כוהנים משקמים את המקדש."
         },
         {
           "id": "prologue-4",
@@ -40,7 +46,9 @@
           "description": "A tall golden seven-branched menorah glowing in the sanctuary.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בכ״ה בכסלו, המנורה שבה להאיר.",
+          "descriptionHe": "מנורת זהב בעלת שבעה קנים מאירה במקדש."
         },
         {
           "id": "prologue-5",
@@ -49,7 +57,9 @@
           "description": "A single small flame in darkness.",
           "source": null,
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "להבה קטנה בחשכה."
         },
         {
           "id": "prologue-6",
@@ -58,7 +68,9 @@
           "description": "A distant fortified citadel seen beyond the restored sanctuary.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אך חיל מצב מלכותי נותר בירושלים.",
+          "descriptionHe": "מצודה מרוחקת הנשקפת מעבר למקדש המשוקם."
         },
         {
           "id": "prologue-7",
@@ -67,7 +79,9 @@
           "description": "Five brothers standing together, an uncertain future ahead.",
           "source": null,
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "יהודה לא זכה לראות את העצמאות.",
+          "descriptionHe": "חמשת האחים עומדים יחד, מול עתיד לא ידוע."
         },
         {
           "id": "prologue-8",
@@ -76,9 +90,12 @@
           "description": "Lamps in Jewish households across generations.",
           "source": null,
           "shape": "wide",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "סיפור חנוכה רק התחיל.",
+          "descriptionHe": "נרות בבתי יהודים לאורך הדורות."
         }
-      ]
+      ],
+      "titleHe": "הלהבה האחרונה"
     },
     {
       "id": "alexander",
@@ -91,7 +108,9 @@
           "description": "An imagined portrait based on ancient coinage.",
           "source": "1:1",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "שנת 323 לפנה״ס. אלכסנדר מת.",
+          "descriptionHe": "דיוקן דמיוני המבוסס על מטבע קדום."
         },
         {
           "id": "alexander-2",
@@ -100,7 +119,9 @@
           "description": "A vertical illustrated map-like vista linking Egypt, Syria and Judea, without labels.",
           "source": "1:1",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "האימפריה שלו התפצלה לממלכות יריבות.",
+          "descriptionHe": "מראה סמלי המחבר בין מצרים, סוריה ויהודה, ללא כיתוב."
         },
         {
           "id": "alexander-3",
@@ -109,7 +130,9 @@
           "description": "A busy Hellenistic market with Judean merchants.",
           "source": "posen",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "שוק הלניסטי הומה ובו סוחרים יהודים."
         },
         {
           "id": "alexander-4",
@@ -118,7 +141,9 @@
           "description": "Tall limestone hills, terraces and a small settlement.",
           "source": "posen",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "יהודה שכנה בין ממלכות בית תלמי ובית סלאוקוס.",
+          "descriptionHe": "גבעות גיר, טרסות ויישוב קטן."
         },
         {
           "id": "alexander-5",
@@ -127,7 +152,9 @@
           "description": "Coin-derived interpretation of Antiochus III.",
           "source": "posen",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בסביבות 198 לפנה״ס, אנטיוכוס השלישי השתלט על יהודה בשם הממלכה הסלאוקית.",
+          "descriptionHe": "דיוקן של אנטיוכוס השלישי המבוסס על מטבע."
         },
         {
           "id": "alexander-6",
@@ -136,7 +163,9 @@
           "description": "A royal coin passing between hands.",
           "source": "metseleucid",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מטבע מלכותי עובר מיד ליד."
         },
         {
           "id": "alexander-7",
@@ -145,7 +174,9 @@
           "description": "A Jewish household preparing a meal.",
           "source": "posen",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אימוץ התרבות היוונית לא חייב ויתור על החיים היהודיים.",
+          "descriptionHe": "משפחה יהודית מכינה ארוחה."
         },
         {
           "id": "alexander-8",
@@ -154,9 +185,12 @@
           "description": "An empty Hellenistic throne in shadow.",
           "source": "1:1",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כס מלכות הלניסטי ריק בצל."
         }
-      ]
+      ],
+      "titleHe": "צלו של אלכסנדר"
     },
     {
       "id": "division",
@@ -169,7 +203,9 @@
           "description": "A towering Temple court with priests and worshippers.",
           "source": "2:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "ירושלים. לכהונה הגדולה היו סמכויות דתיות ומדיניות.",
+          "descriptionHe": "חצר המקדש ובה כוהנים ומתפללים."
         },
         {
           "id": "division-2",
@@ -178,7 +214,9 @@
           "description": "Onias in priestly robes.",
           "source": "2:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "חוניו השלישי הגן על המקדש.",
+          "descriptionHe": "חוניו בבגדי כהונה."
         },
         {
           "id": "division-3",
@@ -187,7 +225,9 @@
           "description": "Jason before a royal official.",
           "source": "2:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אחיו יאסון השיג את המשרה באמצעות תשלומים למלך.",
+          "descriptionHe": "יאסון לפני פקיד מלכותי."
         },
         {
           "id": "division-4",
@@ -196,7 +236,9 @@
           "description": "A Greek-style gymnasium in Jerusalem.",
           "source": "2:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "גימנסיון בסגנון יווני בירושלים."
         },
         {
           "id": "division-5",
@@ -205,7 +247,9 @@
           "description": "Coins and a royal appointment.",
           "source": "2:4",
           "shape": "detail",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מנלאוס הציע למלך סכום גדול יותר.",
+          "descriptionHe": "מטבעות ומינוי מלכותי."
         },
         {
           "id": "division-6",
@@ -214,7 +258,9 @@
           "description": "An abandoned priestly mantle in a quiet sanctuary courtyard; no violence.",
           "source": "2:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "לפי ספר מקבים ב׳, חוניו נרצח.",
+          "descriptionHe": "גלימת כוהן נטושה בחצר שקטה, ללא תיאור אלימות."
         },
         {
           "id": "division-7",
@@ -223,7 +269,9 @@
           "description": "A restrained debate among Judeans.",
           "source": "honigman",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "ויכוח בין תושבי יהודה."
         },
         {
           "id": "division-8",
@@ -232,9 +280,12 @@
           "description": "A closed sanctuary door with light seeping beneath it.",
           "source": "2:4",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "דלת המקדש סגורה, ואור בוקע מתחתיה."
         }
-      ]
+      ],
+      "titleHe": "ירושלים מפולגת"
     },
     {
       "id": "tyrant",
@@ -247,7 +298,9 @@
           "description": "Coin-derived portrait of Antiochus IV.",
           "source": "1:1",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "175 לפנה״ס. אנטיוכוס הרביעי עולה לכס המלכות.",
+          "descriptionHe": "דיוקן אנטיוכוס הרביעי המבוסס על מטבע."
         },
         {
           "id": "tyrant-2",
@@ -256,7 +309,9 @@
           "description": "Roman envoy and Seleucid king near Alexandria.",
           "source": "polybius",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "168 לפנה״ס. רומא דורשת שייסוג ממצרים.",
+          "descriptionHe": "שליח רומי ומלך סלאוקי ליד אלכסנדריה."
         },
         {
           "id": "tyrant-3",
@@ -265,7 +320,9 @@
           "description": "A tense, deserted Jerusalem street with closed doors.",
           "source": "2:5",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המאבק על הכהונה הגדולה בירושלים הופך לאלים.",
+          "descriptionHe": "רחוב מתוח וריק בירושלים, ודלתות סגורות."
         },
         {
           "id": "tyrant-4",
@@ -274,7 +331,9 @@
           "description": "A royal decree being proclaimed.",
           "source": "2:6",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "גזרות המלך מכוונות נגד עבודת ה׳ וקיום המצוות.",
+          "descriptionHe": "הכרזה על גזרה מלכותית."
         },
         {
           "id": "tyrant-5",
@@ -283,7 +342,9 @@
           "description": "A sacred scroll held close in a darkened room.",
           "source": "1:1",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מגילה קדושה מוחזקת בחדר אפל."
         },
         {
           "id": "tyrant-6",
@@ -292,7 +353,9 @@
           "description": "A family gathered around a simple table.",
           "source": "1:1",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "שבת. ברית מילה. החגים. חיי היומיום היהודיים עמדו בסכנה.",
+          "descriptionHe": "משפחה סביב שולחן פשוט."
         },
         {
           "id": "tyrant-7",
@@ -301,7 +364,9 @@
           "description": "The desecrated sanctuary, empty and dark.",
           "source": "2:6",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "המקדש המחולל, ריק וחשוך."
         },
         {
           "id": "tyrant-8",
@@ -310,9 +375,12 @@
           "description": "Figures departing a village into the hills, symbolic not a documented household.",
           "source": "1:2",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "היו שנמלטו. אחרים סירבו.",
+          "descriptionHe": "דמויות עוזבות כפר אל ההרים, בתיאור סמלי."
         }
-      ]
+      ],
+      "titleHe": "הרודן"
     },
     {
       "id": "martyrs",
@@ -325,7 +393,9 @@
           "description": "An elderly scribe in solemn contemplation.",
           "source": "2:6",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "לאלעזר הוצע להעמיד פנים שהוא מציית.",
+          "descriptionHe": "סופר קשיש מהורהר."
         },
         {
           "id": "martyrs-2",
@@ -334,7 +404,9 @@
           "description": "An elderly Jewish scholar in a tall close portrait, dignified, no violence.",
           "source": "2:6",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "לפי ספר מקבים ב׳, הוא סירב להטעות את הצעירים.",
+          "descriptionHe": "דיוקן אנכי ומכובד של חכם יהודי קשיש."
         },
         {
           "id": "martyrs-3",
@@ -343,7 +415,9 @@
           "description": "An empty wooden seat, scroll and lamp.",
           "source": "2:6",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כיסא עץ ריק, מגילה ומנורה."
         },
         {
           "id": "martyrs-4",
@@ -352,7 +426,9 @@
           "description": "A mother with her sons, solemn and non-graphic.",
           "source": "2:7",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אם ששמה לא נודע ושבעת בניה נזכרים בזכות סירובם.",
+          "descriptionHe": "אם ובניה, בתיאור מאופק שאינו גרפי."
         },
         {
           "id": "martyrs-5",
@@ -361,7 +437,9 @@
           "description": "The mother's face in restrained sorrow and resolve.",
           "source": "2:7",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "פניה של האם מביעות צער ונחישות."
         },
         {
           "id": "martyrs-6",
@@ -370,7 +448,9 @@
           "description": "Seven small lamps in a dark space.",
           "source": "2:7",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "הסיפור מוצא תקווה בתחיית המתים ובצדק האלוהי.",
+          "descriptionHe": "שבע מנורות קטנות בחלל חשוך."
         },
         {
           "id": "martyrs-7",
@@ -379,7 +459,9 @@
           "description": "Hands shelter a small flame.",
           "source": null,
           "shape": "detail",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אומץ ליבם אינו מחייב כל קורבן לבחור באותה דרך.",
+          "descriptionHe": "ידיים מגוננות על להבה קטנה."
         },
         {
           "id": "martyrs-8",
@@ -388,9 +470,12 @@
           "description": "Families leaving danger behind.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "משפחות מתרחקות ממקום סכנה."
         }
-      ]
+      ],
+      "titleHe": "מוות ולא המרת דת"
     },
     {
       "id": "modiin",
@@ -403,7 +488,9 @@
           "description": "Mattathias, a priest of the family of Joarib.",
           "source": "1:2",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "167 לפנה״ס. מודיעין.",
+          "descriptionHe": "מתתיהו, כוהן ממשפחת יהויריב."
         },
         {
           "id": "modiin-2",
@@ -412,7 +499,9 @@
           "description": "The priest's public refusal, non-graphic.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מתתיהו מסרב לדרישת המלך להקריב קורבן.",
+          "descriptionHe": "סירובו הפומבי של הכוהן, ללא אלימות גרפית."
         },
         {
           "id": "modiin-3",
@@ -421,7 +510,9 @@
           "description": "A narrow road climbing into the Judean hills.",
           "source": "1:2",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "דרך צרה העולה בהרי יהודה."
         },
         {
           "id": "modiin-4",
@@ -430,7 +521,9 @@
           "description": "Refugees with possessions.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "משפחתו נמלטה למדבר.",
+          "descriptionHe": "פליטים נושאים את רכושם."
         },
         {
           "id": "modiin-5",
@@ -439,7 +532,9 @@
           "description": "A wilderness gathering by lamplight.",
           "source": "1:2",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המורדים החליטו שמותר להם להגן על עצמם בשבת.",
+          "descriptionHe": "התכנסות במדבר לאור מנורות."
         },
         {
           "id": "modiin-6",
@@ -448,7 +543,9 @@
           "description": "The five brothers, standing together.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אחרים הצטרפו. המרד גם פילג את היהודים.",
+          "descriptionHe": "חמשת האחים עומדים יחד."
         },
         {
           "id": "modiin-7",
@@ -457,7 +554,9 @@
           "description": "The old priest with his sons.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מתתיהו הפקיד את הייעוץ בידי שמעון ואת ההנהגה בידי יהודה.",
+          "descriptionHe": "הכוהן הזקן ובניו."
         },
         {
           "id": "modiin-8",
@@ -466,9 +565,12 @@
           "description": "Judah in a vertical portrait, plain cloak, solemn expression.",
           "source": "1:2",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "האב מת. בניו המשיכו במאבק.",
+          "descriptionHe": "דיוקן אנכי של יהודה בגלימה פשוטה ובמבט רציני."
         }
-      ]
+      ],
+      "titleHe": "האש במודיעין"
     },
     {
       "id": "hammer",
@@ -481,7 +583,9 @@
           "description": "Judah with members of the resistance.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "166 לפנה״ס. יהודה מקבל את ההנהגה.",
+          "descriptionHe": "יהודה עם אנשי ההתנגדות."
         },
         {
           "id": "hammer-2",
@@ -490,7 +594,9 @@
           "description": "Judah in a portrait, olive cloak, no literal hammer.",
           "source": "1:3",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "כינויו עתיד להפוך לשמה של תנועה.",
+          "descriptionHe": "דיוקן יהודה בגלימה בצבע זית, ללא פטיש ממשי."
         },
         {
           "id": "hammer-3",
@@ -499,7 +605,9 @@
           "description": "Portrait of the imperial official.",
           "source": "1:3",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אפולוניוס נהרג באחד העימותים הראשונים.",
+          "descriptionHe": "דיוקן פקיד האימפריה."
         },
         {
           "id": "hammer-4",
@@ -508,7 +616,9 @@
           "description": "Judean hills, not a battle reconstruction.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בבית חורון השיגו אנשי יהודה ניצחון נוסף.",
+          "descriptionHe": "הרי יהודה, ללא שחזור הקרב."
         },
         {
           "id": "hammer-5",
@@ -517,7 +627,9 @@
           "description": "A tall view of a village, stone terraces and orchards.",
           "source": null,
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כפר, טרסות אבן ומטעים במראה אנכי."
         },
         {
           "id": "hammer-6",
@@ -526,7 +638,9 @@
           "description": "Community members carrying provisions.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "הניצחון היה תלוי באנשים שסיפקו למורדים מזון ותמיכה.",
+          "descriptionHe": "אנשי הקהילה נושאים אספקה."
         },
         {
           "id": "hammer-7",
@@ -535,7 +649,9 @@
           "description": "A scroll illuminated by lamplight.",
           "source": "1:3",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מגילה לאור מנורה."
         },
         {
           "id": "hammer-8",
@@ -544,9 +660,12 @@
           "description": "A Seleucid imperial scene.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מראה מן הממלכה הסלאוקית."
         }
-      ]
+      ],
+      "titleHe": "המכבי"
     },
     {
       "id": "emmaus",
@@ -559,7 +678,9 @@
           "description": "Seleucid army in the distance.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בסביבות 165 לפנה״ס, משלחת צבאית מלכותית מאיימת על יהודה.",
+          "descriptionHe": "צבא סלאוקי מרחוק."
         },
         {
           "id": "emmaus-2",
@@ -568,7 +689,9 @@
           "description": "Prayer at Mizpah.",
           "source": "1:3",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "העם התכנס במצפה לצום ולתפילה.",
+          "descriptionHe": "תפילה במצפה."
         },
         {
           "id": "emmaus-3",
@@ -577,7 +700,9 @@
           "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
           "source": "1:3",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "דיוקן מתפלל בעיניים עצומות ובידיים מורמות."
         },
         {
           "id": "emmaus-4",
@@ -586,7 +711,9 @@
           "description": "A distant encampment viewed after the conflict; no tactical detail.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המקור הקדום מתאר את הניצחון באמאוס.",
+          "descriptionHe": "מחנה מרוחק לאחר העימות, ללא פרטים טקטיים."
         },
         {
           "id": "emmaus-5",
@@ -595,7 +722,9 @@
           "description": "A quiet aftermath at Emmaus.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "דממה לאחר הקרב באמאוס."
         },
         {
           "id": "emmaus-6",
@@ -604,7 +733,9 @@
           "description": "A family reunited, a symbolic scene.",
           "source": "2:8",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "איחוד משפחה בתיאור סמלי."
         },
         {
           "id": "emmaus-7",
@@ -613,7 +744,9 @@
           "description": "Symbolic towering waters and light, no figures identifiable.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "העם זכר את אלוהי יציאת מצרים.",
+          "descriptionHe": "מים נישאים ואור בתיאור סמלי."
         },
         {
           "id": "emmaus-8",
@@ -622,9 +755,12 @@
           "description": "Hills leading toward Jerusalem.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "הרים המובילים לירושלים."
         }
-      ]
+      ],
+      "titleHe": "נגד האימפריה"
     },
     {
       "id": "bethzur",
@@ -637,7 +773,9 @@
           "description": "Imagined portrait of the Seleucid regent.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בסביבות 164 לפנה״ס. ליסיאס חוזר.",
+          "descriptionHe": "דיוקן דמיוני של העוצר הסלאוקי."
         },
         {
           "id": "bethzur-2",
@@ -646,7 +784,9 @@
           "description": "Beth Zur fortress, approximate interpretation.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המערכה המלכותית לא הצליחה להפסיק את ההתנגדות.",
+          "descriptionHe": "מצודת בית צור בפרשנות משוערת."
         },
         {
           "id": "bethzur-3",
@@ -655,7 +795,9 @@
           "description": "A steep road opens toward Jerusalem in warm morning light.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "דרך תלולה לירושלים באור הבוקר."
         },
         {
           "id": "bethzur-4",
@@ -664,7 +806,9 @@
           "description": "Royal succession imagery.",
           "source": "1:6",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אנטיוכוס הרביעי מת במהלך מסע במזרח.",
+          "descriptionHe": "דימוי של חילופי השלטון בממלכה."
         },
         {
           "id": "bethzur-5",
@@ -673,7 +817,9 @@
           "description": "Coin-derived interpretation of Antiochus V.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בנו הצעיר ירש את כס המלכות.",
+          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע."
         },
         {
           "id": "bethzur-6",
@@ -682,7 +828,9 @@
           "description": "Regent beside an empty throne, symbolic.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "ליסיאס נדרש כעת להתמודד עם מאבקי השלטון בחצר.",
+          "descriptionHe": "עוצר ליד כס מלכות ריק, בתיאור סמלי."
         },
         {
           "id": "bethzur-7",
@@ -691,7 +839,9 @@
           "description": "Hills outside Jerusalem.",
           "source": "2:10",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המקורות הקדומים חלוקים בנוגע לסדר האירועים.",
+          "descriptionHe": "גבעות מחוץ לירושלים."
         },
         {
           "id": "bethzur-8",
@@ -700,9 +850,12 @@
           "description": "Tall gates of the sanctuary in early light.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "שערי המקדש באור ראשון."
         }
-      ]
+      ],
+      "titleHe": "הדרך לירושלים"
     },
     {
       "id": "light",
@@ -715,7 +868,9 @@
           "description": "Priests enter a damaged sanctuary.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כוהנים נכנסים למקדש שניזוק."
         },
         {
           "id": "light-2",
@@ -724,7 +879,9 @@
           "description": "Old altar stones placed aside.",
           "source": "1:4",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "אבני המזבח הישן מונחות בצד."
         },
         {
           "id": "light-3",
@@ -733,7 +890,9 @@
           "description": "Priests at the rebuilt altar.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "כוהנים ליד המזבח המשוקם."
         },
         {
           "id": "light-4",
@@ -742,7 +901,9 @@
           "description": "The seven-branched menorah shines.",
           "source": "1:4",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "כ״ה בכסלו, 164 לפנה״ס. חנוכת המקדש מתחילה.",
+          "descriptionHe": "מנורת שבעת הקנים מאירה."
         },
         {
           "id": "light-5",
@@ -751,7 +912,9 @@
           "description": "Worshippers celebrating the dedication.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "שמונה ימי חגיגה.",
+          "descriptionHe": "מתפללים חוגגים את חנוכת המקדש."
         },
         {
           "id": "light-6",
@@ -760,7 +923,9 @@
           "description": "A small sealed oil jar in golden lamplight.",
           "source": "talmud",
           "shape": "detail",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מסורת חז״ל המאוחרת מספרת על פך אחד של שמן טהור.",
+          "descriptionHe": "פך שמן קטן וחתום באור זהוב."
         },
         {
           "id": "light-7",
@@ -769,7 +934,9 @@
           "description": "The sanctuary's seven lights.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "שבעת האורות של מנורת המקדש."
         },
         {
           "id": "light-8",
@@ -778,7 +945,9 @@
           "description": "A household lighting Hanukkah lamps.",
           "source": "1:4",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "החג הפך לזיכרון שנתי.",
+          "descriptionHe": "משפחה מדליקה נרות חנוכה."
         },
         {
           "id": "light-9",
@@ -787,9 +956,12 @@
           "description": "A nine-light Hanukkah lamp in a window, distinct from the Temple menorah.",
           "source": "talmud",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "אור בכל דור.",
+          "descriptionHe": "חנוכייה בת תשעה קנים בחלון, להבדיל ממנורת המקדש."
         }
-      ]
+      ],
+      "titleHe": "ויהי אור"
     },
     {
       "id": "elephants",
@@ -802,7 +974,9 @@
           "description": "Families leaving Galilee.",
           "source": "1:5",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "גם קהילות יהודיות מחוץ לירושלים היו בסכנה.",
+          "descriptionHe": "משפחות עוזבות את הגליל."
         },
         {
           "id": "elephants-2",
@@ -811,7 +985,9 @@
           "description": "Coin-derived portrait of Antiochus V.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "ממשלת המלך הצעיר חידשה את המערכה.",
+          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע."
         },
         {
           "id": "elephants-3",
@@ -820,7 +996,9 @@
           "description": "An imposing war elephant in tall profile, viewed from a distance.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "פיל מלחמה מרשים, הנראה מרחוק."
         },
         {
           "id": "elephants-4",
@@ -829,7 +1007,9 @@
           "description": "A distant scene of the royal forces.",
           "source": "1:6",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בית זכריה. תבוסה מרה.",
+          "descriptionHe": "מראה מרוחק של הכוחות המלכותיים."
         },
         {
           "id": "elephants-5",
@@ -838,7 +1018,9 @@
           "description": "Imagined portrait of Eleazar Avaran.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אלעזר, אחיו של יהודה, לא חזר.",
+          "descriptionHe": "דיוקן דמיוני של אלעזר החורני."
         },
         {
           "id": "elephants-6",
@@ -847,7 +1029,9 @@
           "description": "Residents with scarce provisions.",
           "source": "1:6",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מצור ומחסור במזון איימו על ירושלים.",
+          "descriptionHe": "תושבים עם מעט מזון."
         },
         {
           "id": "elephants-7",
@@ -856,7 +1040,9 @@
           "description": "A negotiated agreement.",
           "source": "2:13",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "הסכם התיר את קיום מצוות האבות.",
+          "descriptionHe": "הסכם שהושג במשא ומתן."
         },
         {
           "id": "elephants-8",
@@ -865,9 +1051,12 @@
           "description": "An empty cloak near a family lamp, symbolic remembrance.",
           "source": "1:6",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "גלימה ריקה ליד מנורת בית, לזיכרון סמלי."
         }
-      ]
+      ],
+      "titleHe": "הפילים"
     },
     {
       "id": "nicanor",
@@ -880,7 +1069,9 @@
           "description": "Demetrius I in royal court.",
           "source": "1:7",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "162 לפנה״ס. דמטריוס הראשון משתלט על כס המלכות.",
+          "descriptionHe": "דמטריוס הראשון בחצר המלכות."
         },
         {
           "id": "nicanor-2",
@@ -889,7 +1080,9 @@
           "description": "Alcimus in priestly robes.",
           "source": "1:7",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אלקימוס מבקש את תמיכת המלך בכהונה הגדולה.",
+          "descriptionHe": "אלקימוס בבגדי כהונה."
         },
         {
           "id": "nicanor-3",
@@ -898,7 +1091,9 @@
           "description": "Imagined portrait of Nicanor.",
           "source": "2:14",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "ניקנור הופך ליריבו של יהודה.",
+          "descriptionHe": "דיוקן דמיוני של ניקנור."
         },
         {
           "id": "nicanor-4",
@@ -907,7 +1102,9 @@
           "description": "A vision of righteous figures from the past.",
           "source": "2:15",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "ספר מקבים ב׳ מתאר חלום של יהודה על חוניו וירמיהו.",
+          "descriptionHe": "חזון של דמויות צדיקים מן העבר."
         },
         {
           "id": "nicanor-5",
@@ -916,7 +1113,9 @@
           "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
           "source": "2:15",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "חרב זהב סמלית בתוך אור, מתוך חלום ולא ממצא ארכאולוגי."
         },
         {
           "id": "nicanor-6",
@@ -925,7 +1124,9 @@
           "description": "A quiet ridge after the conflict, site disputed.",
           "source": "1:7",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "161 לפנה״ס. ניקנור מובס בחדשה.",
+          "descriptionHe": "רכס שקט לאחר העימות; זיהוי המקום אינו ודאי."
         },
         {
           "id": "nicanor-7",
@@ -934,7 +1135,9 @@
           "description": "A small group marking a day of remembrance.",
           "source": "2:15",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "י״ג באדר הפך ליום ניקנור.",
+          "descriptionHe": "קבוצה קטנה מציינת יום זיכרון."
         },
         {
           "id": "nicanor-8",
@@ -943,9 +1146,12 @@
           "description": "A lamp burning alone.",
           "source": "2:15",
           "shape": "detail",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "יום ניקנור נשכח בהדרגה. חנוכה נשאר.",
+          "descriptionHe": "מנורה בוערת לבדה."
         }
-      ]
+      ],
+      "titleHe": "יום ניקנור"
     },
     {
       "id": "fall",
@@ -958,7 +1164,9 @@
           "description": "A distant view of the Roman Republic, envoys in a columned hall.",
           "source": "1:8",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "יהודה ביקש ידידות עם רומא.",
+          "descriptionHe": "שליחים באולם עמודים של הרפובליקה הרומית."
         },
         {
           "id": "fall-2",
@@ -967,7 +1175,9 @@
           "description": "Imagined portrait of Bacchides.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בקכידס שב בשליחות דמטריוס הראשון.",
+          "descriptionHe": "דיוקן דמיוני של בקכידס."
         },
         {
           "id": "fall-3",
@@ -976,7 +1186,9 @@
           "description": "Empty hills with an abandoned shield, site disputed, no violence.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "160 לפנה״ס. יהודה נפל באלעשה.",
+          "descriptionHe": "גבעות ריקות ומגן נטוש, ללא אלימות; זיהוי המקום אינו ודאי."
         },
         {
           "id": "fall-4",
@@ -985,7 +1197,9 @@
           "description": "A weathered broken shield on stone.",
           "source": "1:9",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מגן שבור ושחוק על אבן."
         },
         {
           "id": "fall-5",
@@ -994,7 +1208,9 @@
           "description": "Mourners at the family tomb.",
           "source": "1:9",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "אחיו השיבו אותו למודיעין.",
+          "descriptionHe": "אבלים ליד קבר המשפחה."
         },
         {
           "id": "fall-6",
@@ -1003,7 +1219,9 @@
           "description": "A quiet rock-cut tomb entrance, imagined.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "פתח קבר חצוב בסלע בתיאור דמיוני."
         },
         {
           "id": "fall-7",
@@ -1012,7 +1230,9 @@
           "description": "Portrait of Judah in warm light, remembrance.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "חנוכת המקדש המשיכה להתקיים גם לאחר מות מי שסייע להגשים אותה.",
+          "descriptionHe": "דיוקן זיכרון של יהודה באור חם."
         },
         {
           "id": "fall-8",
@@ -1021,9 +1241,12 @@
           "description": "Imagined portrait of Jonathan.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "המאבק עבר לידי יונתן ושמעון.",
+          "descriptionHe": "דיוקן דמיוני של יונתן."
         }
-      ]
+      ],
+      "titleHe": "נפילת המכבי"
     },
     {
       "id": "brothers",
@@ -1036,7 +1259,9 @@
           "description": "A council of the remaining resistance.",
           "source": "1:9",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "יונתן מקבל את ההנהגה לאחר מות יהודה.",
+          "descriptionHe": "מועצת אנשי ההתנגדות שנותרו."
         },
         {
           "id": "brothers-2",
@@ -1045,7 +1270,9 @@
           "description": "A quiet memorial to John.",
           "source": "1:9",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המשפחה איבדה אח נוסף, יוחנן הגדי.",
+          "descriptionHe": "זיכרון שקט ליוחנן."
         },
         {
           "id": "brothers-3",
@@ -1054,7 +1281,9 @@
           "description": "Imagined portrait of Alexander Balas.",
           "source": "1:10",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "טוענים יריבים לכתר הסלאוקי ביקשו את תמיכת יונתן.",
+          "descriptionHe": "דיוקן דמיוני של אלכסנדר באלאס."
         },
         {
           "id": "brothers-4",
@@ -1063,7 +1292,9 @@
           "description": "Jonathan in diplomatic negotiations.",
           "source": "1:10",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "152 לפנה״ס. אלכסנדר באלאס מכיר ביונתן ככוהן גדול.",
+          "descriptionHe": "יונתן במשא ומתן מדיני."
         },
         {
           "id": "brothers-5",
@@ -1072,7 +1303,9 @@
           "description": "Jonathan in priestly robes.",
           "source": "1:10",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "יונתן בבגדי כהונה."
         },
         {
           "id": "brothers-6",
@@ -1081,7 +1314,9 @@
           "description": "Imagined portrait of Tryphon.",
           "source": "1:13",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "טריפון לכד את יונתן ובהמשך הרג אותו.",
+          "descriptionHe": "דיוקן דמיוני של טריפון."
         },
         {
           "id": "brothers-7",
@@ -1090,7 +1325,9 @@
           "description": "A torn letter and an extinguished lamp, symbolic betrayal.",
           "source": "1:13",
           "shape": "detail",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "מכתב קרוע ומנורה כבויה, כסמל לבגידה."
         },
         {
           "id": "brothers-8",
@@ -1099,9 +1336,12 @@
           "description": "Imagined portrait of Simon.",
           "source": "1:13",
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "שמעון ירש את המשימה שטרם הושלמה.",
+          "descriptionHe": "דיוקן דמיוני של שמעון."
         }
-      ]
+      ],
+      "titleHe": "האחים שנותרו"
     },
     {
       "id": "nation",
@@ -1114,7 +1354,9 @@
           "description": "Simon overseeing government.",
           "source": "1:13",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בסביבות 142 לפנה״ס, שמעון משיג פטור ממס למלך.",
+          "descriptionHe": "שמעון מפקח על ענייני השלטון."
         },
         {
           "id": "nation-2",
@@ -1123,7 +1365,9 @@
           "description": "Coin-derived interpretation of Demetrius II.",
           "source": "1:13",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "דמטריוס השני מעניק את ההקלה.",
+          "descriptionHe": "דיוקן דמטריוס השני המבוסס על מטבע."
         },
         {
           "id": "nation-3",
@@ -1132,7 +1376,9 @@
           "description": "A scribe writing on a scroll, symbolic, no readable invented script.",
           "source": "1:13",
           "shape": "detail",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מסמכים מתוארכים על פי שנות שלטונו של שמעון.",
+          "descriptionHe": "סופר כותב במגילה, ללא כתב מומצא וקריא."
         },
         {
           "id": "nation-4",
@@ -1141,7 +1387,9 @@
           "description": "People celebrating near the Acra.",
           "source": "1:13",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "המצודה העוינת בירושלים נכנעה לבסוף.",
+          "descriptionHe": "אנשים חוגגים ליד החקרא."
         },
         {
           "id": "nation-5",
@@ -1150,7 +1398,9 @@
           "description": "An assembly in Jerusalem.",
           "source": "1:14",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "בסביבות 141–140 לפנה״ס, אספה מכירה בסמכות שמעון.",
+          "descriptionHe": "אספה בירושלים."
         },
         {
           "id": "nation-6",
@@ -1159,7 +1409,9 @@
           "description": "Simon in mature priestly and civic leadership attire, imagined.",
           "source": "1:14",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "שמעון בבגדי הנהגה דתית ואזרחית, בתיאור דמיוני."
         },
         {
           "id": "nation-7",
@@ -1168,7 +1420,9 @@
           "description": "Hasmonean legacy imagery.",
           "source": "posen",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "השושלת צברה כוח. שליטיה המאוחרים לא תמיד השתמשו בו בצדק.",
+          "descriptionHe": "דימוי של מורשת החשמונאים."
         },
         {
           "id": "nation-8",
@@ -1177,9 +1431,12 @@
           "description": "A symbolic balance scale and lamp.",
           "source": null,
           "shape": "detail",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "חירות מביאה איתה אחריות.",
+          "descriptionHe": "מאזניים ומנורה כסמלים."
         }
-      ]
+      ],
+      "titleHe": "עם שנולד מחדש"
     },
     {
       "id": "epilogue",
@@ -1192,7 +1449,9 @@
           "description": "Imagined portrait of John Hyrcanus.",
           "source": "posen",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מדינת החשמונאים התרחבה.",
+          "descriptionHe": "דיוקן דמיוני של יוחנן הורקנוס."
         },
         {
           "id": "epilogue-2",
@@ -1201,7 +1460,9 @@
           "description": "Imagined portrait of Alexander Jannaeus.",
           "source": "posen",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "מלכים מאוחרים התמודדו עם סכסוכים פנימיים קשים.",
+          "descriptionHe": "דיוקן דמיוני של אלכסנדר ינאי."
         },
         {
           "id": "epilogue-3",
@@ -1210,7 +1471,9 @@
           "description": "An ancient Jerusalem skyline under distant imperial influence; symbolic.",
           "source": "posen",
           "shape": "portrait",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "63 לפנה״ס: רומא מתערבת. 37 לפנה״ס: קץ השושלת.",
+          "descriptionHe": "קו הרקיע של ירושלים הקדומה בהשפעה אימפריאלית מרוחקת, בתיאור סמלי."
         },
         {
           "id": "epilogue-4",
@@ -1219,7 +1482,9 @@
           "description": "A darkened sanctuary window, symbolic loss.",
           "source": null,
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "חלון מקדש חשוך המסמל אובדן."
         },
         {
           "id": "epilogue-5",
@@ -1228,7 +1493,9 @@
           "description": "A family lighting lamps.",
           "source": "talmud",
           "shape": "wide",
-          "pause": "normal"
+          "pause": "normal",
+          "textHe": "החג לא היה תלוי בכס המלכות.",
+          "descriptionHe": "משפחה מדליקה נרות."
         },
         {
           "id": "epilogue-6",
@@ -1237,7 +1504,9 @@
           "description": "Jewish households across generations.",
           "source": "talmud",
           "shape": "wide",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "בתי יהודים לאורך הדורות."
         },
         {
           "id": "epilogue-7",
@@ -1246,7 +1515,9 @@
           "description": "Hanukkah lamp in a window.",
           "source": "talmud",
           "shape": "portrait",
-          "pause": "quiet"
+          "pause": "quiet",
+          "textHe": "",
+          "descriptionHe": "חנוכייה בחלון."
         },
         {
           "id": "epilogue-8",
@@ -1255,9 +1526,12 @@
           "description": "A child's hands near a glowing Hanukkah lamp, safe and symbolic.",
           "source": null,
           "shape": "portrait",
-          "pause": "reveal"
+          "pause": "reveal",
+          "textHe": "הדור הבא כבר כאן. הדליקו את הנרות.",
+          "descriptionHe": "ידי ילד ליד חנוכייה מאירה, בתיאור סמלי ובטוח."
         }
-      ]
+      ],
+      "titleHe": "להבה שמעולם לא כבתה"
     }
   ]
 }

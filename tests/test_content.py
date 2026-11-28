@@ -190,6 +190,8 @@ class ContentTests(unittest.TestCase):
         self.assertEqual([c["id"] for c in story["chapters"]], [c["id"] for c in source["chapters"]])
         panels = [p for c in story["chapters"] for p in c["beats"]]
         self.assertEqual(len(panels), 129)
+        self.assertTrue(all(re.search(r"[א-ת]", c["titleHe"]) for c in story["chapters"]))
+        self.assertTrue(all(re.search(r"[א-ת]", p["descriptionHe"]) and bool(p["text"]) == bool(p["textHe"]) for p in panels))
         self.assertEqual(len({p["id"] for p in panels}), len(panels))
         self.assertLessEqual(max(len(p["text"].split()) for p in panels), 20)
         self.assertGreaterEqual(sum(not p["text"] for p in panels) / len(panels), .30)
