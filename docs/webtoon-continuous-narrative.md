@@ -11,3 +11,6 @@ The previous 650-word adaptation read like disconnected historical labels. This 
 
 ## Metrics
 650 → 1487 English words; 129 panels, 26 silent, 20 maximum words per caption. The reference edition remains unchanged. This is a narrative edit, not new historical verification.
+
+## Second narrative pass
+Read English and Hebrew captions consecutively. Revised 53 panels, restored the identity of the five brothers, the deaths of the martyrs, the role of the elephants, the dream of Jeremiah, the meaning of Hanukkah, and the connection between the Acra in the opening and Simon's independence. Moved repetitive chapter reference links out of the comic strip into an optional chapter index at the end. Built-in narration now reads story captions without repeating chapter titles. All inline source numbers and image IDs remain. 1487 → 1686 English caption words; 18 silent panels; maximum 20 words in a caption. These edits are based on the existing reference edition, not a new independent historical audit.
