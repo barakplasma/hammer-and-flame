@@ -11,3 +11,6 @@ All new artwork is generated historical interpretation. For coin-grounded rulers
 
 ## Hebrew visual edition
 The same complete storyboard is available in Hebrew, including all chapter titles, every caption and all 129 alternative-text descriptions. Reading anchors and narration are language-specific. The long Hebrew reference edition remains a separate partial translation.
+
+## Narrative continuity revision
+The original severe word budget was superseded by the continuous-narrative edit. Current English caption count: 1487; silent panels: 26 of 129; maximum 20 words per caption. Narrative coherence takes priority over maximizing silent panels. See [continuous narrative edit](webtoon-continuous-narrative.md).

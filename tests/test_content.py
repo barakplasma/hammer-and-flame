@@ -194,7 +194,12 @@ class ContentTests(unittest.TestCase):
         self.assertTrue(all(re.search(r"[א-ת]", p["descriptionHe"]) and bool(p["text"]) == bool(p["textHe"]) for p in panels))
         self.assertEqual(len({p["id"] for p in panels}), len(panels))
         self.assertLessEqual(max(len(p["text"].split()) for p in panels), 20)
-        self.assertGreaterEqual(sum(not p["text"] for p in panels) / len(panels), .30)
+        self.assertGreaterEqual(sum(not p["text"] for p in panels) / len(panels), .20)
+        self.assertLessEqual(sum(len(p["text"].split()) for p in panels), 1600)
+        for chapter in story["chapters"]:
+            self.assertTrue(chapter["beats"][0]["text"], chapter["id"])
+            self.assertTrue(any(p["text"] for p in chapter["beats"][-2:]), chapter["id"])
+            self.assertTrue(all((not p["text"]) == (p["pause"] == "quiet") for p in chapter["beats"]))
         original = set(json.loads((ROOT / "assets/art/manifest.js").read_text().split("=",1)[1].strip().rstrip(";")))
         generated = json.loads((ROOT / "assets/webtoon/manifest.json").read_text())
         self.assertTrue({p["key"] for p in panels} <= original | set(generated))
