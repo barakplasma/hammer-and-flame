@@ -75,23 +75,23 @@
         {
           "id": "prologue-7",
           "key": "five-brothers",
-          "text": "The family that had won back the sanctuary would lose four of its five brothers before independence.",
+          "text": "Behind that first Hanukkah stood a priestly family and the people who had joined their struggle.",
           "description": "Five brothers standing together, an uncertain future ahead.",
-          "source": "1:13",
+          "source": "1:2",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "המשפחה שהשיבה לעם את המקדש עתידה הייתה לאבד ארבעה מחמשת האחים לפני השגת העצמאות.",
+          "textHe": "מאחורי חג החנוכה הראשון עמדה משפחת כוהנים ולצידה האנשים שהצטרפו למאבקה.",
           "descriptionHe": "חמשת האחים עומדים יחד, מול עתיד לא ידוע."
         },
         {
           "id": "prologue-8",
           "key": "generations-of-light",
-          "text": "To understand what their victory meant, we must return to a world before the Maccabees.",
+          "text": "How had a family from a small Judean town come to challenge an empire? Our story begins with Alexander.",
           "description": "Lamps in Jewish households across generations.",
           "source": null,
           "shape": "wide",
           "pause": "reveal",
-          "textHe": "כדי להבין את משמעות ניצחונם, עלינו לחזור אל העולם שקדם למכבים.",
+          "textHe": "כיצד הגיעה משפחה מעיירה קטנה ביהודה למאבק באימפריה שלמה? סיפורנו מתחיל באלכסנדר.",
           "descriptionHe": "נרות בבתי יהודים לאורך הדורות."
         }
       ],
@@ -104,12 +104,12 @@
         {
           "id": "alexander-1",
           "key": "coin-alexander",
-          "text": "More than a century earlier, Alexander of Macedon had conquered a vast empire. He died in 323 BCE.",
+          "text": "Alexander of Macedon conquered the Persian Empire, including Judea. When he died in 323 BCE, his kingdom fell apart.",
           "description": "An imagined portrait based on ancient coinage.",
           "source": "1:1",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "יותר ממאה שנה קודם לכן כבש אלכסנדר ממוקדון אימפריה עצומה. הוא מת בשנת 323 לפנה״ס.",
+          "textHe": "אלכסנדר ממוקדון כבש את האימפריה הפרסית, ובה גם את יהודה. כשמת ב־323 לפנה״ס, התפרקה ממלכתו.",
           "descriptionHe": "דיוקן דמיוני המבוסס על מטבע קדום."
         },
         {
@@ -170,12 +170,12 @@
         {
           "id": "alexander-7",
           "key": "family-meal",
-          "text": "Under foreign rule, Jews could still keep Shabbat, study Torah and worship at the Temple.",
+          "text": "Speaking Greek and living under a foreign king did not necessarily prevent Jews from observing their covenant.",
           "description": "A Jewish household preparing a meal.",
           "source": "posen",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "גם תחת שלטון זר יכלו היהודים לשמור שבת, ללמוד תורה ולעבוד את ה׳ במקדש.",
+          "textHe": "השימוש ביוונית והחיים תחת מלך זר לא מנעו בהכרח מהיהודים לשמור על בריתם עם ה׳.",
           "descriptionHe": "משפחה יהודית מכינה ארוחה."
         },
         {
@@ -210,23 +210,23 @@
         {
           "id": "division-2",
           "key": "onias-court",
-          "text": "Onias III held that office. His brother Jason wanted it.",
+          "text": "Onias III held that office when Antiochus IV became king in 175 BCE. His brother Jason wanted it.",
           "description": "Onias in priestly robes.",
           "source": "2:4",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "חוניו השלישי כיהן בתפקיד. אחיו יאסון חשק בו.",
+          "textHe": "חוניו השלישי כיהן בתפקיד כשאנטיוכוס הרביעי עלה לשלטון ב־175 לפנה״ס. אחיו יאסון ביקש לרשת את מקומו.",
           "descriptionHe": "חוניו בבגדי כהונה."
         },
         {
           "id": "division-3",
           "key": "jason-negotiation",
-          "text": "Jason offered the new king, Antiochus IV, money in exchange for the priesthood. The king agreed.",
+          "text": "Jason promised the king money in return for the high priesthood and won the appointment.",
           "description": "Jason before a royal official.",
           "source": "2:4",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "יאסון הציע למלך החדש, אנטיוכוס הרביעי, כסף בתמורה לכהונה הגדולה. המלך הסכים.",
+          "textHe": "יאסון הבטיח למלך כסף בתמורה לכהונה הגדולה, וזכה במינוי.",
           "descriptionHe": "יאסון לפני פקיד מלכותי."
         },
         {
@@ -294,12 +294,12 @@
         {
           "id": "tyrant-1",
           "key": "coin-antiochus",
-          "text": "Antiochus IV had taken the Seleucid throne in 175 BCE, inheriting a kingdom far larger than Judea.",
+          "text": "While Jerusalem's leaders competed for his favor, Antiochus pursued ambitions far beyond Judea.",
           "description": "Coin-derived portrait of Antiochus IV.",
-          "source": "1:1",
+          "source": "polybius",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "אנטיוכוס הרביעי עלה לכס הסלאוקים ב־175 לפנה״ס וירש ממלכה גדולה בהרבה מיהודה.",
+          "textHe": "בעוד מנהיגי ירושלים מתחרים על חסדיו, עסק אנטיוכוס בשאיפותיו הרחק מעבר לגבולות יהודה.",
           "descriptionHe": "דיוקן אנטיוכוס הרביעי המבוסס על מטבע."
         },
         {
@@ -349,12 +349,12 @@
         {
           "id": "tyrant-6",
           "key": "family-meal",
-          "text": "Keeping Shabbat or circumcising a child could now bring punishment. The crisis had entered every Jewish home.",
+          "text": "Shabbat, circumcision and the festivals came under attack. The decrees threatened the way Jewish families raised their children.",
           "description": "A family gathered around a simple table.",
           "source": "1:1",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "שמירת שבת או מילת ילד עלולות היו להביא לעונש. המשבר חדר לכל בית יהודי.",
+          "textHe": "השבת, ברית המילה והחגים עמדו תחת איום. הגזרות איימו על הדרך שבה גידלו משפחות יהודיות את ילדיהן.",
           "descriptionHe": "משפחה סביב שולחן פשוט."
         },
         {
@@ -371,12 +371,12 @@
         {
           "id": "tyrant-8",
           "key": "v-flight",
-          "text": "With their sanctuary desecrated, families faced terrible choices. Some fled; others refused to obey, even at great cost.",
+          "text": "With the Temple desecrated, Jews faced a terrible choice: obey the king or risk punishment for keeping their covenant.",
           "description": "Figures departing a village into the hills, symbolic not a documented household.",
-          "source": "1:2",
+          "source": "1:1",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "כשמקדשם מחולל ניצבו המשפחות בפני בחירות קשות. היו שנמלטו, ואחרים סירבו לציית גם במחיר כבד.",
+          "textHe": "כשהמקדש מחולל, ניצבו היהודים בפני בחירה קשה מנשוא: לציית למלך או להסתכן בעונש על נאמנותם לברית.",
           "descriptionHe": "דמויות עוזבות כפר אל ההרים, בתיאור סמלי."
         }
       ],
@@ -389,12 +389,12 @@
         {
           "id": "martyrs-1",
           "key": "eleazar-scribe",
-          "text": "Among those remembered in Second Maccabees was Eleazar, an elderly scribe pressured to eat forbidden food.",
+          "text": "Second Maccabees remembers Eleazar, an elderly scribe ordered to eat pork in violation of Jewish law.",
           "description": "An elderly scribe in solemn contemplation.",
           "source": "2:6",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "בין הנזכרים בספר מקבים ב׳ היה אלעזר, סופר קשיש שנדרש לאכול מאכל אסור.",
+          "textHe": "ספר מקבים ב׳ זוכר את אלעזר, סופר קשיש שנדרש לאכול בשר חזיר בניגוד לתורה.",
           "descriptionHe": "סופר קשיש מהורהר."
         },
         {
@@ -411,12 +411,12 @@
         {
           "id": "martyrs-3",
           "key": "v-empty-seat",
-          "text": "",
+          "text": "The book tells us that Eleazar was put to death.",
           "description": "An empty wooden seat, scroll and lamp.",
           "source": "2:6",
           "shape": "detail",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "הספר מספר שאלעזר הוצא להורג.",
           "descriptionHe": "כיסא עץ ריק, מגילה ומנורה."
         },
         {
@@ -433,34 +433,34 @@
         {
           "id": "martyrs-5",
           "key": "v-mother",
-          "text": "",
+          "text": "According to the account, the king's persecution claimed the lives of the mother and all seven sons.",
           "description": "The mother's face in restrained sorrow and resolve.",
           "source": "2:7",
           "shape": "portrait",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "לפי המסופר, רדיפות המלך גבו את חייהם של האם ושל כל שבעת בניה.",
           "descriptionHe": "פניה של האם מביעות צער ונחישות."
         },
         {
           "id": "martyrs-6",
           "key": "v-memorial",
-          "text": "Their story expresses the hope that death cannot defeat divine justice and that God can restore life.",
+          "text": "Yet the author finds hope in their faith: even death could not place them beyond God's power to restore life.",
           "description": "Seven small lamps in a dark space.",
           "source": "2:7",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "סיפורם מבטא תקווה שהמוות אינו יכול לגבור על הצדק האלוהי, ושה׳ יכול להשיב את החיים.",
+          "textHe": "ובכל זאת מוצא המחבר תקווה באמונתם: גם המוות לא יכול היה לגבור על כוחו של ה׳ להשיב חיים.",
           "descriptionHe": "שבע מנורות קטנות בחלל חשוך."
         },
         {
           "id": "martyrs-7",
           "key": "v-hands",
-          "text": "Their courage deserves remembrance, not a demand that others make the same sacrifice.",
+          "text": "Others tried to survive by fleeing or hiding. Their choices, too, belonged to the struggle for Jewish life.",
           "description": "Hands shelter a small flame.",
           "source": null,
           "shape": "detail",
           "pause": "normal",
-          "textHe": "ראוי לזכור את אומץ ליבם, אך לא לדרוש מאחרים להקריב אותו קורבן.",
+          "textHe": "אחרים ניסו לשרוד באמצעות מנוסה או הסתתרות. גם בחירותיהם היו חלק מן המאבק על החיים היהודיים.",
           "descriptionHe": "ידיים מגוננות על להבה קטנה."
         },
         {
@@ -528,23 +528,23 @@
         {
           "id": "modiin-5",
           "key": "v-shabbat",
-          "text": "After fugitives were killed on Shabbat, the resistance resolved to defend life even on the holy day.",
+          "text": "After a group was killed rather than defend themselves on Shabbat, Mattathias's followers resolved to defend life even then.",
           "description": "A wilderness gathering by lamplight.",
           "source": "1:2",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "לאחר שפליטים נהרגו בשבת, החליטו המורדים להגן על החיים גם ביום הקדוש.",
+          "textHe": "לאחר שקבוצת יהודים נהרגה משום שלא התגוננה בשבת, החליטו אנשי מתתיהו להגן על חייהם גם ביום זה.",
           "descriptionHe": "התכנסות במדבר לאור מנורות."
         },
         {
           "id": "modiin-6",
           "key": "five-brothers",
-          "text": "",
+          "text": "Five brothers stood at the heart of the growing movement: John, Simon, Judah, Eleazar and Jonathan.",
           "description": "The five brothers, standing together.",
           "source": "1:2",
           "shape": "wide",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "בלב התנועה המתרחבת עמדו חמישה אחים: יוחנן, שמעון, יהודה, אלעזר ויונתן.",
           "descriptionHe": "חמשת האחים עומדים יחד."
         },
         {
@@ -561,12 +561,12 @@
         {
           "id": "modiin-8",
           "key": "v-judah",
-          "text": "Their father died before Jerusalem was restored. Now his sons had to carry the revolt forward.",
+          "text": "Their father died before the Temple was recovered. Judah took command, with his brothers still beside him.",
           "description": "Judah in a vertical portrait, plain cloak, solemn expression.",
           "source": "1:2",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "אביהם מת בטרם שוחרר המקדש בירושלים. כעת נדרשו בניו להמשיך את המרד.",
+          "textHe": "אביהם מת בטרם הושב המקדש לידי העם. יהודה קיבל את הפיקוד, ואחיו עדיין עמדו לצידו.",
           "descriptionHe": "דיוקן אנכי של יהודה בגלימה פשוטה ובמבט רציני."
         }
       ],
@@ -579,23 +579,23 @@
         {
           "id": "hammer-1",
           "key": "judah-leadership",
-          "text": "Judah took command around 166 BCE. He inherited a movement of fugitives and supporters, not an independent state.",
+          "text": "Around 166 BCE, Judah inherited a movement of fugitives and supporters. The empire still controlled Judea.",
           "description": "Judah with members of the resistance.",
           "source": "1:3",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "יהודה קיבל את ההנהגה בסביבות 166 לפנה״ס. הוא ירש תנועה של נמלטים ותומכים, לא מדינה עצמאית.",
+          "textHe": "בסביבות 166 לפנה״ס ירש יהודה תנועה של נמלטים ותומכים. האימפריה עדיין שלטה ביהודה.",
           "descriptionHe": "יהודה עם אנשי ההתנגדות."
         },
         {
           "id": "hammer-2",
           "key": "v-hammer",
-          "text": "He would be remembered as Judah the Maccabee, the name that came to symbolize the revolt.",
+          "text": "His name would become inseparable from the revolt: Judah the Maccabee.",
           "description": "Judah in a portrait, olive cloak, no literal hammer.",
           "source": "1:3",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "הוא ייזכר כיהודה המכבי, השם שהפך לסמל המרד.",
+          "textHe": "שמו עתיד היה להיקשר למרד לבלי הפרד: יהודה המכבי.",
           "descriptionHe": "דיוקן יהודה בגלימה בצבע זית, ללא פטיש ממשי."
         },
         {
@@ -685,34 +685,34 @@
         {
           "id": "emmaus-2",
           "key": "mizpah-prayer",
-          "text": "They gathered at Mizpah to fast and pray, recalling earlier generations of Israel.",
+          "text": "Before the encounter at Emmaus, the people gathered at Mizpah to fast and pray.",
           "description": "Prayer at Mizpah.",
           "source": "1:3",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "הם התכנסו במצפה לצום ולתפילה, ונזכרו בדורות הקודמים של עם ישראל.",
+          "textHe": "לפני העימות באמאוס התכנס העם במצפה לצום ולתפילה.",
           "descriptionHe": "תפילה במצפה."
         },
         {
           "id": "emmaus-3",
           "key": "v-prayer",
-          "text": "",
+          "text": "Judah reminded his followers of the deliverance of Israel from Egypt, according to First Maccabees.",
           "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
-          "source": "1:3",
+          "source": "1:4",
           "shape": "portrait",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "לפי ספר מקבים א׳, הזכיר יהודה לאנשיו את הצלת ישראל ממצרים.",
           "descriptionHe": "דיוקן מתפלל בעיניים עצומות ובידיים מורמות."
         },
         {
           "id": "emmaus-4",
           "key": "v-camp",
-          "text": "First Maccabees recounts how Judah won a victory at Emmaus despite the danger.",
+          "text": "The rebels prevailed at Emmaus. The royal campaign had failed to crush the movement.",
           "description": "A distant encampment viewed after the conflict; no tactical detail.",
           "source": "1:4",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "ספר מקבים א׳ מספר כיצד השיג יהודה ניצחון באמאוס למרות הסכנה.",
+          "textHe": "המורדים גברו באמאוס. המערכה המלכותית לא הצליחה לדכא את התנועה.",
           "descriptionHe": "מחנה מרוחק לאחר העימות, ללא פרטים טקטיים."
         },
         {
@@ -740,23 +740,23 @@
         {
           "id": "emmaus-7",
           "key": "v-exodus",
-          "text": "In the ancient account, the victors remember the deliverance of Israel from Egypt.",
+          "text": "Yet the freedom they sought was more than survival. They wanted to restore worship in Jerusalem.",
           "description": "Symbolic towering waters and light, no figures identifiable.",
-          "source": "1:4",
+          "source": null,
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "בתיאור הקדום נזכרים המנצחים בהצלת ישראל ממצרים.",
+          "textHe": "אך החירות שאליה שאפו הייתה יותר מהישרדות. הם רצו לחדש את עבודת ה׳ בירושלים.",
           "descriptionHe": "מים נישאים ואור בתיאור סמלי."
         },
         {
           "id": "emmaus-8",
           "key": "hills",
-          "text": "Yet the sanctuary in Jerusalem still stood desecrated. Judah had further to go.",
+          "text": "Judah's next goal lay beyond the hills: the desecrated sanctuary.",
           "description": "Hills leading toward Jerusalem.",
           "source": "1:4",
           "shape": "wide",
           "pause": "reveal",
-          "textHe": "אך המקדש בירושלים עדיין עמד בחילולו. ליהודה נותרה עוד דרך ארוכה.",
+          "textHe": "יעדו הבא של יהודה שכן מעבר להרים: המקדש המחולל.",
           "descriptionHe": "הרים המובילים לירושלים."
         }
       ],
@@ -835,23 +835,23 @@
         {
           "id": "bethzur-7",
           "key": "hills",
-          "text": "The ancient books disagree about when the king died relative to the dedication. The larger crisis is clear.",
+          "text": "The sources disagree on whether Antiochus died before or after the dedication. The revolt continued through the succession crisis.",
           "description": "Hills outside Jerusalem.",
           "source": "2:10",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "הספרים הקדומים חלוקים בשאלה מתי מת המלך ביחס לחנוכת המקדש. המשבר הרחב יותר ברור.",
+          "textHe": "המקורות חלוקים בשאלה אם אנטיוכוס מת לפני החנוכה או אחריה. המרד נמשך גם במהלך משבר הירושה.",
           "descriptionHe": "גבעות מחוץ לירושלים."
         },
         {
           "id": "bethzur-8",
           "key": "v-temple-return",
-          "text": "After years of persecution and resistance, Judah's followers were able to return to the Temple.",
+          "text": "Whatever the precise sequence, Judah and his followers at last recovered the sanctuary. We have returned to our opening scene.",
           "description": "Tall gates of the sanctuary in early light.",
           "source": "1:4",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "לאחר שנים של רדיפות והתנגדות יכלו אנשי יהודה לשוב אל המקדש.",
+          "textHe": "יהיה סדר האירועים אשר יהיה, יהודה ואנשיו השיבו לבסוף את המקדש. חזרנו אל הסצנה שבה פתחנו.",
           "descriptionHe": "שערי המקדש באור ראשון."
         }
       ],
@@ -864,12 +864,12 @@
         {
           "id": "light-1",
           "key": "sanctuary-recovery",
-          "text": "Inside the sanctuary they found damage and desecration. Worship could not simply resume.",
+          "text": "The priests entered the desecrated Temple and began the work we glimpsed at the beginning of our story.",
           "description": "Priests enter a damaged sanctuary.",
           "source": "1:4",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "בתוך המקדש מצאו הרס וחילול. אי אפשר היה פשוט לחדש את העבודה.",
+          "textHe": "הכוהנים נכנסו למקדש המחולל והחלו במלאכה שראינו בפתח סיפורנו.",
           "descriptionHe": "כוהנים נכנסים למקדש שניזוק."
         },
         {
@@ -908,12 +908,12 @@
         {
           "id": "light-5",
           "key": "dedication-celebration",
-          "text": "The people celebrated for eight days and established an annual festival of thanksgiving.",
+          "text": "They celebrated for eight days and established a yearly festival: Hanukkah, the Hebrew word for dedication.",
           "description": "Worshippers celebrating the dedication.",
           "source": "1:4",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "העם חגג שמונה ימים וקבע חג הודיה שנתי.",
+          "textHe": "הם חגגו שמונה ימים וקבעו חג שנתי: חנוכה, על שם חנוכת המקדש.",
           "descriptionHe": "מתפללים חוגגים את חנוכת המקדש."
         },
         {
@@ -930,34 +930,34 @@
         {
           "id": "light-7",
           "key": "seven-lights",
-          "text": "Enough for one day, it sustained the Temple lamps for eight. That is the miracle Jews remember.",
+          "text": "It should have lasted only one day. According to the tradition, it burned for eight.",
           "description": "The sanctuary's seven lights.",
           "source": "talmud",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "השמן הספיק ליום אחד, אך הזין את מנורת המקדש שמונה ימים. זה הנס שאנו זוכרים.",
+          "textHe": "השמן היה אמור להספיק ליום אחד בלבד. לפי המסורת הוא דלק שמונה ימים.",
           "descriptionHe": "שבעת האורות של מנורת המקדש."
         },
         {
           "id": "light-8",
           "key": "household-lamps",
-          "text": "",
+          "text": "That is why Jewish households kindle lights on eight nights, remembering the miracle and giving thanks.",
           "description": "A household lighting Hanukkah lamps.",
-          "source": "1:4",
+          "source": "talmud",
           "shape": "wide",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "לכן מדליקים בבתים יהודיים נרות במשך שמונה לילות, זוכרים את הנס ומודים על הישועה.",
           "descriptionHe": "משפחה מדליקה נרות חנוכה."
         },
         {
           "id": "light-9",
           "key": "v-hanukkah",
-          "text": "The festival would survive for generations. But the war was not over.",
+          "text": "But the first celebrants had not yet secured their freedom. The war was far from over.",
           "description": "A nine-light Hanukkah lamp in a window, distinct from the Temple menorah.",
-          "source": "talmud",
+          "source": "1:5",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "החג עתיד היה לשרוד דורות רבים. אך המלחמה טרם הסתיימה.",
+          "textHe": "אך החוגגים הראשונים עדיין לא הבטיחו את חירותם. המלחמה הייתה רחוקה מסיומה.",
           "descriptionHe": "חנוכייה בת תשעה קנים בחלון, להבדיל ממנורת המקדש."
         }
       ],
@@ -981,23 +981,23 @@
         {
           "id": "elephants-2",
           "key": "coin-antiochus5",
-          "text": "Then the government of Antiochus V sent another royal army into Judea.",
+          "text": "Then Lysias and the young Antiochus V led a renewed royal campaign into Judea.",
           "description": "Coin-derived portrait of Antiochus V.",
           "source": "1:6",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "אז שלחה ממשלת אנטיוכוס החמישי צבא מלכותי נוסף אל יהודה.",
+          "textHe": "אז יצאו ליסיאס ואנטיוכוס החמישי הצעיר במערכה מלכותית נוספת ביהודה.",
           "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע."
         },
         {
           "id": "elephants-3",
           "key": "v-elephant",
-          "text": "",
+          "text": "This royal army brought war elephants, imposing symbols of the power the rebels faced.",
           "description": "An imposing war elephant in tall profile, viewed from a distance.",
           "source": "1:6",
           "shape": "portrait",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "צבא המלך הביא עימו פילי מלחמה, סמלים מרשימים לעוצמה שניצבה מול המורדים.",
           "descriptionHe": "פיל מלחמה מרשים, הנראה מרחוק."
         },
         {
@@ -1014,12 +1014,12 @@
         {
           "id": "elephants-5",
           "key": "eleazar",
-          "text": "Among those lost was his brother Eleazar. The family would never be whole again.",
+          "text": "Judah lost his brother Eleazar in the fighting. Four sons of Mattathias remained.",
           "description": "Imagined portrait of Eleazar Avaran.",
           "source": "1:6",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "בין הנופלים היה אחיו אלעזר. המשפחה לא תשוב להיות שלמה.",
+          "textHe": "יהודה איבד בקרב את אחיו אלעזר. ארבעה מבני מתתיהו נותרו בחיים.",
           "descriptionHe": "דיוקן דמיוני של אלעזר החורני."
         },
         {
@@ -1036,12 +1036,12 @@
         {
           "id": "elephants-7",
           "key": "religious-settlement",
-          "text": "Pressures elsewhere in the empire helped bring a settlement that restored the right to ancestral worship.",
+          "text": "Pressure elsewhere in the empire helped secure a settlement permitting Jewish ancestral worship. For now, the sanctuary was safe.",
           "description": "A negotiated agreement.",
           "source": "1:6",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "לחצים במקומות אחרים באימפריה סייעו להשגת הסכם שהשיב את הזכות לעבוד את ה׳ כמנהג האבות.",
+          "textHe": "לחץ במקומות אחרים באימפריה סייע להשגת הסכם שהתיר את עבודת ה׳ כמנהג האבות. לעת עתה המקדש היה בטוח.",
           "descriptionHe": "הסכם שהושג במשא ומתן."
         },
         {
@@ -1087,12 +1087,12 @@
         {
           "id": "nicanor-3",
           "key": "nicanor",
-          "text": "The king's commander Nicanor eventually became Judah's opponent.",
+          "text": "Second Maccabees describes an initial accommodation with the commander Nicanor, followed by a breakdown in their relationship.",
           "description": "Imagined portrait of Nicanor.",
           "source": "2:14",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "ניקנור, מפקד מטעם המלך, הפך בסופו של דבר ליריבו של יהודה.",
+          "textHe": "ספר מקבים ב׳ מתאר הסכמה ראשונית עם המפקד ניקנור, ולאחריה הידרדרות ביחסיו עם יהודה.",
           "descriptionHe": "דיוקן דמיוני של ניקנור."
         },
         {
@@ -1109,12 +1109,12 @@
         {
           "id": "nicanor-5",
           "key": "v-golden-sword",
-          "text": "",
+          "text": "In the dream, Jeremiah presented Judah with a golden sword, a sign of divine aid in the ancient account.",
           "description": "A symbolic golden sword held in light, a dream not an archaeological artifact.",
           "source": "2:15",
           "shape": "detail",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "בחלום העניק ירמיהו ליהודה חרב זהב, אות לעזרה אלוהית לפי הסיפור הקדום.",
           "descriptionHe": "חרב זהב סמלית בתוך אור, מתוך חלום ולא ממצא ארכאולוגי."
         },
         {
@@ -1142,12 +1142,12 @@
         {
           "id": "nicanor-8",
           "key": "oil-lamp",
-          "text": "That festival eventually faded, unlike Hanukkah. And Judah's own time was running out.",
+          "text": "Nicanor's Day eventually faded, but Judah still had to defend the freedom these celebrations commemorated.",
           "description": "A lamp burning alone.",
-          "source": "2:15",
+          "source": null,
           "shape": "detail",
           "pause": "reveal",
-          "textHe": "החג הזה נשכח בהדרגה, שלא כחנוכה. גם זמנו של יהודה הלך ואזל.",
+          "textHe": "יום ניקנור נשכח בהדרגה, אך יהודה עדיין נדרש להגן על החירות שהחגיגות הללו ציינו.",
           "descriptionHe": "מנורה בוערת לבדה."
         }
       ],
@@ -1160,12 +1160,12 @@
         {
           "id": "fall-1",
           "key": "v-rome",
-          "text": "Seeking a lasting place for Judea among the kingdoms, Judah sent envoys to establish friendship with Rome.",
+          "text": "Judah sought something more lasting than another victory. He sent envoys to establish friendship with Rome.",
           "description": "A distant view of the Roman Republic, envoys in a columned hall.",
           "source": "1:8",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "בחיפוש אחר מקום יציב ליהודה בין הממלכות, שלח יהודה שליחים לכונן קשרי ידידות עם רומא.",
+          "textHe": "יהודה ביקש דבר יציב יותר מניצחון נוסף. הוא שלח שליחים לכונן קשרי ידידות עם רומא.",
           "descriptionHe": "שליחים באולם עמודים של הרפובליקה הרומית."
         },
         {
@@ -1182,12 +1182,12 @@
         {
           "id": "fall-3",
           "key": "v-elasa",
-          "text": "In 160 BCE, at Elasa, Judah fell in battle. His greatest victory had come four years earlier.",
+          "text": "In 160 BCE, four years after the dedication, Judah fell at Elasa. The resistance had lost its leader.",
           "description": "Empty hills with an abandoned shield, site disputed, no violence.",
           "source": "1:9",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "בשנת 160 לפנה״ס נפל יהודה בקרב באלעשה. ניצחונו הגדול ביותר בא ארבע שנים קודם לכן.",
+          "textHe": "ב־160 לפנה״ס, ארבע שנים אחרי חנוכת המקדש, נפל יהודה באלעשה. תנועת המרד איבדה את מנהיגה.",
           "descriptionHe": "גבעות ריקות ומגן נטוש, ללא אלימות; זיהוי המקום אינו ודאי."
         },
         {
@@ -1226,12 +1226,12 @@
         {
           "id": "fall-7",
           "key": "v-judah",
-          "text": "Judah had helped recover the sanctuary. He had not lived to see a free Jewish state.",
+          "text": "The freedom to worship had been won, but the struggle for self-government remained unfinished.",
           "description": "Portrait of Judah in warm light, remembrance.",
-          "source": "1:9",
+          "source": null,
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "יהודה סייע להשיב את המקדש לעם. הוא לא זכה לראות מדינה יהודית חופשייה.",
+          "textHe": "החירות לעבוד את ה׳ הושגה, אך המאבק לשלטון עצמי עדיין לא הושלם.",
           "descriptionHe": "דיוקן זיכרון של יהודה באור חם."
         },
         {
@@ -1266,23 +1266,23 @@
         {
           "id": "brothers-2",
           "key": "v-john",
-          "text": "The family suffered another loss when their brother John was killed.",
+          "text": "Soon another brother, John Gaddi, was killed. Only Jonathan and Simon remained of the five brothers.",
           "description": "A quiet memorial to John.",
           "source": "1:9",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "המשפחה ספגה אובדן נוסף כשאחיהם יוחנן נהרג.",
+          "textHe": "עד מהרה נהרג אח נוסף, יוחנן הגדי. מחמשת האחים נותרו רק יונתן ושמעון.",
           "descriptionHe": "זיכרון שקט ליוחנן."
         },
         {
           "id": "brothers-3",
           "key": "balas",
-          "text": "Then rival claims to the Seleucid throne gave Jonathan unexpected leverage. Both sides wanted his support.",
+          "text": "Years of resistance kept the movement alive. Then Alexander Balas challenged Demetrius I, and both rivals sought Jonathan's support.",
           "description": "Imagined portrait of Alexander Balas.",
           "source": "1:10",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "אז העניק המאבק על הכתר הסלאוקי ליונתן כוח מיקוח בלתי צפוי. שני הצדדים ביקשו את תמיכתו.",
+          "textHe": "שנות התנגדות שמרו על קיום התנועה. אז קרא אלכסנדר באלאס תיגר על דמטריוס הראשון, ושני היריבים ביקשו את תמיכת יונתן.",
           "descriptionHe": "דיוקן דמיוני של אלכסנדר באלאס."
         },
         {
@@ -1299,23 +1299,23 @@
         {
           "id": "brothers-5",
           "key": "jonathan-priest",
-          "text": "The family that had fled royal persecution now held the sacred office through royal recognition.",
+          "text": "Royal recognition brought Jonathan power, but it also bound his fortunes to the very kingdom his family had resisted.",
           "description": "Jonathan in priestly robes.",
           "source": "1:10",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "המשפחה שנמלטה מרדיפות המלך החזיקה כעת במשרה הקדושה בזכות הכרה מלכותית.",
+          "textHe": "ההכרה המלכותית העניקה ליונתן כוח, אך גם קשרה את גורלו לממלכה שמשפחתו התנגדה לה.",
           "descriptionHe": "יונתן בבגדי כהונה."
         },
         {
           "id": "brothers-6",
           "key": "tryphon",
-          "text": "But royal promises were fragile. Tryphon captured Jonathan and later had him killed.",
+          "text": "The danger became clear when Tryphon seized Jonathan around 143 BCE and later had him killed.",
           "description": "Imagined portrait of Tryphon.",
           "source": "1:13",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "אך הבטחות המלכים היו שבריריות. טריפון לכד את יונתן ובהמשך הוציאו להורג.",
+          "textHe": "הסכנה התבררה כשטריפון לכד את יונתן בסביבות 143 לפנה״ס ובהמשך הביא למותו.",
           "descriptionHe": "דיוקן דמיוני של טריפון."
         },
         {
@@ -1332,12 +1332,12 @@
         {
           "id": "brothers-8",
           "key": "simon",
-          "text": "Of Mattathias's five sons, only Simon remained. The struggle for independence was now his to finish.",
+          "text": "Simon was now the last surviving brother. He inherited their unfinished work, not just their grief.",
           "description": "Imagined portrait of Simon.",
           "source": "1:13",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "מחמשת בני מתתיהו נותר רק שמעון. כעת היה עליו להשלים את המאבק לעצמאות.",
+          "textHe": "שמעון היה כעת האח האחרון שנותר בחיים. הוא ירש לא רק את האבל, אלא גם את מלאכתם שלא הושלמה.",
           "descriptionHe": "דיוקן דמיוני של שמעון."
         }
       ],
@@ -1350,12 +1350,12 @@
         {
           "id": "nation-1",
           "key": "simon-government",
-          "text": "Simon negotiated with the kingdom that had once persecuted his people. This time, Judea had real bargaining power.",
+          "text": "The years of resistance and negotiation had given Simon an opportunity his brothers never had: to secure political autonomy.",
           "description": "Simon overseeing government.",
           "source": "1:13",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "שמעון ניהל משא ומתן עם הממלכה שרדפה בעבר את עמו. הפעם היה ליהודה כוח מיקוח ממשי.",
+          "textHe": "שנות ההתנגדות והמשא ומתן העניקו לשמעון הזדמנות שלא הייתה לאחיו: להשיג עצמאות מדינית.",
           "descriptionHe": "שמעון מפקח על ענייני השלטון."
         },
         {
@@ -1383,12 +1383,12 @@
         {
           "id": "nation-4",
           "key": "acra-celebration",
-          "text": "Soon the hostile fortress in Jerusalem surrendered. The victory begun by Judah had finally reached beyond the sanctuary.",
+          "text": "In 141 BCE, the Acra, the royal stronghold we saw in the prologue, finally surrendered.",
           "description": "People celebrating near the Acra.",
           "source": "1:13",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "עד מהרה נכנעה המצודה העוינת בירושלים. הניצחון שהחל יהודה הגיע סוף סוף אל מעבר למתחם המקדש.",
+          "textHe": "בשנת 141 לפנה״ס נכנעה לבסוף החקרא, המצודה המלכותית שראינו בפתח הסיפור.",
           "descriptionHe": "אנשים חוגגים ליד החקרא."
         },
         {
@@ -1405,12 +1405,12 @@
         {
           "id": "nation-6",
           "key": "v-simon",
-          "text": "",
+          "text": "The family that had fled Modi'in now headed a Jewish government. The struggle had transformed Judea.",
           "description": "Simon in mature priestly and civic leadership attire, imagined.",
           "source": "1:14",
           "shape": "portrait",
-          "pause": "quiet",
-          "textHe": "",
+          "pause": "normal",
+          "textHe": "המשפחה שנמלטה ממודיעין עמדה כעת בראש שלטון יהודי. המאבק שינה את פניה של יהודה.",
           "descriptionHe": "שמעון בבגדי הנהגה דתית ואזרחית, בתיאור דמיוני."
         },
         {
@@ -1427,12 +1427,12 @@
         {
           "id": "nation-8",
           "key": "v-scales",
-          "text": "Freedom had been won. The harder question was how to use it justly.",
+          "text": "For a people that had resisted tyranny, independence brought a responsibility to govern justly.",
           "description": "A symbolic balance scale and lamp.",
           "source": null,
           "shape": "detail",
           "pause": "reveal",
-          "textHe": "החירות הושגה. השאלה הקשה יותר הייתה כיצד לנהוג בה בצדק.",
+          "textHe": "לעם שהתנגד לרודנות הביאה העצמאות אחריות למשול בצדק.",
           "descriptionHe": "מאזניים ומנורה כסמלים."
         }
       ],
@@ -1445,12 +1445,12 @@
         {
           "id": "epilogue-1",
           "key": "hyrcanus",
-          "text": "After Simon's murder, his son John Hyrcanus continued the dynasty and expanded the Hasmonean state.",
+          "text": "Simon was murdered around 135–134 BCE. His son John Hyrcanus succeeded him and expanded the Hasmonean state.",
           "description": "Imagined portrait of John Hyrcanus.",
           "source": "1:16",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "לאחר רצח שמעון המשיך בנו יוחנן הורקנוס את השושלת והרחיב את מדינת החשמונאים.",
+          "textHe": "שמעון נרצח בסביבות 135–134 לפנה״ס. בנו יוחנן הורקנוס ירש את מקומו והרחיב את מדינת החשמונאים.",
           "descriptionHe": "דיוקן דמיוני של יוחנן הורקנוס."
         },
         {
@@ -1489,12 +1489,12 @@
         {
           "id": "epilogue-5",
           "key": "household-lamps",
-          "text": "The kings and the sanctuary were gone, yet the festival of Hanukkah endured.",
+          "text": "But the family from Modi'in had left an inheritance that needed neither a throne nor a standing Temple.",
           "description": "A family lighting lamps.",
           "source": "talmud",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "המלכים והמקדש נעלמו, אך חג החנוכה נשאר.",
+          "textHe": "אך המשפחה ממודיעין הותירה מורשת שלא נזקקה לכס מלכות או למקדש העומד על תילו.",
           "descriptionHe": "משפחה מדליקה נרות."
         },
         {
@@ -1522,12 +1522,12 @@
         {
           "id": "epilogue-8",
           "key": "v-final-flame",
-          "text": "Now another generation is here. Light the lamps.",
+          "text": "The light kindled in Jerusalem all those centuries ago is ours to carry forward. Light the lamps.",
           "description": "A child's hands near a glowing Hanukkah lamp, safe and symbolic.",
           "source": null,
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "כעת הגיע דור נוסף. הדליקו את הנרות.",
+          "textHe": "את האור שנדלק בירושלים לפני דורות כה רבים מוטל עלינו להעביר הלאה. הדליקו את הנרות.",
           "descriptionHe": "ידי ילד ליד חנוכייה מאירה, בתיאור סמלי ובטוח."
         }
       ],

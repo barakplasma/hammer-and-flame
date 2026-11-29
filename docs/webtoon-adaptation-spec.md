@@ -14,3 +14,6 @@ The same complete storyboard is available in Hebrew, including all chapter title
 
 ## Narrative continuity revision
 The original severe word budget was superseded by the continuous-narrative edit. Current English caption count: 1487; silent panels: 26 of 129; maximum 20 words per caption. Narrative coherence takes priority over maximizing silent panels. See [continuous narrative edit](webtoon-continuous-narrative.md).
+
+## Second continuity pass
+1686 words, 18 silent panels; 20 maximum words per caption. Do not remove necessary story information to satisfy a quota. Chapter reference links are now grouped at the end, while inline notes remain. Narration follows the captions without chapter-heading interruptions.
