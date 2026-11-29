@@ -17,3 +17,6 @@ The original severe word budget was superseded by the continuous-narrative edit.
 
 ## Second continuity pass
 1686 words, 18 silent panels; 20 maximum words per caption. Do not remove necessary story information to satisfy a quota. Chapter reference links are now grouped at the end, while inline notes remain. Narration follows the captions without chapter-heading interruptions.
+
+## Scroll rhythm and reader controls
+Captions are authored in story order and may precede an image to set up a scene or follow an image to reveal its meaning. These placements are stored as captionPosition on each beat and match DOM order for narration. Gutters have explicit editorial meaning: close continuity, a held emotional pause, or a chapter transition. The art retains its intrinsic proportions; no automatic overlays cover faces or objects. Smaller chapter headings and a compact bilingual reader bar preserve the phone viewport. Language changes retain the panel and approximate fractional reading position, including a return switch. The narrator starts with the active panel's caption if no text is visible. All existing 129 IDs, captions, and artwork are preserved. Browser tests cover both languages, DOM order and language switching; visual composition has not been independently reviewed image by image.

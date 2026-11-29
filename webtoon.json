@@ -15,7 +15,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ירושלים, שנת 164 לפנה״ס. הכוהנים שבו למקדש שחולל.",
-          "descriptionHe": "המקדש המחולל והחשוך לפני עלות השחר."
+          "descriptionHe": "המקדש המחולל והחשוך לפני עלות השחר.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "prologue-2",
@@ -26,7 +28,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "הם הניחו בצד את אבני המזבח ההרוס, עד שיבוא נביא ויכריע בגורלן.",
-          "descriptionHe": "כוהנים מפנים את אבני המזבח הישן, ומאחוריהם מתנשא קיר המקדש."
+          "descriptionHe": "כוהנים מפנים את אבני המזבח הישן, ומאחוריהם מתנשא קיר המקדש.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "prologue-3",
@@ -37,7 +41,9 @@
           "shape": "wide",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "כוהנים משקמים את המקדש."
+          "descriptionHe": "כוהנים משקמים את המקדש.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "prologue-4",
@@ -48,7 +54,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ואז, בכ״ה בכסלו, שבו אורות המנורה להאיר במקדש המחודש.",
-          "descriptionHe": "מנורת זהב בעלת שבעה קנים מאירה במקדש."
+          "descriptionHe": "מנורת זהב בעלת שבעה קנים מאירה במקדש.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "prologue-5",
@@ -59,7 +67,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "להבה קטנה בחשכה."
+          "descriptionHe": "להבה קטנה בחשכה.",
+          "captionPosition": "none",
+          "gutter": "hold"
         },
         {
           "id": "prologue-6",
@@ -70,7 +80,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אך מעבר לחומות נותר חיל המצב המלכותי. ירושלים עדיין לא הייתה חופשייה.",
-          "descriptionHe": "מצודה מרוחקת הנשקפת מעבר למקדש המשוקם."
+          "descriptionHe": "מצודה מרוחקת הנשקפת מעבר למקדש המשוקם.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "prologue-7",
@@ -81,7 +93,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "מאחורי חג החנוכה הראשון עמדה משפחת כוהנים ולצידה האנשים שהצטרפו למאבקה.",
-          "descriptionHe": "חמשת האחים עומדים יחד, מול עתיד לא ידוע."
+          "descriptionHe": "חמשת האחים עומדים יחד, מול עתיד לא ידוע.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "prologue-8",
@@ -92,7 +106,9 @@
           "shape": "wide",
           "pause": "reveal",
           "textHe": "כיצד הגיעה משפחה מעיירה קטנה ביהודה למאבק באימפריה שלמה? סיפורנו מתחיל באלכסנדר.",
-          "descriptionHe": "נרות בבתי יהודים לאורך הדורות."
+          "descriptionHe": "נרות בבתי יהודים לאורך הדורות.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "הלהבה האחרונה"
@@ -110,7 +126,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אלכסנדר ממוקדון כבש את האימפריה הפרסית, ובה גם את יהודה. כשמת ב־323 לפנה״ס, התפרקה ממלכתו.",
-          "descriptionHe": "דיוקן דמיוני המבוסס על מטבע קדום."
+          "descriptionHe": "דיוקן דמיוני המבוסס על מטבע קדום.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "alexander-2",
@@ -121,7 +139,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "יורשיו חילקו ביניהם את כיבושיו. שתי ממלכות יריבות, בית תלמי ובית סלאוקוס, נאבקו על יהודה.",
-          "descriptionHe": "מראה סמלי המחבר בין מצרים, סוריה ויהודה, ללא כיתוב."
+          "descriptionHe": "מראה סמלי המחבר בין מצרים, סוריה ויהודה, ללא כיתוב.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "alexander-3",
@@ -132,7 +152,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ברחבי ממלכותיהם הפכה היוונית לשפה משותפת למסחר, ללימוד ולשלטון.",
-          "descriptionHe": "שוק הלניסטי הומה ובו סוחרים יהודים."
+          "descriptionHe": "שוק הלניסטי הומה ובו סוחרים יהודים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "alexander-4",
@@ -143,7 +165,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "גבעות גיר, טרסות ויישוב קטן."
+          "descriptionHe": "גבעות גיר, טרסות ויישוב קטן.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "alexander-5",
@@ -154,7 +178,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בסביבות 198 לפנה״ס העביר אנטיוכוס השלישי, מלך הסלאוקים, את יהודה משלטון בית תלמי לשליטתו.",
-          "descriptionHe": "דיוקן של אנטיוכוס השלישי המבוסס על מטבע."
+          "descriptionHe": "דיוקן של אנטיוכוס השלישי המבוסס על מטבע.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "alexander-6",
@@ -165,7 +191,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "מטבע מלכותי עובר מיד ליד."
+          "descriptionHe": "מטבע מלכותי עובר מיד ליד.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "alexander-7",
@@ -176,7 +204,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "השימוש ביוונית והחיים תחת מלך זר לא מנעו בהכרח מהיהודים לשמור על בריתם עם ה׳.",
-          "descriptionHe": "משפחה יהודית מכינה ארוחה."
+          "descriptionHe": "משפחה יהודית מכינה ארוחה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "alexander-8",
@@ -187,7 +217,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "אך מנהיגי ירושלים פנו יותר ויותר לחצר המלכות כדי להשיג כוח. תלות זו עתידה הייתה לפלג אותם.",
-          "descriptionHe": "כס מלכות הלניסטי ריק בצל."
+          "descriptionHe": "כס מלכות הלניסטי ריק בצל.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "צלו של אלכסנדר"
@@ -205,7 +237,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בירושלים שמר הכוהן הגדול על המקדש וייצג את העם בפני המלך.",
-          "descriptionHe": "חצר המקדש ובה כוהנים ומתפללים."
+          "descriptionHe": "חצר המקדש ובה כוהנים ומתפללים.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "division-2",
@@ -216,7 +250,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "חוניו השלישי כיהן בתפקיד כשאנטיוכוס הרביעי עלה לשלטון ב־175 לפנה״ס. אחיו יאסון ביקש לרשת את מקומו.",
-          "descriptionHe": "חוניו בבגדי כהונה."
+          "descriptionHe": "חוניו בבגדי כהונה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "division-3",
@@ -227,7 +263,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "יאסון הבטיח למלך כסף בתמורה לכהונה הגדולה, וזכה במינוי.",
-          "descriptionHe": "יאסון לפני פקיד מלכותי."
+          "descriptionHe": "יאסון לפני פקיד מלכותי.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "division-4",
@@ -238,7 +276,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "יאסון הנהיג מוסדות עירוניים יווניים, ובהם גימנסיון. היו שתמכו בשינויים, ואחרים חששו לגורל המקדש.",
-          "descriptionHe": "גימנסיון בסגנון יווני בירושלים."
+          "descriptionHe": "גימנסיון בסגנון יווני בירושלים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "division-5",
@@ -249,7 +289,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "אז הציע מנלאוס סכום גבוה יותר ותפס את מקומו של יאסון.",
-          "descriptionHe": "מטבעות ומינוי מלכותי."
+          "descriptionHe": "מטבעות ומינוי מלכותי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "division-6",
@@ -260,7 +302,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ספר מקבים ב׳ קושר את השחיתות שהתפתחה לרצח חוניו, הכוהן הגדול לשעבר.",
-          "descriptionHe": "גלימת כוהן נטושה בחצר שקטה, ללא תיאור אלימות."
+          "descriptionHe": "גלימת כוהן נטושה בחצר שקטה, ללא תיאור אלימות.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "division-7",
@@ -271,7 +315,9 @@
           "shape": "wide",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "ויכוח בין תושבי יהודה."
+          "descriptionHe": "ויכוח בין תושבי יהודה.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "division-8",
@@ -282,7 +328,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "המאבק על הכהונה הגדולה פילג את ירושלים. עד מהרה יתערב המלך עצמו.",
-          "descriptionHe": "דלת המקדש סגורה, ואור בוקע מתחתיה."
+          "descriptionHe": "דלת המקדש סגורה, ואור בוקע מתחתיה.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "ירושלים מפולגת"
@@ -300,7 +348,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בעוד מנהיגי ירושלים מתחרים על חסדיו, עסק אנטיוכוס בשאיפותיו הרחק מעבר לגבולות יהודה.",
-          "descriptionHe": "דיוקן אנטיוכוס הרביעי המבוסס על מטבע."
+          "descriptionHe": "דיוקן אנטיוכוס הרביעי המבוסס על מטבע.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "tyrant-2",
@@ -311,7 +361,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בשנת 168 לפנה״ס אילצה אותו רומא לנטוש את מסעו במצרים.",
-          "descriptionHe": "שליח רומי ומלך סלאוקי ליד אלכסנדריה."
+          "descriptionHe": "שליח רומי ומלך סלאוקי ליד אלכסנדריה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "tyrant-3",
@@ -322,7 +374,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בינתיים הביאה שמועה כוזבת על מותו לניסיון של יאסון להשתלט שוב על ירושלים. המלך הגיב באלימות.",
-          "descriptionHe": "רחוב מתוח וריק בירושלים, ודלתות סגורות."
+          "descriptionHe": "רחוב מתוח וריק בירושלים, ודלתות סגורות.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "tyrant-4",
@@ -333,7 +387,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "המניעים המדויקים שנויים במחלוקת. מה שבא בעקבות זאת היה מסע מלכותי נגד חיי הדת היהודיים.",
-          "descriptionHe": "הכרזה על גזרה מלכותית."
+          "descriptionHe": "הכרזה על גזרה מלכותית.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "tyrant-5",
@@ -344,7 +400,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "מגילות קודש הושמדו, והיהודים נדרשו להקריב קורבנות האסורים על פי התורה.",
-          "descriptionHe": "מגילה קדושה מוחזקת בחדר אפל."
+          "descriptionHe": "מגילה קדושה מוחזקת בחדר אפל.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "tyrant-6",
@@ -355,7 +413,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "השבת, ברית המילה והחגים עמדו תחת איום. הגזרות איימו על הדרך שבה גידלו משפחות יהודיות את ילדיהן.",
-          "descriptionHe": "משפחה סביב שולחן פשוט."
+          "descriptionHe": "משפחה סביב שולחן פשוט.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "tyrant-7",
@@ -366,7 +426,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "המקדש המחולל, ריק וחשוך."
+          "descriptionHe": "המקדש המחולל, ריק וחשוך.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "tyrant-8",
@@ -377,7 +439,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "כשהמקדש מחולל, ניצבו היהודים בפני בחירה קשה מנשוא: לציית למלך או להסתכן בעונש על נאמנותם לברית.",
-          "descriptionHe": "דמויות עוזבות כפר אל ההרים, בתיאור סמלי."
+          "descriptionHe": "דמויות עוזבות כפר אל ההרים, בתיאור סמלי.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "הרודן"
@@ -395,7 +459,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ספר מקבים ב׳ זוכר את אלעזר, סופר קשיש שנדרש לאכול בשר חזיר בניגוד לתורה.",
-          "descriptionHe": "סופר קשיש מהורהר."
+          "descriptionHe": "סופר קשיש מהורהר.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "martyrs-2",
@@ -406,7 +472,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "כשהוצעה לו דרך להעמיד פנים שהוא מציית, סירב. הוא לא רצה להטעות את הצעירים.",
-          "descriptionHe": "דיוקן אנכי ומכובד של חכם יהודי קשיש."
+          "descriptionHe": "דיוקן אנכי ומכובד של חכם יהודי קשיש.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "martyrs-3",
@@ -417,7 +485,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "הספר מספר שאלעזר הוצא להורג.",
-          "descriptionHe": "כיסא עץ ריק, מגילה ומנורה."
+          "descriptionHe": "כיסא עץ ריק, מגילה ומנורה.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "martyrs-4",
@@ -428,7 +498,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "אותו ספר מנציח אם ושבעת בניה, שגם הם סירבו לנטוש את אמונתם.",
-          "descriptionHe": "אם ובניה, בתיאור מאופק שאינו גרפי."
+          "descriptionHe": "אם ובניה, בתיאור מאופק שאינו גרפי.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "martyrs-5",
@@ -439,7 +511,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "לפי המסופר, רדיפות המלך גבו את חייהם של האם ושל כל שבעת בניה.",
-          "descriptionHe": "פניה של האם מביעות צער ונחישות."
+          "descriptionHe": "פניה של האם מביעות צער ונחישות.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "martyrs-6",
@@ -450,7 +524,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ובכל זאת מוצא המחבר תקווה באמונתם: גם המוות לא יכול היה לגבור על כוחו של ה׳ להשיב חיים.",
-          "descriptionHe": "שבע מנורות קטנות בחלל חשוך."
+          "descriptionHe": "שבע מנורות קטנות בחלל חשוך.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "martyrs-7",
@@ -461,7 +537,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "אחרים ניסו לשרוד באמצעות מנוסה או הסתתרות. גם בחירותיהם היו חלק מן המאבק על החיים היהודיים.",
-          "descriptionHe": "ידיים מגוננות על להבה קטנה."
+          "descriptionHe": "ידיים מגוננות על להבה קטנה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "martyrs-8",
@@ -472,7 +550,9 @@
           "shape": "wide",
           "pause": "reveal",
           "textHe": "במקום אחר עמדה משפחת כוהנים לבחור בתגובה אחרת: מרד.",
-          "descriptionHe": "משפחות מתרחקות ממקום סכנה."
+          "descriptionHe": "משפחות מתרחקות ממקום סכנה.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "מוות ולא המרת דת"
@@ -490,7 +570,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "במודיעין, בסביבות 167 לפנה״ס, חי כוהן בשם מתתיהו עם חמשת בניו.",
-          "descriptionHe": "מתתיהו, כוהן ממשפחת יהויריב."
+          "descriptionHe": "מתתיהו, כוהן ממשפחת יהויריב.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "modiin-2",
@@ -501,7 +583,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "כשפקידי המלך דרשו להקריב קורבן, מתתיהו סירב. ספר מקבים א׳ מתאר אלימות שפרצה, גם כלפי יהודי אחר.",
-          "descriptionHe": "סירובו הפומבי של הכוהן, ללא אלימות גרפית."
+          "descriptionHe": "סירובו הפומבי של הכוהן, ללא אלימות גרפית.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "modiin-3",
@@ -512,7 +596,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "דרך צרה העולה בהרי יהודה."
+          "descriptionHe": "דרך צרה העולה בהרי יהודה.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "modiin-4",
@@ -523,7 +609,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "המשפחה נמלטה למדבר והותירה מאחור את חיי היומיום. אחרים הצטרפו אליה.",
-          "descriptionHe": "פליטים נושאים את רכושם."
+          "descriptionHe": "פליטים נושאים את רכושם.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "modiin-5",
@@ -534,7 +622,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "לאחר שקבוצת יהודים נהרגה משום שלא התגוננה בשבת, החליטו אנשי מתתיהו להגן על חייהם גם ביום זה.",
-          "descriptionHe": "התכנסות במדבר לאור מנורות."
+          "descriptionHe": "התכנסות במדבר לאור מנורות.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "modiin-6",
@@ -545,7 +635,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בלב התנועה המתרחבת עמדו חמישה אחים: יוחנן, שמעון, יהודה, אלעזר ויונתן.",
-          "descriptionHe": "חמשת האחים עומדים יחד."
+          "descriptionHe": "חמשת האחים עומדים יחד.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "modiin-7",
@@ -556,7 +648,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "מתתיהו עמד למות. לפי ספר מקבים א׳, הפקיד את הייעוץ בידי שמעון ואת ההנהגה הצבאית בידי יהודה.",
-          "descriptionHe": "הכוהן הזקן ובניו."
+          "descriptionHe": "הכוהן הזקן ובניו.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "modiin-8",
@@ -567,7 +661,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "אביהם מת בטרם הושב המקדש לידי העם. יהודה קיבל את הפיקוד, ואחיו עדיין עמדו לצידו.",
-          "descriptionHe": "דיוקן אנכי של יהודה בגלימה פשוטה ובמבט רציני."
+          "descriptionHe": "דיוקן אנכי של יהודה בגלימה פשוטה ובמבט רציני.",
+          "captionPosition": "after",
+          "gutter": "hold"
         }
       ],
       "titleHe": "האש במודיעין"
@@ -585,7 +681,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בסביבות 166 לפנה״ס ירש יהודה תנועה של נמלטים ותומכים. האימפריה עדיין שלטה ביהודה.",
-          "descriptionHe": "יהודה עם אנשי ההתנגדות."
+          "descriptionHe": "יהודה עם אנשי ההתנגדות.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "hammer-2",
@@ -596,7 +694,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "שמו עתיד היה להיקשר למרד לבלי הפרד: יהודה המכבי.",
-          "descriptionHe": "דיוקן יהודה בגלימה בצבע זית, ללא פטיש ממשי."
+          "descriptionHe": "דיוקן יהודה בגלימה בצבע זית, ללא פטיש ממשי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "hammer-3",
@@ -607,7 +707,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אנשיו הביסו את כוחותיו של אפולוניוס, מפקד מלכותי.",
-          "descriptionHe": "דיוקן פקיד האימפריה."
+          "descriptionHe": "דיוקן פקיד האימפריה.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "hammer-4",
@@ -618,7 +720,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ניצחון נוסף בא בעקבות זאת, על סירון ליד בית חורון. ההתנגדות הלכה והתחזקה.",
-          "descriptionHe": "הרי יהודה, ללא שחזור הקרב."
+          "descriptionHe": "הרי יהודה, ללא שחזור הקרב.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "hammer-5",
@@ -629,7 +733,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "כפר, טרסות אבן ומטעים במראה אנכי."
+          "descriptionHe": "כפר, טרסות אבן ומטעים במראה אנכי.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "hammer-6",
@@ -640,7 +746,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "אך הניצחונות הללו היו תלויים באנשים מן השורה שסיפקו למורדים מזון, מחסה ותמיכה.",
-          "descriptionHe": "אנשי הקהילה נושאים אספקה."
+          "descriptionHe": "אנשי הקהילה נושאים אספקה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "hammer-7",
@@ -651,7 +759,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "מגילה לאור מנורה."
+          "descriptionHe": "מגילה לאור מנורה.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "hammer-8",
@@ -662,7 +772,9 @@
           "shape": "wide",
           "pause": "reveal",
           "textHe": "חצר המלכות הסלאוקית ניצבה כעת בפני מרד שלא יכלה עוד להתעלם ממנו.",
-          "descriptionHe": "מראה מן הממלכה הסלאוקית."
+          "descriptionHe": "מראה מן הממלכה הסלאוקית.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "המכבי"
@@ -680,7 +792,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בסביבות 165 לפנה״ס איימה משלחת צבאית מלכותית חדשה על יהודה. המורדים ניצבו מול כוח גדול בהרבה.",
-          "descriptionHe": "צבא סלאוקי מרחוק."
+          "descriptionHe": "צבא סלאוקי מרחוק.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "emmaus-2",
@@ -691,7 +805,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "לפני העימות באמאוס התכנס העם במצפה לצום ולתפילה.",
-          "descriptionHe": "תפילה במצפה."
+          "descriptionHe": "תפילה במצפה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "emmaus-3",
@@ -702,7 +818,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "לפי ספר מקבים א׳, הזכיר יהודה לאנשיו את הצלת ישראל ממצרים.",
-          "descriptionHe": "דיוקן מתפלל בעיניים עצומות ובידיים מורמות."
+          "descriptionHe": "דיוקן מתפלל בעיניים עצומות ובידיים מורמות.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "emmaus-4",
@@ -713,7 +831,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "המורדים גברו באמאוס. המערכה המלכותית לא הצליחה לדכא את התנועה.",
-          "descriptionHe": "מחנה מרוחק לאחר העימות, ללא פרטים טקטיים."
+          "descriptionHe": "מחנה מרוחק לאחר העימות, ללא פרטים טקטיים.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "emmaus-5",
@@ -724,7 +844,9 @@
           "shape": "wide",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "דממה לאחר הקרב באמאוס."
+          "descriptionHe": "דממה לאחר הקרב באמאוס.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "emmaus-6",
@@ -735,7 +857,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "למשפחות יהודיות שהיו בסכנה העניקו ניצחונות כאלה תקווה להינצל מן השבי.",
-          "descriptionHe": "איחוד משפחה בתיאור סמלי."
+          "descriptionHe": "איחוד משפחה בתיאור סמלי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "emmaus-7",
@@ -746,7 +870,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אך החירות שאליה שאפו הייתה יותר מהישרדות. הם רצו לחדש את עבודת ה׳ בירושלים.",
-          "descriptionHe": "מים נישאים ואור בתיאור סמלי."
+          "descriptionHe": "מים נישאים ואור בתיאור סמלי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "emmaus-8",
@@ -757,7 +883,9 @@
           "shape": "wide",
           "pause": "reveal",
           "textHe": "יעדו הבא של יהודה שכן מעבר להרים: המקדש המחולל.",
-          "descriptionHe": "הרים המובילים לירושלים."
+          "descriptionHe": "הרים המובילים לירושלים.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "נגד האימפריה"
@@ -775,7 +903,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "במערכה הבאה יצא ליסיאס, פקיד מלכותי רב־עוצמה, נגד יהודה בסביבות 164 לפנה״ס.",
-          "descriptionHe": "דיוקן דמיוני של העוצר הסלאוקי."
+          "descriptionHe": "דיוקן דמיוני של העוצר הסלאוקי.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "bethzur-2",
@@ -786,7 +916,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בבית צור גברה ההתנגדות פעם נוספת. הדרך לירושלים החלה להיפתח.",
-          "descriptionHe": "מצודת בית צור בפרשנות משוערת."
+          "descriptionHe": "מצודת בית צור בפרשנות משוערת.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "bethzur-3",
@@ -797,7 +929,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "דרך תלולה לירושלים באור הבוקר."
+          "descriptionHe": "דרך תלולה לירושלים באור הבוקר.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "bethzur-4",
@@ -808,7 +942,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בינתיים נקלעה האימפריה למשבר: אנטיוכוס הרביעי מת במהלך מסע במזרח.",
-          "descriptionHe": "דימוי של חילופי השלטון בממלכה."
+          "descriptionHe": "דימוי של חילופי השלטון בממלכה.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "bethzur-5",
@@ -819,7 +955,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "הוא הותיר בן צעיר, אנטיוכוס החמישי, שירש את ממלכתו.",
-          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע."
+          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "bethzur-6",
@@ -830,7 +968,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ליסיאס, שהיה אחראי כעת למלך הצעיר, נאלץ להתמודד עם מאבקי השלטון.",
-          "descriptionHe": "עוצר ליד כס מלכות ריק, בתיאור סמלי."
+          "descriptionHe": "עוצר ליד כס מלכות ריק, בתיאור סמלי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "bethzur-7",
@@ -841,7 +981,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "המקורות חלוקים בשאלה אם אנטיוכוס מת לפני החנוכה או אחריה. המרד נמשך גם במהלך משבר הירושה.",
-          "descriptionHe": "גבעות מחוץ לירושלים."
+          "descriptionHe": "גבעות מחוץ לירושלים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "bethzur-8",
@@ -852,7 +994,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "יהיה סדר האירועים אשר יהיה, יהודה ואנשיו השיבו לבסוף את המקדש. חזרנו אל הסצנה שבה פתחנו.",
-          "descriptionHe": "שערי המקדש באור ראשון."
+          "descriptionHe": "שערי המקדש באור ראשון.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "הדרך לירושלים"
@@ -870,7 +1014,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "הכוהנים נכנסו למקדש המחולל והחלו במלאכה שראינו בפתח סיפורנו.",
-          "descriptionHe": "כוהנים נכנסים למקדש שניזוק."
+          "descriptionHe": "כוהנים נכנסים למקדש שניזוק.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "light-2",
@@ -881,7 +1027,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "אבני המזבח הישן מונחות בצד."
+          "descriptionHe": "אבני המזבח הישן מונחות בצד.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "light-3",
@@ -892,7 +1040,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "הם בנו מזבח חדש וחידשו את כלי הקודש.",
-          "descriptionHe": "כוהנים ליד המזבח המשוקם."
+          "descriptionHe": "כוהנים ליד המזבח המשוקם.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "light-4",
@@ -903,7 +1053,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בכ״ה בכסלו, בשנת 164 לפנה״ס, נחנך המקדש מחדש.",
-          "descriptionHe": "מנורת שבעת הקנים מאירה."
+          "descriptionHe": "מנורת שבעת הקנים מאירה.",
+          "captionPosition": "before",
+          "gutter": "hold"
         },
         {
           "id": "light-5",
@@ -914,7 +1066,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "הם חגגו שמונה ימים וקבעו חג שנתי: חנוכה, על שם חנוכת המקדש.",
-          "descriptionHe": "מתפללים חוגגים את חנוכת המקדש."
+          "descriptionHe": "מתפללים חוגגים את חנוכת המקדש.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "light-6",
@@ -925,7 +1079,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "מאות שנים לאחר מכן מתעד התלמוד מסורת על פך אחד חתום ובו שמן טהור.",
-          "descriptionHe": "פך שמן קטן וחתום באור זהוב."
+          "descriptionHe": "פך שמן קטן וחתום באור זהוב.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "light-7",
@@ -936,7 +1092,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "השמן היה אמור להספיק ליום אחד בלבד. לפי המסורת הוא דלק שמונה ימים.",
-          "descriptionHe": "שבעת האורות של מנורת המקדש."
+          "descriptionHe": "שבעת האורות של מנורת המקדש.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "light-8",
@@ -947,7 +1105,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "לכן מדליקים בבתים יהודיים נרות במשך שמונה לילות, זוכרים את הנס ומודים על הישועה.",
-          "descriptionHe": "משפחה מדליקה נרות חנוכה."
+          "descriptionHe": "משפחה מדליקה נרות חנוכה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "light-9",
@@ -958,7 +1118,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "אך החוגגים הראשונים עדיין לא הבטיחו את חירותם. המלחמה הייתה רחוקה מסיומה.",
-          "descriptionHe": "חנוכייה בת תשעה קנים בחלון, להבדיל ממנורת המקדש."
+          "descriptionHe": "חנוכייה בת תשעה קנים בחלון, להבדיל ממנורת המקדש.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "ויהי אור"
@@ -976,7 +1138,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "מחוץ לירושלים עמדו קהילות יהודיות שוב בסכנה. האחים פעלו לעזרת הנתונים לאיום.",
-          "descriptionHe": "משפחות עוזבות את הגליל."
+          "descriptionHe": "משפחות עוזבות את הגליל.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "elephants-2",
@@ -987,7 +1151,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אז יצאו ליסיאס ואנטיוכוס החמישי הצעיר במערכה מלכותית נוספת ביהודה.",
-          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע."
+          "descriptionHe": "דיוקן אנטיוכוס החמישי המבוסס על מטבע.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "elephants-3",
@@ -998,7 +1164,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "צבא המלך הביא עימו פילי מלחמה, סמלים מרשימים לעוצמה שניצבה מול המורדים.",
-          "descriptionHe": "פיל מלחמה מרשים, הנראה מרחוק."
+          "descriptionHe": "פיל מלחמה מרשים, הנראה מרחוק.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "elephants-4",
@@ -1009,7 +1177,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "הפעם, בבית זכריה, ספגו כוחות יהודה תבוסה מרה.",
-          "descriptionHe": "מראה מרוחק של הכוחות המלכותיים."
+          "descriptionHe": "מראה מרוחק של הכוחות המלכותיים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "elephants-5",
@@ -1020,7 +1190,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "יהודה איבד בקרב את אחיו אלעזר. ארבעה מבני מתתיהו נותרו בחיים.",
-          "descriptionHe": "דיוקן דמיוני של אלעזר החורני."
+          "descriptionHe": "דיוקן דמיוני של אלעזר החורני.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "elephants-6",
@@ -1031,7 +1203,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ירושלים נקלעה למצור, ומחסור במזון איים על תושביה ועל מגיניה כאחד.",
-          "descriptionHe": "תושבים עם מעט מזון."
+          "descriptionHe": "תושבים עם מעט מזון.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "elephants-7",
@@ -1042,7 +1216,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "לחץ במקומות אחרים באימפריה סייע להשגת הסכם שהתיר את עבודת ה׳ כמנהג האבות. לעת עתה המקדש היה בטוח.",
-          "descriptionHe": "הסכם שהושג במשא ומתן."
+          "descriptionHe": "הסכם שהושג במשא ומתן.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "elephants-8",
@@ -1053,7 +1229,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "גלימה ריקה ליד מנורת בית, לזיכרון סמלי."
+          "descriptionHe": "גלימה ריקה ליד מנורת בית, לזיכרון סמלי.",
+          "captionPosition": "none",
+          "gutter": "close"
         }
       ],
       "titleHe": "הפילים"
@@ -1071,7 +1249,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "השלום התברר כשברירי. בשנת 162 לפנה״ס תפס דמטריוס הראשון את כס הסלאוקים מידי המלך הצעיר.",
-          "descriptionHe": "דמטריוס הראשון בחצר המלכות."
+          "descriptionHe": "דמטריוס הראשון בחצר המלכות.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "nicanor-2",
@@ -1082,7 +1262,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "אלקימוס ביקש את תמיכתו בכהונה הגדולה ופתח מחדש את המאבק הישן על המקדש.",
-          "descriptionHe": "אלקימוס בבגדי כהונה."
+          "descriptionHe": "אלקימוס בבגדי כהונה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nicanor-3",
@@ -1093,7 +1275,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ספר מקבים ב׳ מתאר הסכמה ראשונית עם המפקד ניקנור, ולאחריה הידרדרות ביחסיו עם יהודה.",
-          "descriptionHe": "דיוקן דמיוני של ניקנור."
+          "descriptionHe": "דיוקן דמיוני של ניקנור.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nicanor-4",
@@ -1104,7 +1288,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ספר מקבים ב׳ מספר על חלום שבו הופיעו לפני יהודה חוניו הכוהן שנרצח והנביא ירמיהו.",
-          "descriptionHe": "חזון של דמויות צדיקים מן העבר."
+          "descriptionHe": "חזון של דמויות צדיקים מן העבר.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "nicanor-5",
@@ -1115,7 +1301,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "בחלום העניק ירמיהו ליהודה חרב זהב, אות לעזרה אלוהית לפי הסיפור הקדום.",
-          "descriptionHe": "חרב זהב סמלית בתוך אור, מתוך חלום ולא ממצא ארכאולוגי."
+          "descriptionHe": "חרב זהב סמלית בתוך אור, מתוך חלום ולא ממצא ארכאולוגי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nicanor-6",
@@ -1126,7 +1314,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בשנת 161 לפנה״ס הביס יהודה את ניקנור בחדשה. פעם נוספת ניצל המקדש.",
-          "descriptionHe": "רכס שקט לאחר העימות; זיהוי המקום אינו ודאי."
+          "descriptionHe": "רכס שקט לאחר העימות; זיהוי המקום אינו ודאי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nicanor-7",
@@ -1137,7 +1327,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "העם ציין את הישועה בי״ג באדר, חג שנודע כיום ניקנור.",
-          "descriptionHe": "קבוצה קטנה מציינת יום זיכרון."
+          "descriptionHe": "קבוצה קטנה מציינת יום זיכרון.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nicanor-8",
@@ -1148,7 +1340,9 @@
           "shape": "detail",
           "pause": "reveal",
           "textHe": "יום ניקנור נשכח בהדרגה, אך יהודה עדיין נדרש להגן על החירות שהחגיגות הללו ציינו.",
-          "descriptionHe": "מנורה בוערת לבדה."
+          "descriptionHe": "מנורה בוערת לבדה.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "יום ניקנור"
@@ -1166,7 +1360,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "יהודה ביקש דבר יציב יותר מניצחון נוסף. הוא שלח שליחים לכונן קשרי ידידות עם רומא.",
-          "descriptionHe": "שליחים באולם עמודים של הרפובליקה הרומית."
+          "descriptionHe": "שליחים באולם עמודים של הרפובליקה הרומית.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "fall-2",
@@ -1177,7 +1373,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "אך מלך הסלאוקים דמטריוס הראשון שלח את בקכידס שוב אל יהודה.",
-          "descriptionHe": "דיוקן דמיוני של בקכידס."
+          "descriptionHe": "דיוקן דמיוני של בקכידס.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "fall-3",
@@ -1188,7 +1386,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "ב־160 לפנה״ס, ארבע שנים אחרי חנוכת המקדש, נפל יהודה באלעשה. תנועת המרד איבדה את מנהיגה.",
-          "descriptionHe": "גבעות ריקות ומגן נטוש, ללא אלימות; זיהוי המקום אינו ודאי."
+          "descriptionHe": "גבעות ריקות ומגן נטוש, ללא אלימות; זיהוי המקום אינו ודאי.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "fall-4",
@@ -1199,7 +1399,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "מגן שבור ושחוק על אבן."
+          "descriptionHe": "מגן שבור ושחוק על אבן.",
+          "captionPosition": "none",
+          "gutter": "hold"
         },
         {
           "id": "fall-5",
@@ -1210,7 +1412,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "אחיו נשאו אותו בחזרה למודיעין וקברו אותו בקבר המשפחה.",
-          "descriptionHe": "אבלים ליד קבר המשפחה."
+          "descriptionHe": "אבלים ליד קבר המשפחה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "fall-6",
@@ -1221,7 +1425,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "פתח קבר חצוב בסלע בתיאור דמיוני."
+          "descriptionHe": "פתח קבר חצוב בסלע בתיאור דמיוני.",
+          "captionPosition": "none",
+          "gutter": "hold"
         },
         {
           "id": "fall-7",
@@ -1232,7 +1438,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "החירות לעבוד את ה׳ הושגה, אך המאבק לשלטון עצמי עדיין לא הושלם.",
-          "descriptionHe": "דיוקן זיכרון של יהודה באור חם."
+          "descriptionHe": "דיוקן זיכרון של יהודה באור חם.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "fall-8",
@@ -1243,7 +1451,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "אנשיו שנותרו בחיים פנו אל יונתן, אחיו הצעיר, כדי שינהיג אותם.",
-          "descriptionHe": "דיוקן דמיוני של יונתן."
+          "descriptionHe": "דיוקן דמיוני של יונתן.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "נפילת המכבי"
@@ -1261,7 +1471,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "יונתן ירש תנועה פצועה. משימתו הראשונה הייתה להבטיח את קיומה.",
-          "descriptionHe": "מועצת אנשי ההתנגדות שנותרו."
+          "descriptionHe": "מועצת אנשי ההתנגדות שנותרו.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "brothers-2",
@@ -1272,7 +1484,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "עד מהרה נהרג אח נוסף, יוחנן הגדי. מחמשת האחים נותרו רק יונתן ושמעון.",
-          "descriptionHe": "זיכרון שקט ליוחנן."
+          "descriptionHe": "זיכרון שקט ליוחנן.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "brothers-3",
@@ -1283,7 +1497,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "שנות התנגדות שמרו על קיום התנועה. אז קרא אלכסנדר באלאס תיגר על דמטריוס הראשון, ושני היריבים ביקשו את תמיכת יונתן.",
-          "descriptionHe": "דיוקן דמיוני של אלכסנדר באלאס."
+          "descriptionHe": "דיוקן דמיוני של אלכסנדר באלאס.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "brothers-4",
@@ -1294,7 +1510,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בשנת 152 לפנה״ס מינה אותו אחד הטוענים לכתר, אלכסנדר באלאס, לכוהן גדול.",
-          "descriptionHe": "יונתן במשא ומתן מדיני."
+          "descriptionHe": "יונתן במשא ומתן מדיני.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "brothers-5",
@@ -1305,7 +1523,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "ההכרה המלכותית העניקה ליונתן כוח, אך גם קשרה את גורלו לממלכה שמשפחתו התנגדה לה.",
-          "descriptionHe": "יונתן בבגדי כהונה."
+          "descriptionHe": "יונתן בבגדי כהונה.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "brothers-6",
@@ -1316,7 +1536,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "הסכנה התבררה כשטריפון לכד את יונתן בסביבות 143 לפנה״ס ובהמשך הביא למותו.",
-          "descriptionHe": "דיוקן דמיוני של טריפון."
+          "descriptionHe": "דיוקן דמיוני של טריפון.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "brothers-7",
@@ -1327,7 +1549,9 @@
           "shape": "detail",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "מכתב קרוע ומנורה כבויה, כסמל לבגידה."
+          "descriptionHe": "מכתב קרוע ומנורה כבויה, כסמל לבגידה.",
+          "captionPosition": "none",
+          "gutter": "hold"
         },
         {
           "id": "brothers-8",
@@ -1338,7 +1562,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "שמעון היה כעת האח האחרון שנותר בחיים. הוא ירש לא רק את האבל, אלא גם את מלאכתם שלא הושלמה.",
-          "descriptionHe": "דיוקן דמיוני של שמעון."
+          "descriptionHe": "דיוקן דמיוני של שמעון.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "האחים שנותרו"
@@ -1356,7 +1582,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "שנות ההתנגדות והמשא ומתן העניקו לשמעון הזדמנות שלא הייתה לאחיו: להשיג עצמאות מדינית.",
-          "descriptionHe": "שמעון מפקח על ענייני השלטון."
+          "descriptionHe": "שמעון מפקח על ענייני השלטון.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "nation-2",
@@ -1367,7 +1595,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בסביבות 142 לפנה״ס העניק דמטריוס השני פטור ממס למלך. ספר מקבים א׳ מתאר זאת כהסרת עול הזרים.",
-          "descriptionHe": "דיוקן דמטריוס השני המבוסס על מטבע."
+          "descriptionHe": "דיוקן דמטריוס השני המבוסס על מטבע.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nation-3",
@@ -1378,7 +1608,9 @@
           "shape": "detail",
           "pause": "normal",
           "textHe": "מסמכים החלו לשאת תאריכים לפי שנות שלטונו של שמעון. תנועת המרד הפכה לשלטון.",
-          "descriptionHe": "סופר כותב במגילה, ללא כתב מומצא וקריא."
+          "descriptionHe": "סופר כותב במגילה, ללא כתב מומצא וקריא.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nation-4",
@@ -1389,7 +1621,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בשנת 141 לפנה״ס נכנעה לבסוף החקרא, המצודה המלכותית שראינו בפתח הסיפור.",
-          "descriptionHe": "אנשים חוגגים ליד החקרא."
+          "descriptionHe": "אנשים חוגגים ליד החקרא.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "nation-5",
@@ -1400,7 +1634,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "בסביבות 141–140 לפנה״ס אישרה אספה את הנהגת שמעון וקבעה שמשרותיו יעברו בירושה.",
-          "descriptionHe": "אספה בירושלים."
+          "descriptionHe": "אספה בירושלים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nation-6",
@@ -1411,7 +1647,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "המשפחה שנמלטה ממודיעין עמדה כעת בראש שלטון יהודי. המאבק שינה את פניה של יהודה.",
-          "descriptionHe": "שמעון בבגדי הנהגה דתית ואזרחית, בתיאור דמיוני."
+          "descriptionHe": "שמעון בבגדי הנהגה דתית ואזרחית, בתיאור דמיוני.",
+          "captionPosition": "after",
+          "gutter": "hold"
         },
         {
           "id": "nation-7",
@@ -1422,7 +1660,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "מדינה יהודית קמה. שליטיה יצברו כוח, אך בחירותיהם לא תמיד יכבדו את ערכי המרד.",
-          "descriptionHe": "דימוי של מורשת החשמונאים."
+          "descriptionHe": "דימוי של מורשת החשמונאים.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "nation-8",
@@ -1433,7 +1673,9 @@
           "shape": "detail",
           "pause": "reveal",
           "textHe": "לעם שהתנגד לרודנות הביאה העצמאות אחריות למשול בצדק.",
-          "descriptionHe": "מאזניים ומנורה כסמלים."
+          "descriptionHe": "מאזניים ומנורה כסמלים.",
+          "captionPosition": "after",
+          "gutter": "transition"
         }
       ],
       "titleHe": "עם שנולד מחדש"
@@ -1451,7 +1693,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "שמעון נרצח בסביבות 135–134 לפנה״ס. בנו יוחנן הורקנוס ירש את מקומו והרחיב את מדינת החשמונאים.",
-          "descriptionHe": "דיוקן דמיוני של יוחנן הורקנוס."
+          "descriptionHe": "דיוקן דמיוני של יוחנן הורקנוס.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "epilogue-2",
@@ -1462,7 +1706,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "בהמשך, בימי אלכסנדר ינאי, פילגו סכסוכים מרים את העם שעליו שלטה השושלת.",
-          "descriptionHe": "דיוקן דמיוני של אלכסנדר ינאי."
+          "descriptionHe": "דיוקן דמיוני של אלכסנדר ינאי.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "epilogue-3",
@@ -1473,7 +1719,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "רומא התערבה בשנת 63 לפנה״ס. שלטון החשמונאים הסתיים ב־37 לפנה״ס, ובית שני חרב בשנת 70 לספירה.",
-          "descriptionHe": "קו הרקיע של ירושלים הקדומה בהשפעה אימפריאלית מרוחקת, בתיאור סמלי."
+          "descriptionHe": "קו הרקיע של ירושלים הקדומה בהשפעה אימפריאלית מרוחקת, בתיאור סמלי.",
+          "captionPosition": "before",
+          "gutter": "close"
         },
         {
           "id": "epilogue-4",
@@ -1484,7 +1732,9 @@
           "shape": "portrait",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "חלון מקדש חשוך המסמל אובדן."
+          "descriptionHe": "חלון מקדש חשוך המסמל אובדן.",
+          "captionPosition": "none",
+          "gutter": "hold"
         },
         {
           "id": "epilogue-5",
@@ -1495,7 +1745,9 @@
           "shape": "wide",
           "pause": "normal",
           "textHe": "אך המשפחה ממודיעין הותירה מורשת שלא נזקקה לכס מלכות או למקדש העומד על תילו.",
-          "descriptionHe": "משפחה מדליקה נרות."
+          "descriptionHe": "משפחה מדליקה נרות.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "epilogue-6",
@@ -1506,7 +1758,9 @@
           "shape": "wide",
           "pause": "quiet",
           "textHe": "",
-          "descriptionHe": "בתי יהודים לאורך הדורות."
+          "descriptionHe": "בתי יהודים לאורך הדורות.",
+          "captionPosition": "none",
+          "gutter": "close"
         },
         {
           "id": "epilogue-7",
@@ -1517,7 +1771,9 @@
           "shape": "portrait",
           "pause": "normal",
           "textHe": "מדור לדור נשאו משפחות יהודיות את הזיכרון הזה אל בתיהן.",
-          "descriptionHe": "חנוכייה בחלון."
+          "descriptionHe": "חנוכייה בחלון.",
+          "captionPosition": "after",
+          "gutter": "close"
         },
         {
           "id": "epilogue-8",
@@ -1528,7 +1784,9 @@
           "shape": "portrait",
           "pause": "reveal",
           "textHe": "את האור שנדלק בירושלים לפני דורות כה רבים מוטל עלינו להעביר הלאה. הדליקו את הנרות.",
-          "descriptionHe": "ידי ילד ליד חנוכייה מאירה, בתיאור סמלי ובטוח."
+          "descriptionHe": "ידי ילד ליד חנוכייה מאירה, בתיאור סמלי ובטוח.",
+          "captionPosition": "after",
+          "gutter": "hold"
         }
       ],
       "titleHe": "להבה שמעולם לא כבתה"
