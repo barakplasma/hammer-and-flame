@@ -119,6 +119,15 @@ body:has(.floating-audio:not([hidden])) .shell{padding-bottom:calc(72px + env(sa
 .read-large .visual-caption{font-size:1.42rem}
 [dir="rtl"] .read-large .visual-caption{font-size:1.55rem}
 .visual-mode .footnote{vertical-align:super;white-space:nowrap}
+/* Keep generated-image descriptions visible without obscuring the composition. */
+.raster-art:not(.museum-portrait):not(.art-placeholder) figcaption,
+.heroart .raster-art figcaption,.visual-image .raster-art figcaption,
+.char .raster-art:not(.museum-portrait) figcaption,.kids .raster-art figcaption {
+ display:block;position:absolute;inset:auto 0 0;padding:.35rem .6rem;
+ background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;
+ font:400 .72rem/1.3 var(--ui);letter-spacing:0;text-align:start;
+ text-shadow:0 1px 2px #000;pointer-events:none;
+}
 </style></head><body><a class="skip" href="#main">Skip to content</a><header class="sitebar" id="sitebar"><nav class="bar" aria-label="Main navigation"><button class="brand" data-go="home">Hammer & Flame</button><button id="tocBtn">Contents</button><button id="castBtn">People</button><button id="mapBtn">Maps</button><button id="settingsBtn" aria-label="Reading settings">Aa</button><button id="visualLangBtn" data-switch-visual-language hidden>עברית</button></nav><div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress"></div></div></header><main id="main" class="shell" tabindex="-1"></main><div id="audioBar" class="audio-bar floating-audio" role="group" aria-label="Narration controls" hidden><button id="audioToggle" type="button" aria-label="Play narration" title="Play narration">▶</button><span id="audioStatus" role="status" aria-live="polite" aria-atomic="true">Read aloud</span></div><dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialog-head"><strong id="dialogTitle">Contents</strong><button id="closeDialog" aria-label="Close dialog">✕</button></div><div id="dialogContent" class="dialog-content"></div></dialog><dialog id="imageViewer" aria-label="Full-screen illustration"><button id="closeImageViewer" aria-label="Close full-screen illustration" autofocus>✕</button><img id="expandedImage" alt=""></dialog><noscript><div class="no-script">This interactive story requires JavaScript. The English text is available in the accompanying en.json file.</div></noscript>
 <script id="locale-data" type="application/json">__LOCALE__</script><script id="hebrew-data" type="application/json">__HEBREW__</script><script id="webtoon-data" type="application/json">__WEBTOON__</script><script id="character-data" type="application/json">__CHARACTERS__</script><script id="battle-data" type="application/json">__BATTLES__</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
@@ -149,7 +158,7 @@ function rasterArt(key,description,{portrait=false,eager=false,caption=descripti
  const a=artworkCatalog[key],label=a?.alt||description;
  if(!a||!availableArtwork.has(key))return missingArt(label,{portrait,eager,height:a?.height||(portrait?600:270),caption:a?.caption||caption});
  const base='assets/art/'+key,widths=a.widths||[480,960],height=a.height||600;
- return `<div class="raster-shell ${portrait?'raster-portrait':''}"><figure class="raster-art"><img src="${base}-480.webp" srcset="${widths.map(w=>base+'-'+w+'.webp '+w+'w').join(', ')}" sizes="${portrait?'(max-width: 600px) 70vw, 440px':'(max-width: 700px) 100vw, 700px'}" width="480" height="${height}" style="aspect-ratio:480 / ${height}" loading="${eager?'eager':'lazy'}" decoding="async" alt="${esc(label)}"><figcaption>${esc(a.caption||label)}</figcaption></figure><div class="raster-fallback" hidden>${missingArt(label,{portrait,eager,height,caption:a.caption||label})}</div></div>`;
+ return `<div class="raster-shell ${portrait?'raster-portrait':''}"><figure class="raster-art"><img src="${base}-480.webp" srcset="${widths.map(w=>base+'-'+w+'.webp '+w+'w').join(', ')}" sizes="${portrait?'(max-width: 600px) 70vw, 440px':'(max-width: 700px) 100vw, 700px'}" width="480" height="${height}" style="aspect-ratio:480 / ${height}" loading="${eager?'eager':'lazy'}" decoding="async" alt="${esc(label)}"><figcaption>${esc(label)}</figcaption></figure><div class="raster-fallback" hidden>${missingArt(label,{portrait,eager,height,caption:a.caption||label})}</div></div>`;
 }
 document.addEventListener('error',event=>{
  if(!event.target.matches?.('.raster-art img:not(.placeholder-image)'))return;
@@ -163,7 +172,7 @@ const webtoonArtManifest=window.WEBTOON_ART||{};
 function verticalImage(key,description,{eager=false,caption=''}={}){
  const a=webtoonArtManifest[key];
  if(!a)return missingArt(description,{height:853,eager,caption:description});
- return `<div class="raster-shell"><figure class="raster-art vertical-art"><img src="assets/webtoon/${esc(key)}.webp" width="${a.width}" height="${a.height}" style="aspect-ratio:${a.width} / ${a.height}" loading="${eager?'eager':'lazy'}" decoding="async" alt="${esc(description)}">${caption?`<figcaption>${esc(caption)}</figcaption>`:''}</figure><div class="raster-fallback" hidden>${missingArt(description,{height:853,eager,caption:description})}</div></div>`;
+ return `<div class="raster-shell"><figure class="raster-art vertical-art"><img src="assets/webtoon/${esc(key)}.webp" width="${a.width}" height="${a.height}" style="aspect-ratio:${a.width} / ${a.height}" loading="${eager?'eager':'lazy'}" decoding="async" alt="${esc(description)}"><figcaption>${esc(description)}</figcaption></figure><div class="raster-fallback" hidden>${missingArt(description,{height:853,eager,caption:description})}</div></div>`;
 }
 function visualArt(p,eager=false){
  if(webtoonArtManifest[p.key])return verticalImage(p.key,p.description,{eager});

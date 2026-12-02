@@ -69,7 +69,7 @@ assert.match(rasterArt('known','Ignored'),/assets\/art\/known-480\.webp/);
 assert.match(rasterArt('known','Ignored'),/480x320/);
 console.log('Accessible image placeholders and original artwork fallback passed');
 
-assert.match(rasterArt('known','Ignored'),/<figcaption>A specific caption<\/figcaption>/);
+assert.match(rasterArt('known','Ignored'),/<figcaption>Known art<\/figcaption>/);
 const catalog=JSON.parse(html.match(/const artworkCatalog=(\{.*?\});/s)[1]);
 assert(Object.values(catalog).every(a=>a.caption && a.alt));
 assert(!html.includes('Generated historical interpretation · not a reconstruction'));
