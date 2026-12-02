@@ -99,12 +99,15 @@ const {chromium,webkit,devices}=require('playwright');
    assert(await page.locator('#wt-prologue-4').evaluate(el=>el.lastElementChild.matches('.visual-caption')));
    assert(await page.locator('#wt-prologue-5').evaluate(el=>!el.querySelector('.visual-caption')));
    assert(await page.locator('#wt-prologue-1 .visual-image img:not(.placeholder-image)').getAttribute('alt').then(x=>x==='A dark, desecrated sanctuary before dawn.'));
-   await page.locator('#visualLangBtn').tap();
-   await page.waitForFunction(()=>location.hash.startsWith('#he-wt-light-4~')&&!restoringReading);
+   { const box=await page.locator('#visualLangBtn').boundingBox(); assert(box&&box.y>=0&&box.y+box.height<=page.viewportSize().height,'language button should be visible'); await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2); }
+   await page.waitForFunction(()=>location.hash.startsWith('#he-wt-light-4~')&&current==='he-webtoon'&&!restoringReading);
    assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
    assert(await page.locator('#sitebar').isVisible());
-   await page.locator('#visualLangBtn').tap();
-   await page.waitForFunction(()=>location.hash.startsWith('#wt-light-4~')&&!restoringReading);
+   const panelImage=page.locator('#he-wt-light-4 .raster-art:not(.art-placeholder)');
+   assert.equal(await panelImage.locator('figcaption').textContent(),await panelImage.locator('img').getAttribute('alt'));
+   assert(await panelImage.locator('figcaption').isVisible());
+   { const box=await page.locator('#visualLangBtn').boundingBox(); assert(box&&box.y>=0&&box.y+box.height<=page.viewportSize().height,'language button should be visible'); await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2); }
+   await page.waitForFunction(()=>location.hash.startsWith('#wt-light-4~')&&current==='webtoon'&&!restoringReading);
    assert.equal(await page.locator('html').getAttribute('dir'),'ltr');
    await page.goto('http://127.0.0.1:8765/#he-webtoon');
    await page.waitForSelector('#he-wt-prologue-1');
