@@ -27,9 +27,9 @@ The adult edition has mature historical themes, but no intentionally graphic ima
 
 The [Clip Studio vertical scrolling guide](https://www.clipstudio.net/how-to-draw/archives/157055) informs the adult edition's mobile composition. Each chapter has an editable `direction` object in `en.json`: palette (`tone`), lead illustration, per-scene illustration choices (`shots`), and slower or quicker spacing (`pauses`, `quick`). Text is segmented into short sentence groups at render time; the complete narrative remains in the locale file. Mature and toddler modes are separate. For future production art, compose chapters on a continuous tall canvas, export text-free responsive image segments, and retain accessible HTML text for localization. Review the compositions at phone viewport sizes before finalizing new illustrations. Unillustrated scenes display accessible text descriptions.
 
-### Desktop source popups
+### Source references
 
-On wide landscape screens, hover over a numbered Webtoon reference to First or Second Maccabees to open Sefaria's source popup. Click and keyboard activation also work. If Sefaria's Linker has not loaded, the reference opens the source on Sefaria; some chapters lack an English translation. Other references retain their existing notes. The footer uses Sefaria’s [open-use attribution badge](https://developers.sefaria.org/docs/usage-of-our-name-and-logo).
+References to Sefaria texts show their textual citation inline. Sefaria Linker opens source text in a popup; on smaller screens or if Linker is unavailable, the reference opens the source directly. Other sources use numbered notes. Selecting a note number in the source list returns to the particular citation that opened it. The footer uses Sefaria’s [open-use attribution badge](https://developers.sefaria.org/docs/usage-of-our-name-and-logo).
 
 ## Generated raster artwork
 
