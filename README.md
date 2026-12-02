@@ -27,6 +27,10 @@ The adult edition has mature historical themes, but no intentionally graphic ima
 
 The [Clip Studio vertical scrolling guide](https://www.clipstudio.net/how-to-draw/archives/157055) informs the adult edition's mobile composition. Each chapter has an editable `direction` object in `en.json`: palette (`tone`), lead illustration, per-scene illustration choices (`shots`), and slower or quicker spacing (`pauses`, `quick`). Text is segmented into short sentence groups at render time; the complete narrative remains in the locale file. Mature and toddler modes are separate. For future production art, compose chapters on a continuous tall canvas, export text-free responsive image segments, and retain accessible HTML text for localization. Review the compositions at phone viewport sizes before finalizing new illustrations. Unillustrated scenes display accessible text descriptions.
 
+### Desktop source popups
+
+On wide landscape screens, Webtoon panels citing First or Second Maccabees show the cited chapter beneath the image. Sefaria Linker turns the citation into an English click-to-open source popup; the adjacent Sefaria link remains available if the Linker cannot load. Other historical sources retain their existing footnotes. Sefaria may not have English text for every chapter. Linker runs on the dynamically rendered English and Hebrew Webtoon editions and requires an internet connection.
+
 ## Generated raster artwork
 
 See [art bible](docs/art-bible.md). The rendering pipeline supports local responsive 480px and 960px WebP illustrations, lazy loading, an explicit artwork manifest and accessible text descriptions. The first nine image pairs are committed and enabled in `assets/art/manifest.js`. For future batches, add both WebP sizes for each ID and update the manifest; no HTML rebuild is needed for activating existing catalog IDs. The toddler art is intentionally separate.

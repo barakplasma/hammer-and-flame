@@ -96,7 +96,7 @@ const {chromium,webkit,devices}=require('playwright');
    const pos=await page.evaluate(()=>{const r=document.querySelector('#wt-light-4').getBoundingClientRect();return Math.abs((viewportBounds().line-r.top)/r.height-.3)});
    assert(pos<.2,'Webtoon bookmark not restored: '+pos);
    assert(await page.locator('#wt-prologue-1').evaluate(el=>el.firstElementChild.matches('.visual-caption')));
-   assert(await page.locator('#wt-prologue-4').evaluate(el=>el.lastElementChild.matches('.visual-caption')));
+   assert(await page.locator('#wt-prologue-4').evaluate(el=>el.querySelector('.visual-image').nextElementSibling.matches('.visual-caption')));
    assert(await page.locator('#wt-prologue-5').evaluate(el=>!el.querySelector('.visual-caption')));
    assert(await page.locator('#wt-prologue-1 .visual-image img:not(.placeholder-image)').getAttribute('alt').then(x=>x==='A dark, desecrated sanctuary before dawn.'));
    { const box=await page.locator('#visualLangBtn').boundingBox(); assert(box&&box.y>=0&&box.y+box.height<=page.viewportSize().height,'language button should be visible'); await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2); }
@@ -126,6 +126,22 @@ const {chromium,webkit,devices}=require('playwright');
    await page.waitForFunction(()=>!restoringReading);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.deepEqual(errors,[]);
+   const desktop=await browser.newPage({viewport:{width:1440,height:900}});
+   await desktop.route('https://www.sefaria.org/linker.v3.js',route=>route.fulfill({contentType:'text/javascript',body:'window.sefaria={link:options=>{window.linkerOptions=options;window.linkerCalls=(window.linkerCalls||0)+1}}'}));
+   await desktop.goto('http://127.0.0.1:8765/#wt-nation-1~300');
+   await desktop.waitForFunction(()=>window.linkerCalls>0);
+   const cite=desktop.locator('#wt-nation-1 .visual-source-citation');
+   assert(await cite.isVisible());
+   assert.match(await cite.textContent(),/The Book of Maccabees I 13/);
+   assert.match(await cite.locator('a').getAttribute('href'),/The_Book_of_Maccabees_I\.13/);
+   assert.equal(await desktop.evaluate(()=>window.linkerOptions.mode),'popup-click');
+   assert.equal(await desktop.evaluate(()=>window.linkerOptions.contentLang),'english');
+   await desktop.goto('http://127.0.0.1:8765/#he-wt-nation-1~300');
+   await desktop.waitForFunction(()=>window.linkerCalls>0);
+   assert(await desktop.locator('#he-wt-nation-1 .visual-source-citation').isVisible());
+   await desktop.setViewportSize({width:800,height:900});
+   assert.equal(await desktop.locator('#he-wt-nation-1 .visual-source-citation').isVisible(),false);
+   await desktop.close();
    console.log(name+' bookmark and touch image viewer passed ('+hash+')');
   }finally{await browser.close()}
  }
