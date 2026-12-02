@@ -5,6 +5,7 @@ const {chromium,webkit,devices}=require('playwright');
   const browser=await engine.launch({headless:true});
   try{
    const page=await browser.newPage({...device});
+   await page.emulateMedia({reducedMotion:'reduce'});
    await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8765/')?route.continue():route.abort());
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:8765/#adult');
