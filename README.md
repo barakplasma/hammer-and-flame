@@ -29,7 +29,7 @@ The [Clip Studio vertical scrolling guide](https://www.clipstudio.net/how-to-dra
 
 ### Desktop source popups
 
-On wide landscape screens, Webtoon panels citing First or Second Maccabees show the cited chapter beneath the image. Sefaria Linker turns the citation into an English click-to-open source popup; the adjacent Sefaria link remains available if the Linker cannot load. Other historical sources retain their existing footnotes. Sefaria may not have English text for every chapter. Linker runs on the dynamically rendered English and Hebrew Webtoon editions and requires an internet connection.
+On wide landscape screens, hover over a numbered Webtoon reference to First or Second Maccabees to open Sefaria's source popup. Click and keyboard activation also work. If Sefaria's Linker has not loaded, the reference opens the source on Sefaria; some chapters lack an English translation. Other references retain their existing notes. The footer uses Sefaria’s [open-use attribution badge](https://developers.sefaria.org/docs/usage-of-our-name-and-logo).
 
 ## Generated raster artwork
 
