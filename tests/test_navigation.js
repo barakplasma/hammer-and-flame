@@ -126,6 +126,25 @@ const {chromium,webkit,devices}=require('playwright');
    await page.waitForFunction(()=>!restoringReading);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.deepEqual(errors,[]);
+   const desktop=await browser.newPage({viewport:{width:1440,height:900}});
+   await desktop.route('**/api/texts/**',route=>{
+    const url=route.request().url();
+    const data=url.includes('Maccabees_II')?{text:[],versions:[]}:{text:['A source verse.', '<i>A second verse.</i>'],versions:[{language:'en',versionTitle:'Example translation',license:'CC-BY-SA'}]};
+    return route.fulfill({json:data,headers:{'access-control-allow-origin':'*'}});
+   });
+   await desktop.goto('http://127.0.0.1:8765/#webtoon-ref-1-13');
+   await desktop.waitForFunction(()=>document.querySelector('#sourceReaderBody ol li')?.textContent==='A source verse.');
+   assert(await desktop.locator('#sourceReader').isVisible());
+   assert.match(await desktop.locator('#sourceReaderBody').innerText(),/1 Maccabees 13/);
+   assert.match(await desktop.locator('#sourceReaderBody').innerText(),/Example translation · CC-BY-SA/);
+   await desktop.locator('#sourceReaderToggle').click();
+   assert.equal(await desktop.locator('#sourceReaderToggle').getAttribute('aria-expanded'),'false');
+   await desktop.locator('#sourceReaderToggle').click();
+   await desktop.goto('http://127.0.0.1:8765/#wt-division-1~300');
+   await desktop.waitForFunction(()=>document.querySelector('#sourceReaderBody')?.textContent.includes('English text for 2 Maccabees 4 is not available'));
+   await desktop.setViewportSize({width:800,height:900});
+   assert.equal(await desktop.locator('#sourceReader').isVisible(),false);
+   await desktop.close();
    console.log(name+' bookmark and touch image viewer passed ('+hash+')');
   }finally{await browser.close()}
  }
