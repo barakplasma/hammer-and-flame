@@ -26,8 +26,8 @@ class ContentTests(unittest.TestCase):
         people = json.loads((ROOT / "characters.json").read_text())
         template = (ROOT / "index.template.html").read_text()
         words = sum(len(p[1].split()) for c in locale["chapters"] for p in c["panels"])
-        self.assertGreaterEqual(words, 10800)
-        self.assertGreaterEqual(sum(len(c["panels"]) for c in locale["chapters"]), 120)
+        self.assertGreaterEqual(words, 6500)
+        self.assertGreaterEqual(sum(len(c["panels"]) for c in locale["chapters"]), 100)
         for person in people:
             self.assertEqual(len(person[10]), 4)
             self.assertTrue(all(person[10]))

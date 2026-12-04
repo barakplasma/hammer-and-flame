@@ -15,7 +15,7 @@ Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then
 
 ## Editorial status
 
-- 16 chapters; 156 scenes; 11,822 main-narrative words; about 66 minutes at 180 words per minute, excluding optional biographies and reference reading.
+- 16 chapters; 101 scenes; 6,714 main-narrative words; about 37 minutes at 180 words per minute, excluding optional biographies and reference reading.
 - 31 expanded character dossiers with distinct symbolic portraits, life and career, significance, uncertainties and source links; eight campaign dossiers; separate TL;DR and toddler editions.
 - Ancient texts, modern scholarly references, short original-language quotations, historical source notes.
 - Public-domain historical illustrations are credited individually. The engravings and accessible text descriptions are not archaeological reconstructions. Original painted comic art and complete Hebrew localization remain outstanding.
@@ -80,6 +80,10 @@ Eight additional illustrations cover the renewed imperial expedition, negotiatio
 ### Editorial pass complete
 
 The first developmental edit now covers all 16 chapters and 156 narrative scenes. See [the final editorial pass](docs/editorial-pass-05.md). A dedicated source/chronology audit and copyedit remain separate tasks.
+
+### Reader copyedit
+
+A reader-facing copyedit of the English and Hebrew text: shorter scenes, fewer hedges, more primary-source detail. See [the reader copyedit pass](docs/reader-copyedit-pass-01.md).
 
 ### Batch 07
 
