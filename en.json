@@ -104,10 +104,6 @@
           "Behind the king's face on a coin stood a vast machine: soldiers to pay, commanders to appoint, horses to feed, garrisons to supply, local elites to keep loyal. The royal army could field trained infantry, cavalry, even elephants. Yet from a Judean hilltop the king looked stronger than he was. His treasury was always stretched, and the hills were never easy to rule from far away."
         ],
         [
-          "Hills that could hide a revolt",
-          "Judea was a country of ridges, ravines and terraced slopes, crossed by a few steep roads between the coast and the highlands. Armies built for open plains moved badly here. The people who farmed these hills knew every spring, cave and path. A king could issue orders from Antioch. Governing these hills was another matter."
-        ],
-        [
           "The fault line",
           "Foreign kings were nothing new to Judea. Around 198 BCE, Antiochus III took it from the Ptolemies. A change of master did not require a Jewish family to give up Shabbat or a priest to leave his altar. The arrangement could last as long as the king respected the ancestral law. The question that would tear Judea apart was what would happen when loyalty to the king and loyalty to God could no longer live together.",
           "posen"
@@ -154,23 +150,23 @@
           "0": "empire",
           "1": "city",
           "2": "coin",
-          "5": "city",
-          "6": "coin"
+          "4": "city",
+          "5": "coin"
         },
         "pauses": [
           0,
-          6
+          5
         ],
         "quick": [
           2,
-          4
+          3
         ],
         "lead": "empire",
         "leadRaster": "seleucid",
         "rasterShots": {
           "1": "hellenistic-market",
-          "5": "jerusalem",
-          "6": "royal-coin"
+          "4": "jerusalem",
+          "5": "royal-coin"
         }
       }
     },
@@ -286,7 +282,7 @@
         ],
         [
           "Violence in Jerusalem",
-          "Then a rumor: Antiochus was dead. Jason, the ousted high priest, tried to seize the city. The rumor was false. Second Maccabees says the king took the upheaval for rebellion and answered with slaughter, then entered the Temple and carried off its golden altar, its menorah and its sacred vessels. A rivalry over the priesthood had become a catastrophe for people who had never wanted the office.",
+          "Then a rumor: Antiochus was dead. Jason, the ousted high priest, tried to seize the city. The rumor was false. Second Maccabees says the king took the upheaval for rebellion and answered with slaughter, then entered the Holy of Holies, guided by Menelaus, and carried off its sacred vessels. A rivalry over the priesthood had become a catastrophe for people who had never wanted the office.",
           "2:5"
         ],
         [
@@ -386,7 +382,7 @@
         ],
         [
           "Go and tell Abraham",
-          "The Talmud tells its own version, in Gittin 57b. Six sons have died. The youngest is about to follow. His mother takes him in her arms and says: Go and tell your father Abraham, you bound one son upon the altar; I bound seven. Abraham's test was stopped at the last moment. Hers was not. The rabbis did not soften the story. They placed it beside the founding story of Jewish faith and let it speak.",
+          "The Talmud tells its own version, in Gittin 57b. Six sons have died. The youngest is about to follow. His mother takes him in her arms and says: Go and tell your father Abraham, you bound one altar; I bound seven altars. Abraham's test was stopped at the last moment. Hers was not. The rabbis did not soften the story. They placed it beside the founding story of Jewish faith and let it speak.",
           "gittin"
         ],
         [
@@ -546,7 +542,7 @@
       "panels": [
         [
           "The Hammer",
-          "The third son became the commander. First Maccabees greets Judah with a poem: he put on his breastplate like a giant, he was like a lion in his deeds, and he protected the camp with his sword. The name Maccabee is often linked to the word for hammer. Jewish tradition also reads it as the initials of Mi chamocha ba'elim Adonai: Who is like You among the mighty, O Lord? No one can say for certain which is right. Both fit.",
+          "The third son became the commander. First Maccabees greets Judah with a poem: he was like a lion in his deeds, like a lion cub roaring for prey. The name Maccabee is often linked to the word for hammer. Jewish tradition also reads it as the initials of Mi chamocha ba'elim Adonai: Who is like You among the mighty, O Lord? No one can say for certain which is right. Both fit.",
           "1:3"
         ],
         [
@@ -561,17 +557,7 @@
         ],
         [
           "Beth Horon",
-          "Next came Seron, a commander of the Syrian army, up the steep ascent of Beth Horon, where Joshua had once fought as the sun stood still. Judah's men were few, hungry and afraid. How can so few fight so many? they asked. Judah answered that victory does not depend on the size of an army; strength comes from Heaven. They won. The ancient numbers should not be taken at face value, and the odds remained badly unequal. But a band of fugitives could no longer be dismissed as a local disturbance.",
-          "1:3"
-        ],
-        [
-          "What courage could not replace",
-          "Behind every commander stood people the chronicles rarely name: those who baked the bread, sheltered the families, nursed the wounded and knew every path in the hills. Judah's speeches credit Heaven, not numbers. That was never an excuse to neglect food, weapons or preparation. Faith gave the work its purpose. The work kept the faith alive.",
-          "1:3"
-        ],
-        [
-          "No guarantee",
-          "A victory gave the rebels reason to hope. It did not make them invincible. The kingdom still had commanders and treasure far beyond anything Judah could gather. We know how the story ends; his followers did not. That is what made their courage courage. And now the empire was paying attention.",
+          "Next came Seron, a commander of the Syrian army, up the steep ascent of Beth Horon. Judah's men were few, hungry and afraid. How can so few fight so many? they asked. Judah answered that victory does not depend on the size of an army; strength comes from Heaven. They won. The ancient numbers should not be taken at face value, and the odds remained badly unequal. But a band of fugitives could no longer be dismissed as a local disturbance.",
           "1:3"
         ]
       ],
@@ -601,24 +587,20 @@
         "shots": {
           "0": "shield",
           "2": "road",
-          "3": "hills",
-          "4": "camp"
+          "3": "hills"
         },
         "pauses": [
-          0,
-          4
+          0
         ],
         "quick": [
           2,
-          3,
-          4
+          3
         ],
         "lead": "shield",
         "leadRaster": "judah",
         "rasterShots": {
           "0": "judah-leadership",
-          "3": "hills",
-          "4": "community-support"
+          "3": "hills"
         }
       }
     },
@@ -636,12 +618,12 @@
         ],
         [
           "Merchants with chains",
-          "Second Maccabees adds a chilling detail. Nicanor planned to pay the king's debt to Rome by selling Jewish captives, and slave traders followed the army with money in hand. Defeat would not only end a rebellion. It would break up families and sell children into slavery.",
+          "Second Maccabees adds a chilling detail. Nicanor planned to pay the king's tribute to Rome by selling Jewish captives, and offered the coastal cities ninety slaves for a talent. Defeat would not only end a rebellion. It would break up families and sell children into slavery.",
           "2:8"
         ],
         [
           "Mizpah",
-          "Before the battle, the people gathered at Mizpah, where Samuel had once called Israel to prayer. They fasted, put on sackcloth, scattered ashes on their heads, and opened a scroll of the Torah. Then Judah did what the Torah commands before battle: he sent home the men who had built new houses, betrothed wives or planted vineyards, and those who were afraid. They did not know whether deliverance would come. That is what gave the prayer its force. For First Maccabees, faith and action were not alternatives. They were one act.",
+          "Before the battle, the people gathered at Mizpah, once a place of prayer for Israel. They fasted, put on sackcloth, scattered ashes on their heads, and spread out a scroll of the Torah. Then Judah did what the Torah commands before battle: he sent home the men who had built new houses, betrothed wives or planted vineyards, and those who were afraid. They did not know whether deliverance would come. That is what gave the prayer its force. For First Maccabees, faith and action were not alternatives. They were one act.",
           "1:3"
         ],
         [
@@ -726,11 +708,6 @@
           "1:6"
         ],
         [
-          "The regent's dilemma",
-          "Lysias was more than Judah's opponent. He was guardian of a child king in a court full of rivals. Every army he sent south was an army he could not keep near the throne. Judea was one problem among many, and that, more than once, was Judah's opportunity.",
-          "1:3"
-        ],
-        [
           "When did the king die?",
           "First Maccabees places Antiochus's death after the rededication; Second Maccabees, before it. Ancient authors arranged events to teach as well as to record, and the sequence remains uncertain. The destination does not. Both books lead to the same place: the sanctuary in Jerusalem.",
           "2:10"
@@ -759,12 +736,12 @@
         "shots": {
           "0": "fort",
           "1": "crown",
-          "4": "hills",
-          "3": "temple"
+          "3": "hills",
+          "2": "temple"
         },
         "pauses": [
           0,
-          4
+          3
         ],
         "quick": [
           0
@@ -774,7 +751,7 @@
         "rasterShots": {
           "0": "bethzur-fortress",
           "1": "royal-succession",
-          "4": "hills"
+          "3": "hills"
         }
       }
     },
@@ -802,7 +779,7 @@
         ],
         [
           "A day for every year",
-          "It could have remained a single, unrepeatable moment. Instead Judah and the assembly decreed that these days be kept every year from the twenty-fifth of Kislev, for eight days, with joy. Second Maccabees links the eight days to Sukkot, which the people had spent hiding in the mountains, and describes them carrying branches and palm fronds. An event in Judea's history became a date in the Jewish calendar, kept by children not yet born.",
+          "It could have remained a single, unrepeatable moment. Instead Judah and the assembly decreed that these days be kept every year from the twenty-fifth of Kislev, for eight days, with joy. Second Maccabees links the eight days to Sukkot (2 Maccabees 10:6), which the people had spent hiding in the mountains, and describes them carrying branches and palm fronds. An event in Judea's history became a date in the Jewish calendar, kept by children not yet born.",
           "1:4"
         ],
         [
@@ -1062,7 +1039,7 @@
         ],
         [
           "Bacchides returns",
-          "Demetrius sent Bacchides and Alcimus back with a fresh army. Judah's camp melted away. First Maccabees says only eight hundred remained, and they begged him to withdraw and fight another day. Judah refused: Far be it from us to flee. If our time has come, let us die bravely for our kin, and leave no stain on our honor.",
+          "Demetrius sent Bacchides and Alcimus back with a fresh army. Judah's camp melted away. First Maccabees says only eight hundred remained, and they begged him to withdraw and fight another day. Judah refused: Far be it from us to flee. If our time has come, let us die bravely, and leave no stain on our honor.",
           "1:9"
         ],
         [
@@ -1072,7 +1049,7 @@
         ],
         [
           "Home to Modi'in",
-          "Jonathan and Simon carried their brother home and buried him in the family tomb at Modi'in, where the revolt had begun. All Israel mourned him for many days: How is the mighty fallen, the savior of Israel!",
+          "Jonathan and Simon carried their brother home and buried him in the family tomb at Modi'in, where the revolt had begun. All Israel mourned him for many days: How is the mighty fallen, the defender of Israel!",
           "1:9"
         ],
         [
@@ -1142,7 +1119,7 @@
         ],
         [
           "Rival kings come calling",
-          "Then the empire split. Alexander Balas claimed the throne against Demetrius I, and both men needed allies. Suddenly the family that had fled royal persecution was being courted by two kings, each bidding with privileges and honors. In 152 BCE Balas named Jonathan high priest and sent him a purple robe and a golden crown. Jonathan rebuilt Jerusalem's walls with squared stone, and he had mastered a hard art: turning other men's rivalries into his people's leverage.",
+          "Then the empire split. Alexander Balas claimed the throne against Demetrius I, and both men needed allies. Suddenly the family that had fled royal persecution was being courted by two kings, each bidding with privileges and honors. In 152 BCE Balas named Jonathan high priest and sent him a purple robe and a golden crown. Jonathan ringed Mount Zion with walls of squared stone, and he had mastered a hard art: turning other men's rivalries into his people's leverage.",
           "1:10"
         ],
         [
@@ -1219,17 +1196,17 @@
         ],
         [
           "Under the vine and fig tree",
-          "First Maccabees pauses for a hymn to Simon's years of peace. The land yielded its harvest and the trees their fruit. Old men sat in the streets and talked of good things; the young wore the glory of war. Each sat under his vine and fig tree, and no one made them afraid. The words are the prophet Micah's. The author had seen them, he believed, come true.",
+          "First Maccabees pauses for a hymn to Simon's years of peace. The land yielded its harvest and the trees their fruit. Old men sat in the streets and talked of good things; the young wore the glory of war. Each sat under his vine and fig tree, and no one made them afraid. The words are the prophet Micah's (Micah 4:4). The author had seen them, he believed, come true.",
           "1:14"
         ],
         [
           "Until a true prophet arises",
-          "Around 140 BCE a great assembly of priests, people and elders confirmed Simon as high priest, commander and leader, made the offices hereditary, and set the decree on bronze tablets on Mount Zion. One phrase stands out: this would hold until a trustworthy prophet should arise. The new order claimed legitimacy, but not finality. Even at its moment of triumph, it left room for a higher judgment.",
+          "Around 140 BCE a great assembly of priests, people and elders confirmed Simon as high priest, commander and leader, and set the decree on bronze tablets on Mount Zion. One phrase stands out: this would hold until a trustworthy prophet should arise. The new order claimed legitimacy, but not finality. Even at its moment of triumph, it left room for a higher judgment.",
           "1:14"
         ],
         [
           "The price of power",
-          "Simon did not die in peace. Around 135 BCE his son-in-law Ptolemy invited him and two of his sons to a banquet in a fortress near Jericho, and murdered them there. Another son, John Hyrcanus, survived and took power. Under him and his heirs the state expanded and imposed its rule on others, and Jews turned on Jews. Under Alexander Jannaeus, those conflicts grew savage.",
+          "Simon did not die in peace. Around 135 BCE his son-in-law Ptolemy invited him and two of his sons to a banquet in a fortress near Jericho, and murdered them there. Another son, John Hyrcanus, survived and took power.",
           "1:16"
         ],
         [
@@ -1314,16 +1291,12 @@
         ],
         [
           "A prayer that names no general",
-          "On Hanukkah, Jews add Al HaNissim to their prayers. It thanks God for delivering the strong into the hands of the weak, the many into the hands of the few. It names Mattathias and his sons. It does not praise their generalship. In the memory the rabbis chose to keep, the hero of Hanukkah is not an army. It is the God who saved, and a people who would not let go."
+          "On Hanukkah, Jews add Al HaNissim to their prayers. It thanks God for delivering the strong into the hands of the weak, the many into the hands of the few. It names Mattathias and his sons. It does not praise their generalship. In the memory the rabbis chose to keep, the hero of Hanukkah is not an army. It is the God who saved, and a people who would not let go.",
+          "alhanissim"
         ],
         [
           "Remember with open eyes",
           "We have walked through a divided Jerusalem, a cruel persecution, the courage of martyrs and fighters, compromise, victory and loss. None of it needs to be erased to honor the Maccabim. They did not reject every idea from beyond Judea, and their victory did not make their heirs righteous. They affirmed something simpler and harder: no king has the right to erase a people and its covenant. Gratitude and judgment, triumph and mourning, can share a single memory."
-        ],
-        [
-          "Here, not there",
-          "Two thousand years later, the Maccabees found new admirers. Zionists of the nineteenth and twentieth centuries saw in them a people that would not wait passively to be rescued; sports clubs and the Maccabiah Games took their name. On dreidels around the world the letters spell a great miracle happened there. In Israel, one letter changes: a great miracle happened here.",
-          "posen"
         ],
         [
           "Light the lamps",
@@ -1343,7 +1316,8 @@
         "rhyder",
         "josephus",
         "genesis",
-        "posen"
+        "posen",
+        "alhanissim"
       ],
       "people": [],
       "direction": {
@@ -1356,7 +1330,7 @@
         "pauses": [
           0,
           4,
-          6
+          5
         ],
         "quick": [],
         "lead": "flame",
@@ -1369,77 +1343,77 @@
   "summary": [
     [
       "An empire and a covenant",
-      "Alexander's conquests made Greek the language of the eastern Mediterranean, and Judea came under the Seleucid kings. Many Jews took up Greek language and ways without giving up the Torah. Conflict came when royal power and Jerusalem's own rivalries began to threaten ancestral law and worship."
+      "After Alexander, Judea fell under the Seleucid kings. Many Jews spoke Greek and kept the Torah. The trouble began when rivals for the high priesthood invited the king in."
     ],
     [
       "The persecution",
-      "Antiochus IV turned the conflict into a war on Jewish life. Torah scrolls were burned, Shabbat and circumcision banned, sacrifices to other gods demanded, and the Temple defiled. Martyrs chose death over betraying their faith."
+      "In 167 BCE Antiochus IV burned Torah scrolls, banned Shabbat and circumcision, and defiled the Temple. Some chose death rather than betray their faith."
     ],
     [
       "The revolt",
-      "Around 167 BCE, Mattathias, a priest in Modi'in, refused to sacrifice and fled to the hills with his sons. His son Judah Maccabee took command and defeated one royal army after another, helped by local support, faith, the terrain, and the empire's own troubles."
+      "In Modi'in the priest Mattathias refused to sacrifice and fled to the hills with his sons. His son Judah, the Maccabee, beat army after army."
     ],
     [
       "The first Hanukkah",
-      "In 164 BCE the rebels recovered the Temple, built a new altar and rededicated it, celebrating for eight days. Centuries later the Talmud (Shabbat 21b) told of a single jar of pure oil that burned for eight days."
+      "In 164 BCE they cleansed the Temple, built a new altar and celebrated for eight days. Centuries later the Talmud told of one jar of oil that burned for eight (Shabbat 21b)."
     ],
     [
       "The cost",
-      "The war did not end with the lamps. Judah's brother Eleazar died at Beth Zechariah. Judah defeated Nicanor, then fell at Elasa in 160 BCE."
+      "The war went on. Judah's brother Eleazar died beneath a war elephant. Judah himself fell at Elasa in 160 BCE."
     ],
     [
       "Independence",
-      "Jonathan and Simon kept the movement alive through war and diplomacy. Around 142 BCE Simon won independence, and the Hasmonean state was born. Its later rulers did not always live up to the ideals of the revolt."
+      "His brothers Jonathan and Simon fought and bargained on. In 142 BCE, First Maccabees says, the yoke of the nations was lifted from Israel."
     ],
     [
       "What we remember",
-      "Hanukkah celebrates dedication, restored worship, Jewish endurance and gratitude to God. Beneath its battles lies a simple claim: a people's right to remain itself."
+      "The kings are gone, and so is the dynasty. The lamps remain, and with them a simple claim: a people has the right to remain itself."
     ]
   ],
   "toddler": [
     [
       "Long, long ago",
-      "Long, long ago, in the land of Israel, there lived a Jewish family. Today we remember them as the Maccabim.",
+      "Long ago, in the land of Israel, lived a Jewish family: the Maccabim.",
       "hills"
     ],
     [
       "Their special days",
-      "They loved to celebrate Shabbat, learn Torah, and spend their holidays together.",
+      "They loved Shabbat. They loved Torah. They loved their holidays.",
       "flame"
     ],
     [
       "A hard time",
-      "One day, a king said the Jewish people could not keep their special traditions. The families felt sad and worried.",
+      "Then a king said, “No more Shabbat. No more Torah.” Everyone felt sad.",
       "city"
     ],
     [
       "A brave family",
-      "Judah and his brothers stood up for their people. Many people helped one another, so they could live as Jews again.",
+      "Judah and his brothers were brave. Everyone helped each other.",
       "shield"
     ],
     [
       "A beautiful place",
-      "They returned to the Temple in Jerusalem. Together, they cleaned it and made it ready for worship again.",
+      "They came back to the Temple in Jerusalem. Scrub, sweep, shine! It was ready again.",
       "temple"
     ],
     [
       "One little light",
-      "Our tradition tells us that they found a little jar of special oil for the Temple lamps. Just enough for one day!",
+      "The story says they found one little jar of oil. Just enough for one day!",
       "flame"
     ],
     [
       "Eight happy days",
-      "But the light kept shining for eight days. What a wonderful surprise! The people were so happy.",
+      "But the light shone one, two, three… eight days! Hooray!",
       "candles"
     ],
     [
       "Our Hanukkah",
-      "Now we light our Hanukkah candles, sing songs, and remember how precious our Jewish traditions are.",
+      "Now we light candles too, one more each night.",
       "candles"
     ],
     [
       "Good night, little light",
-      "Even one little light can brighten the darkness. Good night, little light. Chag Hanukkah sameach!",
+      "One little light can brighten the dark. Good night, little light. Chag Hanukkah sameach!",
       "flame"
     ]
   ]

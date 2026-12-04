@@ -15,7 +15,7 @@ Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then
 
 ## Editorial status
 
-- 16 chapters; 106 scenes; 7,033 main-narrative words; about 39 minutes at 180 words per minute, excluding optional biographies and reference reading.
+- 16 chapters; 101 scenes; 6,714 main-narrative words; about 37 minutes at 180 words per minute, excluding optional biographies and reference reading.
 - 31 expanded character dossiers with distinct symbolic portraits, life and career, significance, uncertainties and source links; eight campaign dossiers; separate TL;DR and toddler editions.
 - Ancient texts, modern scholarly references, short original-language quotations, historical source notes.
 - Public-domain historical illustrations are credited individually. The engravings and accessible text descriptions are not archaeological reconstructions. Original painted comic art and complete Hebrew localization remain outstanding.
