@@ -766,12 +766,12 @@
         {
           "id": "hammer-8",
           "key": "seleucid",
-          "text": "The Seleucid court now faced a rebellion it could no longer ignore.",
+          "text": "Antiochus heard of Judah’s victories and called out the forces of his kingdom.",
           "description": "A Seleucid imperial scene.",
           "source": "1:3",
           "shape": "wide",
           "pause": "reveal",
-          "textHe": "חצר המלכות הסלאוקית ניצבה כעת בפני מרד שלא יכלה עוד להתעלם ממנו.",
+          "textHe": "אנטיוכוס שמע על ניצחונות יהודה וגייס את צבא ממלכתו.",
           "descriptionHe": "מראה מן הממלכה הסלאוקית.",
           "captionPosition": "after",
           "gutter": "transition"
@@ -864,12 +864,12 @@
         {
           "id": "emmaus-7",
           "key": "v-exodus",
-          "text": "Yet the freedom they sought was more than survival. They wanted to restore worship in Jerusalem.",
+          "text": "After the victory the people sang that God’s mercy endures forever.",
           "description": "Towering waters and light.",
-          "source": null,
+          "source": "1:4",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "אך החירות שאליה שאפו הייתה יותר מהישרדות. הם רצו לחדש את עבודת ה׳ בירושלים.",
+          "textHe": "אחרי הניצחון שרו העם כי לעולם חסדו של אלוהים.",
           "descriptionHe": "מים נישאים ואור.",
           "captionPosition": "after",
           "gutter": "close"
@@ -1112,12 +1112,12 @@
         {
           "id": "light-9",
           "key": "v-hanukkah",
-          "text": "But the first celebrants had not yet secured their freedom. The war was far from over.",
+          "text": "When neighboring peoples heard the altar was rebuilt, they began killing Jews living among them.",
           "description": "A nine-branched Hanukkah lamp in a window.",
           "source": "1:5",
           "shape": "portrait",
           "pause": "reveal",
-          "textHe": "אך החוגגים הראשונים עדיין לא הבטיחו את חירותם. המלחמה הייתה רחוקה מסיומה.",
+          "textHe": "כששמעו העמים מסביב שהמזבח נבנה מחדש, החלו להרוג את היהודים שישבו בקרבם.",
           "descriptionHe": "חנוכייה בת תשעה קנים בחלון.",
           "captionPosition": "after",
           "gutter": "transition"
@@ -1465,12 +1465,12 @@
         {
           "id": "brothers-1",
           "key": "jonathan-council",
-          "text": "Jonathan inherited a wounded movement. His first task was to keep it alive.",
+          "text": "After Judah fell, his men asked Jonathan to take his place and fight their battles.",
           "description": "A council of the remaining resistance.",
           "source": "1:9",
           "shape": "wide",
           "pause": "normal",
-          "textHe": "יונתן ירש תנועה פצועה. משימתו הראשונה הייתה להבטיח את קיומה.",
+          "textHe": "אחרי שנפל יהודה, ביקשו אנשיו מיונתן למלא את מקומו וללחום את מלחמותיהם.",
           "descriptionHe": "מועצת אנשי ההתנגדות שנותרו.",
           "captionPosition": "before",
           "gutter": "close"
