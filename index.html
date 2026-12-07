@@ -108,11 +108,15 @@ body:has(.floating-audio:not([hidden])) .shell{padding-bottom:calc(72px + env(sa
 .visual-chapter-head{padding:.65rem 1rem;text-align:start;background:#141511}
 .visual-chapter-head h2{font-size:clamp(1.15rem,4vw,1.5rem);line-height:1.2;margin:0;text-transform:none}
 .visual-beat{display:grid;grid-template-areas:"panel";isolation:isolate}
-.visual-beat.gutter-close{padding-bottom:2px}
+.visual-beat.gutter-close{padding-bottom:0}
 .visual-beat.gutter-hold{padding-bottom:clamp(8px,2svh,20px)}
 .visual-beat.gutter-transition{padding-bottom:clamp(6px,1.5svh,14px)}
 .visual-image,.visual-caption{grid-area:panel}
 .visual-beat .visual-image{width:100%;align-self:stretch}
+.visual-image{position:relative;background:#141511}
+.visual-image::before,.visual-image::after{content:"";position:absolute;inset-inline:0;height:clamp(12px,4vw,28px);z-index:1;pointer-events:none}
+.visual-image::before{inset-block-start:0;background:linear-gradient(to bottom,#141511,transparent)}
+.visual-image::after{inset-block-end:0;background:linear-gradient(to top,#141511,transparent)}
 .visual-image .raster-shell,.visual-image .raster-art{height:100%}
 .visual-image .raster-art img:not([hidden]){min-height:100%;object-fit:cover}
 .visual-caption{z-index:2;justify-self:center;align-self:end;width:min(37ch,calc(100% - 1rem));max-width:none;margin:.5rem auto!important;padding:.55rem .8rem;background:#151713f2;border-radius:.25rem;color:#fff8e9;font-size:clamp(1rem,4vw,1.18rem);font-weight:400;line-height:1.45;text-align:start;text-wrap:pretty}
