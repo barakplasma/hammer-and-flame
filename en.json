@@ -1,47 +1,37 @@
 {
   "title": "The Hammer & the Flame",
-  "subtitle": "The war for the covenant • 175–140 BCE",
-  "intro": "Before the candles, there was a war. Before the victory, a choice. A king demanded that the Jews of Judea abandon the ways that bound them to God. A priestly family refused. This is their story.",
+  "subtitle": "The Maccabean revolt and its aftermath",
+  "intro": "When Antiochus outlawed the ancestral laws in Judea, the priest Mattathias and his five sons fled to the hills. The Books of Maccabees tell how they fought, how they dedicated the altar again, and what happened to the brothers after the lamps were lit.",
   "chapters": [
     {
       "id": "prologue",
       "title": "The Last Flame",
       "date": "25 Kislev · 164 BCE",
       "art": "flame",
-      "hook": "The lamps were lit again. The war was not over.",
+      "hook": "Judah and his brothers go up to Mount Zion.",
       "panels": [
         [
-          "A light returns",
-          "Jerusalem, the twenty-fifth of Kislev. After three years of desecration, the priests stood before the old altar and faced a question no victory could answer: what do you do with stones that were holy and then defiled? They could not use them. They would not discard them. So, First Maccabees says, they set them aside until a prophet should come and decide. The Temple was theirs again. What had happened in it was not undone.",
+          "The gates had burned",
+          "When Judah and his brothers went up to Mount Zion, shrubs were growing in the courts as they grew on the hills. The gates had burned. The priests’ rooms lay in ruins. At the sight of the altar the people tore their clothes, threw ashes on their heads and fell face down. They sounded the trumpets and cried to Heaven.",
           "1:4"
         ],
         [
-          "The victory was not final",
-          "The lamps burned, but a foreign garrison still held its citadel above the Temple, and the empire that had persecuted Judea still had armies. Judah would not live to see Jewish independence. His brothers would spend twenty more years fighting and bargaining for it. The moment we celebrate each winter was neither the beginning of their struggle nor its end.",
+          "The stones on the mountain",
+          "The priests built a new altar and lit the lamps. They left the stones of the old altar in a place on the mountain where they could stay until a prophet told them what to do with them. On the twenty-fifth of Kislev they brought the first sacrifice on the new altar.",
           "1:4"
         ],
         [
-          "Greek was not the enemy",
-          "This is the story of the Maccabim and their refusal to let Jewish life be erased. Honoring them does not require hiding their mistakes. Nor does it require despising Greek culture. A Jewish merchant could bargain in Greek; a Jewish scholar could read a Greek book. The line was crossed when a king tried to force Jews to abandon the covenant. Remember that line. One day the brothers' own power will be measured against it."
+          "Jerusalem before the war",
+          "The story begins generations earlier, with Alexander of Macedon. First Maccabees opens with his conquests and the kings who took his place. Second Maccabees opens its account in Jerusalem, where a dispute over the Temple treasury reached one of those kings.",
+          "1:1",
+          "2:3"
         ],
         [
-          "Three witnesses",
-          "Three voices tell this story, and they do not say the same thing. First Maccabees, written by an admirer of the Hasmonean family, follows the campaigns. Second Maccabees, condensed from a lost work by Jason of Cyrene, dwells on the Temple, the martyrs and divine justice. The Babylonian Talmud, centuries later, asks a simpler question, why eight days, and answers with a jar of oil. None is a transcript. Each remembers what it believed mattered most. Where they differ, we will say so.",
-          "talmud"
-        ],
-        [
-          "Two clocks",
-          "Eight nights. A quarter-century of war. Hanukkah keeps both measures of time. A child can count candles without knowing a single king's name. But the light was paid for by people who endured persecution and kept fighting long after the lamps were lit. The festival outlived the dynasty the revolt created. That is the first clue to what it truly celebrates."
-        ],
-        [
-          "Books outside the Bible",
-          "The fullest accounts of the revolt are not in the Tanakh. The Books of Maccabees survived in Greek, outside the Jewish canon, while Jewish memory carried the story through prayer, the Talmud and the Scroll of Antiochus. Yet these are Jewish books about Jewish things: Israel, its law, its Temple, its survival. We read them as what they are: witnesses.",
-          "posenrev"
-        ],
-        [
-          "Before we begin",
-          "Judea is the land. The Seleucids are the dynasty that ruled it from Antioch. The Hasmoneans are the family of Mattathias; Maccabee was Judah's byname, later given to the whole movement. And watch the word freedom. It will change its meaning three times: first the freedom to keep the Torah, then the freedom to worship in the Temple, and only at the end, the freedom to rule.",
-          "oxford"
+          "The two books",
+          "First Maccabees follows the family of Mattathias from the decrees through Simon’s death and John’s succession. Second Maccabees, an abridgment of a five-volume work by Jason of Cyrene, tells of the sanctuary and the war through the defeat of Nicanor.",
+          "1:16",
+          "2:2",
+          "2:15"
         ]
       ],
       "quote": [
@@ -53,32 +43,29 @@
       ],
       "refs": [
         "1:4",
-        "2:10",
-        "talmud",
-        "mendels",
-        "posenrev",
+        "1:1",
+        "2:3",
+        "1:16",
         "2:2",
-        "oxford"
+        "2:15",
+        "alhanissim"
       ],
       "people": [],
       "direction": {
         "tone": "ember",
         "shots": {
           "0": "temple",
-          "1": "flame",
-          "4": "candles"
+          "1": "flame"
         },
         "pauses": [
           0,
-          1,
-          6
+          1
         ],
         "quick": [],
         "lead": "flame",
         "leadRaster": "temple",
         "rasterShots": {
-          "0": "altar-rebuilding",
-          "4": "oil-lamp"
+          "1": "altar-rebuilding"
         }
       }
     },
@@ -87,41 +74,22 @@
       "title": "Alexander’s Shadow",
       "date": "332–175 BCE",
       "art": "empire",
-      "hook": "Alexander was dead. Judea lay between the kingdoms that survived him.",
+      "hook": "After Alexander, his officers put on crowns.",
       "panels": [
         [
-          "The world after Alexander",
-          "Before Antiochus, there was Alexander. He swept away the Persian Empire and died in Babylon in 323 BCE, leaving no heir able to hold what he had taken. His generals carved it up. The Ptolemies took Egypt; the Seleucids took Syria and Mesopotamia. Between them lay a small hill country with an ancient faith. Judea's fate was now bound to two rival royal houses.",
+          "The kings after Alexander",
+          "Alexander son of Philip defeated Darius, king of Persia. In First Maccabees, he divides his kingdom among the men raised with him when he knows he is dying. Each rules in his own place, and after his death they put on crowns. Their sons reign after them. From among them comes Antiochus Epiphanes, who had been a hostage in Rome.",
           "1:1"
         ],
         [
-          "A common language",
-          "Walk through a Hellenistic market. Traders, officials and teachers need a shared tongue, and across the eastern Mediterranean it was Greek. Jews spoke it too; in Alexandria the Torah itself was translated into Greek. A Jerusalem merchant could haggle in Greek and be home before Shabbat. Speaking the empire's language did not make anyone the Torah's enemy. The pull of the wider world was real. So were the boundaries of Jewish life.",
-          "posen"
-        ],
-        [
-          "The machine behind the king",
-          "Behind the king's face on a coin stood a vast machine: soldiers to pay, commanders to appoint, horses to feed, garrisons to supply, local elites to keep loyal. The royal army could field trained infantry, cavalry, even elephants. Yet from a Judean hilltop the king looked stronger than he was. His treasury was always stretched, and the hills were never easy to rule from far away."
-        ],
-        [
-          "The fault line",
-          "Foreign kings were nothing new to Judea. Around 198 BCE, Antiochus III took it from the Ptolemies. A change of master did not require a Jewish family to give up Shabbat or a priest to leave his altar. The arrangement could last as long as the king respected the ancestral law. The question that would tear Judea apart was what would happen when loyalty to the king and loyalty to God could no longer live together.",
-          "posen"
-        ],
-        [
-          "A new court to please",
-          "For Jerusalem's leading families, a new dynasty meant a new court to please. A shift in the balance of power could bring a new governor, a new tax, or a different king confirming the high priest. To keep their places, these families had to win royal favor while defending the institutions that gave them standing. In time, the competition for that favor would set them against one another. The struggle for the priesthood began before the struggle against the king.",
+          "The proposed covenant",
+          "Some Israelites urged their neighbors in Judea to make a covenant with the peoples around them. In their telling, separation had brought them trouble. They obtained the king’s permission to follow foreign customs, built a gymnasium in Jerusalem and disguised their circumcision. First Maccabees calls this an abandonment of the holy covenant.",
           "1:1"
         ],
         [
-          "An empire in your palm",
-          "Hold a Hellenistic silver coin. Its portrait and titles carry the king's authority farther than he could ever travel; sometimes the image links him to a god. A coin cannot tell us what a Judean farmer believed. But it is real, and it sets the Hanukkah story where it happened: in a world of taxes, mints and imperial officials.",
-          "metseleucid"
-        ],
-        [
-          "Two ideas of the good life",
-          "A Greek teacher might ask what makes a person virtuous or a city just. Greek thinkers argued among themselves, as Jewish thinkers did. But Greek cities also honored kings who claimed kinship with the gods. The Torah stood on a different foundation: the covenant was not a king's gift, and no king could revoke it. The coming conflict was not between thinkers and believers. It was about the limits of a ruler's power, and a people's right to remain itself.",
-          "posenrev"
+          "Seleucus and the offerings",
+          "Before Antiochus Epiphanes, his brother Seleucus ruled. Second Maccabees says kings honored Jerusalem and sent gifts to the sanctuary. Seleucus paid for its sacrifices from his own revenues. Onias was high priest, and the city was at peace.",
+          "2:3"
         ]
       ],
       "quote": [
@@ -134,11 +102,7 @@
       "refs": [
         "1:1",
         "2:3",
-        "oxford",
-        "deut",
-        "posen",
-        "metseleucid",
-        "posenrev"
+        "deut"
       ],
       "people": [
         "alexander",
@@ -149,71 +113,76 @@
         "shots": {
           "0": "empire",
           "1": "city",
-          "2": "coin",
-          "4": "city",
-          "5": "coin"
+          "2": "coin"
         },
         "pauses": [
-          0,
-          5
+          0
         ],
         "quick": [
-          2,
-          3
+          2
         ],
         "lead": "empire",
         "leadRaster": "seleucid",
         "rasterShots": {
-          "1": "hellenistic-market",
-          "4": "jerusalem",
-          "5": "royal-coin"
+          "1": "hellenistic-market"
         }
       }
     },
     {
       "id": "division",
       "title": "Jerusalem Divided",
-      "date": "175–171 BCE",
+      "date": "Before the persecution",
       "art": "city",
-      "hook": "Before the king attacked Jewish worship, Jerusalem was already fighting over its future.",
+      "hook": "Onias, Jason and Menelaus hold the high priesthood in turn.",
       "panels": [
         [
-          "The high priest",
-          "At the heart of Jerusalem stood the Temple, and at its heart the high priest. He served at the altar, guarded the sanctuary, and spoke for the people before the king. The Temple treasury held real wealth. Whoever wore the high priest's robes held power as well as holiness, so a quarrel over the robes could become a quarrel over who governed Judea."
+          "What was in the treasury",
+          "Under King Seleucus, Simon, an official of the Temple, quarreled with the high priest Onias and told the governor that the treasury held more than the sacrifices required. The king sent Heliodorus to seize it. Onias told Heliodorus that it held deposits for widows and orphans and property belonging to Hyrcanus son of Tobias. People had entrusted their goods to the sanctuary for safekeeping.",
+          "2:3"
         ],
         [
-          "Jason's bargain",
-          "Jason wanted his brother Onias's office. According to Second Maccabees, he bought it, promising the king large payments. He brought a plan with it: to remake Jerusalem on the model of a Greek city, beginning with a gymnasium and the right to enroll Jerusalem's citizens as Antiochenes. For an ambitious young man of good family, the new order offered status, friends and a path to the court; refusing it might close doors. Its opponents did not object to learning. They asked whether the new civic identity would demand what the covenant forbade.",
+          "The horse at the treasury",
+          "On the day Heliodorus came for the money, the priests lay before the altar in their vestments. Women in sackcloth filled the streets, and girls crowded at doors, walls and windows, stretching their hands toward heaven. Second Maccabees says a horse with a fearsome rider struck Heliodorus, and two young men beat him until his attendants had to carry him out. They asked Onias to pray for him. Onias made an offering, Heliodorus recovered and returned to the king without the treasure.",
+          "2:3"
+        ],
+        [
+          "Send your enemy",
+          "Heliodorus had come with bodyguards and attendants. He went back to the king telling what had happened to him. When Seleucus asked whom he should send to Jerusalem next, Heliodorus told him to send an enemy or a man who wanted his throne, if he had anyone whose life he could afford to lose. The God who dwelt in heaven, he said, watched over that place.",
+          "2:3"
+        ],
+        [
+          "Jason buys the priesthood",
+          "When Antiochus took the throne, Jason offered him 360 talents of silver, another eighty from a separate revenue, and a further 150 for permission to establish a gymnasium and enroll Jerusalemites as Antiochenes. The king gave him the high priesthood in place of his brother Onias. Second Maccabees says priests hurried away from the altar for the games. Yet when Jason sent money to Tyre for a sacrifice to Heracles, his own envoys objected to spending it that way. The money went toward ships.",
           "2:4"
         ],
         [
-          "Money for Heracles",
-          "Second Maccabees tells a revealing story. When games were held at Tyre in honor of Heracles, Jason sent envoys from Jerusalem with three hundred silver drachmas for the sacrifice. The envoys could not bring themselves to spend it that way. They asked that it go to building ships instead. Even among the reformers, some lines were not easily crossed.",
+          "The torches at the gate",
+          "When Apollonius son of Menestheus went to Egypt for the coronation of Ptolemy Philometor, Antiochus learned that Ptolemy was hostile to him. He went to Joppa and from there to Jerusalem. Jason and the city received him by torchlight and with shouts of welcome. The king went on to Phoenicia. Within three years of his appointment, Jason would be driven out of the city himself.",
           "2:4"
         ],
         [
-          "Menelaus outbids him",
-          "Jason's triumph did not last. Menelaus offered the king more money and took the office. Second Maccabees ties what followed to plundered Temple vessels and the murder of Onias. The author is a partisan, but his question cuts deep: if holiness can be bought, what is it worth? A priest who owes his office to the king's price will find it hard to refuse the king's next demand.",
+          "Menelaus outbids Jason",
+          "Three years later Jason sent Menelaus to the king on business. Menelaus offered three hundred talents more than Jason for the priesthood and returned with the appointment. Jason fled to Ammon. Menelaus failed to pay what he had promised. When the king summoned him, he left his brother Lysimachus in charge in Jerusalem.",
           "2:4"
         ],
         [
-          "Many ways of being a Jew",
-          "Jerusalem was not divided into the faithful and the traitors. A Greek name did not prove its owner had abandoned Judaism, and the gymnasium was something Jews could argue about. Being forced to sacrifice to another god was something else entirely. That was the boundary: Israel's God was not one deity among many, to be honored or replaced at a king's command. The revolt grew from a community that disagreed with itself, not one that thought with a single mind.",
-          "honigman"
-        ],
-        [
-          "More than an exercise hall",
-          "The gymnasium was not just a place to train. It was the doorway to Greek civic life: education, honor, belonging. Second Maccabees describes priests leaving the altar to hurry to the games. We do not hear the reformers' side; their words are lost. We hear an author who believed the Temple was the center of Jerusalem's life, and who watched a new prestige draw people away from it.",
+          "The death of Onias",
+          "Onias learned that Menelaus had taken gold vessels from the sanctuary and rebuked him from a place of refuge at Daphne. Menelaus persuaded Andronicus to kill him. Andronicus offered his hand and swore an oath to draw Onias out, then murdered him. Jews and Greeks protested to Antiochus. Second Maccabees says the king wept for Onias and had Andronicus killed at the place where he had shed his blood.",
           "2:4"
         ],
         [
-          "The priest who could not be bought",
-          "Against the men who bought the office, Second Maccabees sets Onias III: a guardian of the sanctuary who resisted the plunder of its treasures, and was murdered for it. Years later, the same book says, Judah dreamed of Onias praying for the Jewish people. The author joins the dead priest to the living commander. Each, in his own way, defended Israel.",
-          "2:15"
+          "Ashes at the treasury",
+          "When word spread in Jerusalem that Lysimachus was taking sacred vessels, a crowd gathered. He sent armed men against them. The crowd seized stones, sticks and handfuls of ashes and drove his men off. Lysimachus was killed beside the treasury. Three delegates from the elders brought charges against Menelaus at Tyre, but Menelaus bribed a courtier and the king condemned the delegates. People in Tyre paid for their burial.",
+          "2:4"
         ],
         [
-          "The king's favor and God's law",
-          "The kings held one lever over the Temple: they confirmed its high priest. Jason and Menelaus showed how far that lever could move. Ancient Judea knew no separation of religion and state. Still, the king had not made the covenant, and a priest he appointed remained bound by duties he could not cancel. That gap between two kinds of authority was about to become a chasm. Jerusalem's quarrel was about to meet the full force of the empire.",
+          "Jason comes back with a thousand men",
+          "A false report that Antiochus had died reached Jason. He brought about a thousand men against Jerusalem, and Menelaus fled into the citadel. Jason slaughtered his fellow citizens but failed to recover the priesthood. He fled again and died in Sparta, where he had hoped to find refuge. Second Maccabees says that the man who had left so many without burial was himself left unmourned and unburied.",
+          "2:5"
+        ],
+        [
+          "The appeal to the king",
+          "Onias had once gone to Seleucus to ask him to intervene when the quarrel with Simon brought violence into the city. Before the matter was settled, Seleucus died and Antiochus took the throne. Under Antiochus the same court to which Onias had appealed gave away the priesthood first to one man and then to another.",
           "2:4"
         ]
       ],
@@ -225,12 +194,10 @@
         "exodus"
       ],
       "refs": [
+        "2:3",
         "2:4",
-        "1:1",
-        "exodus",
-        "posen",
-        "honigman",
-        "2:15"
+        "2:5",
+        "exodus"
       ],
       "people": [
         "onias",
@@ -241,29 +208,25 @@
         "tone": "stone",
         "shots": {
           "0": "temple",
-          "1": "crown",
-          "3": "coin",
-          "4": "city",
-          "5": "city",
-          "6": "temple"
+          "3": "crown",
+          "5": "coin",
+          "6": "city"
         },
         "pauses": [
-          3,
-          4,
-          7
+          5,
+          6,
+          9
         ],
         "quick": [
           1,
-          3
+          5
         ],
         "lead": "city",
         "leadRaster": "jerusalem",
         "rasterShots": {
           "0": "temple-treasury",
-          "1": "jason-negotiation",
-          "3": "menelaus-coins",
-          "4": "covenant-debate",
-          "5": "gymnasium",
+          "3": "jason-negotiation",
+          "5": "menelaus-coins",
           "6": "onias-court"
         }
       }
@@ -273,46 +236,56 @@
       "title": "The Tyrant",
       "date": "170–167 BCE",
       "art": "crown",
-      "hook": "The dispute became persecution.",
+      "hook": "Antiochus plunders Jerusalem and forbids the ancestral laws.",
       "panels": [
         [
-          "A circle in the sand",
-          "Antiochus IV Epiphanes became king in 175 BCE. In 168 he invaded Egypt and was near Alexandria when a Roman envoy, Popillius Laenas, handed him the Senate's demand to withdraw. Polybius tells how the Roman drew a circle in the sand around the king and told him to answer before he stepped out of it. Antiochus yielded. The king who would terrify Judea answered to Rome. It is tempting to say he carried his humiliation to Jerusalem. The evidence cannot prove it.",
-          "polybius"
-        ],
-        [
-          "Violence in Jerusalem",
-          "Then a rumor: Antiochus was dead. Jason, the ousted high priest, tried to seize the city. The rumor was false. Second Maccabees says the king took the upheaval for rebellion and answered with slaughter, then entered the Holy of Holies, guided by Menelaus, and carried off its sacred vessels. A rivalry over the priesthood had become a catastrophe for people who had never wanted the office.",
+          "Forty days over Jerusalem",
+          "Before the news of the king’s supposed death, Second Maccabees says riders were seen in the air over Jerusalem for forty days. Their armor flashed and they charged one another with lances and drawn swords. The people prayed that the sight would be a sign of good. When Jason came with his men, those he cut down were people of his own city.",
           "2:5"
         ],
         [
-          "Kislev, 167 BCE",
-          "On the fifteenth of Kislev, First Maccabees records, the king's men set up an abomination of desolation on the altar of the Temple. On the twenty-fifth, the first pagan sacrifice was offered there. Remember that date. Three years later, on the twenty-fifth of Kislev, the altar would be dedicated again. Hanukkah answers a desecration on its own anniversary.",
+          "The king enters the sanctuary",
+          "Antiochus heard of Jason’s attack and took it for a revolt. He came from Egypt and ordered his soldiers to kill people in the streets and in their homes, including women and children. Second Maccabees says Menelaus led him into the sanctuary. First Maccabees names what the king carried away: the gold altar, the lampstand, the table for the bread, the curtain, the vessels and the hidden treasure.",
+          "2:5",
           "1:1"
         ],
         [
-          "The decrees",
-          "Now a king's order reached villages that had never seen his palace. Torah scrolls were burned. Sacrifices forbidden by Jewish law were demanded. Shabbat, circumcision and the festivals were banned, and the Temple itself was defiled. This was not a new tax or a new governor. It struck at the bond between Israel and its God. To obey the king, a Jew now had to break a law older than his kingdom.",
+          "Peaceable words",
+          "First Maccabees says a royal officer came later, spoke peaceably and attacked when the city trusted him. His men burned houses, tore down walls, and carried off women and children. They walled and stocked the citadel in the City of David. In Second Maccabees, Apollonius waits for Shabbat to strike. Judah escapes with nine others and lives on wild plants in the hills to avoid defilement.",
+          "1:1",
+          "2:5"
+        ],
+        [
+          "The king’s orders",
+          "The king ordered the people to give up their ancestral laws. The letters forbade offerings at the Temple and ordered the profanation of Shabbat and festivals, the sacrifice of pigs and the abandonment of circumcision. Anyone who refused was to die. Inspectors went from town to town. Scrolls of the Torah were torn up and burned, and possession of a scroll could cost a person their life.",
+          "1:1"
+        ],
+        [
+          "The altar in Kislev",
+          "On the fifteenth of Kislev the desolating sacrilege was set up on the altar. On the twenty-fifth, sacrifices were offered on the altar erected over it. Second Maccabees says the Jerusalem sanctuary was called the Temple of Olympian Zeus and the sanctuary on Mount Gerizim was also renamed. Jews were made to attend the king’s monthly birthday sacrifices and to wear ivy in the procession for Dionysus.",
+          "1:1",
           "2:6"
         ],
         [
-          "What could a family do?",
-          "Picture a family hearing the decrees. It could comply, hide, flee or refuse, and every choice had a price. Flight could cost a livelihood; staying could cost a life. And faith could not simply retreat into private feeling, because Jewish life had never been only private."
+          "The women and their children",
+          "First Maccabees says women who had circumcised their sons were put to death, their infants hung around their necks, and their households and the people who had circumcised the children attacked. Second Maccabees tells of two women paraded through Jerusalem with their babies fastened to them and thrown from the wall.",
+          "1:1",
+          "2:6"
         ],
         [
-          "The law inside the home",
-          "A scroll could be seized. Observance could be hidden. But what could replace the covenant itself? Shabbat shaped the week; circumcision bound one generation to the next; the dietary laws made every meal an act of faithfulness. The king was not threatening one ceremony in one building. He was threatening whether parents could hand their way of life to their children.",
+          "Jerusalem emptied",
+          "The citadel became a storehouse for goods taken from Jerusalem and a place from which the garrison could attack people near the sanctuary. First Maccabees says Jerusalem’s inhabitants fled until the city was strange to those born in it. Feasts became days of mourning. The book remembers even the bridegroom and the bride in her chamber lamenting after the plunder.",
           "1:1"
         ],
         [
-          "Daniel's vision",
-          "The Book of Daniel speaks in another voice. Many historians link parts of it to this crisis. Daniel does not list battles or officials. It sets the suffering of the sanctuary inside a vision of history itself: empires rise and fall, and God's sovereignty outlasts them all. A king who claimed power over worship had reached for something no king could create, and none could destroy.",
-          "daniel"
+          "Those who refused",
+          "Incense was burned in the streets and at the doors of houses. The king’s officers enforced the decrees city by city and month by month. Some Israelites joined them. Others hid wherever they could or chose to be put to death before eating unclean food and profaning the covenant.",
+          "1:1"
         ],
         [
-          "A cruelty that made rebels",
-          "Why did Antiochus do it? Historians still argue: religious policy, local unrest, an empty treasury, or all three at once. But the effect is not in doubt. A quarrel among Jerusalem's elite now threatened every ordinary Jew, and people with no stake in the priesthood suddenly had every reason to defend their inherited way of life. Persecution gave resistance a cause larger than any office. Some would answer with the sword. Others, with no army at all, would answer by refusing.",
-          "honigman"
+          "In the caves",
+          "Second Maccabees tells of people who went into caves to keep Shabbat in secret. Their hiding place was reported to Philip. They were burned together, having refused to defend themselves on the day they held holy.",
+          "2:6"
         ]
       ],
       "quote": [
@@ -323,14 +296,10 @@
         "leviticus"
       ],
       "refs": [
-        "1:1",
         "2:5",
+        "1:1",
         "2:6",
-        "oxford",
-        "leviticus",
-        "honigman",
-        "polybius",
-        "daniel"
+        "leviticus"
       ],
       "people": [
         "antiochus",
@@ -339,27 +308,23 @@
       "direction": {
         "tone": "crimson",
         "shots": {
-          "0": "crown",
           "3": "broken",
-          "4": "city",
-          "5": "flame"
+          "7": "flame"
         },
         "pauses": [
-          3,
           4,
-          7
+          5,
+          8
         ],
         "quick": [
-          1,
-          3
+          2,
+          4
         ],
         "lead": "crown",
         "leadRaster": "antiochus",
         "rasterShots": {
           "3": "royal-decree",
-          "4": "family-meal",
-          "5": "protecting-scroll",
-          "0": "rome-envoy"
+          "7": "protecting-scroll"
         }
       }
     },
@@ -368,36 +333,38 @@
       "title": "Death Before Apostasy",
       "date": "167 BCE",
       "art": "broken",
-      "hook": "Some resisted without ever lifting a sword.",
+      "hook": "Eleazar the scribe, a mother and her seven sons.",
       "panels": [
         [
-          "Eleazar the scribe",
-          "Eleazar was ninety, a respected teacher of the law. Ordered to eat pork, he refused. Friends who pitied him offered a way out: bring meat that was permitted, and only pretend. He could live and break no law. Eleazar refused that too. If an old man pretended, he said, the young would think he had abandoned the Torah, and learn that faith is a costume. He would not teach that lesson with his last act. He would leave the young, he said, a noble example of how to die willingly for the holy laws. He died under the blows.",
+          "Eleazar spits out the meat",
+          "Eleazar, a ninety-year-old scribe, had his mouth forced open to make him eat pork. He spat it out. Men who had known him a long time took him aside and offered to let him bring meat he could lawfully eat and pretend it came from the sacrifice. Eleazar said the young would hear that he had gone over to foreign customs at ninety. As he died under the blows, he said God knew both the pain in his body and the willingness with which he bore it.",
           "2:6"
         ],
         [
-          "A mother and seven sons",
-          "The next chapter turns from an old scholar to a family: seven brothers and their mother, each commanded to eat forbidden food, each refusing. The Greek book never names her. Later Jewish memory keeps her too, in a related story in the Talmud and in retellings that call her Hannah. There is no last-minute rescue here. There is only a declaration: the king's power ends where a human soul begins.",
+          "The first brother",
+          "A mother and seven sons were seized and whipped to make them eat pork. The eldest said they were ready to die before abandoning the laws of their fathers. The king had pans and cauldrons heated. He ordered the boy’s tongue cut out, his scalp stripped, and his hands and feet cut off in front of his family. He was put into the pan alive. As the smoke rose, his mother and brothers urged one another to stand firm, recalling the words of Moses that God would have compassion on His servants.",
           "2:7"
         ],
         [
-          "Go and tell Abraham",
-          "The Talmud tells its own version, in Gittin 57b. Six sons have died. The youngest is about to follow. His mother takes him in her arms and says: Go and tell your father Abraham, you bound one altar; I bound seven altars. Abraham's test was stopped at the last moment. Hers was not. The rabbis did not soften the story. They placed it beside the founding story of Jewish faith and let it speak.",
-          "gittin"
-        ],
-        [
-          "Beyond the king's reach",
-          "The brothers speak to the king of the Creator who gave them life and will restore it. Second Maccabees gives this hope of resurrection a place it holds nowhere in First Maccabees, which follows armies and kings. One book asks how Israel's defenders acted in the world. The other asks what faith means when there is no escape. The mother's words to her youngest son are among the hardest in the book: look at the heavens and the earth, and know that God did not make them out of things that existed. The One who made the world from nothing can give life again. Her words promise no safety. They point beyond the court and beyond death. The persecutor, the author insists, does not have the last word.",
+          "What the king could take",
+          "As the second brother died, he told the king that the ruler of the world would raise them to life because they had died for His laws. The third held out his hands and put out his tongue when ordered. He had received them from Heaven, he said, and hoped to receive them again. The fourth said he hoped for resurrection and that the king had no such hope. The fifth warned the king that God had not abandoned His people. The sixth said that they were suffering for their own sins and that the king would still have to answer for what he had done.",
           "2:7"
         ],
         [
-          "Courage is not a verdict on others",
-          "Eleazar's choice was his own. It is not a standard for judging those who, in terror, found a way to survive. The author chose extraordinary examples of faithfulness to show how grave the persecution was. And they matter because the covenant belonged to people with no office and no army. A commander could defend a town; the reason to defend it was the people who lived there. A Hanukkah that remembered only the victors would be a smaller festival."
+          "Nine months and three years",
+          "The king promised the youngest wealth and a place among his friends if he would abandon his fathers’ laws. When the boy refused, the king asked his mother to reason with him. She leaned close and spoke in their own language. She had carried him nine months, nursed him three years and brought him up to that day. She asked him to look at heaven and earth and remember that God had made them from nothing. She asked him to meet death as his brothers had, so that in God’s mercy she might receive him back with them.",
+          "2:7"
         ],
         [
-          "The ones who survived",
-          "Not every act of resistance became a story. First Maccabees tells of people fleeing Jerusalem for the wilderness. Others surely hid relatives, or kept the commandments in secret. Jewish continuity needed martyrs who would not surrender the faith, and it needed the living who would carry it forward. In the hills of Judea, a third kind of resistance was about to begin.",
-          "1:2"
+          "The youngest answers",
+          "Before she had finished, the boy asked what the king’s men were waiting for. He would obey the law given through Moses. He prayed that God would have mercy on his people and that the wrath against them would end with him and his brothers. The king, enraged, treated him more cruelly than the others. Their mother died last. Second Maccabees gives the mother and all seven sons no names.",
+          "2:7"
+        ],
+        [
+          "The writer’s prayer for Israel",
+          "Second Maccabees asks its readers to take the persecution as discipline. Even when God disciplines His people, the writer says, He does not withdraw His mercy or abandon them. When Judah and his companions gather in the villages, they ask God to hear the blood crying from the ground and to remember the infants who were killed.",
+          "2:6",
+          "2:8"
         ]
       ],
       "quote": [
@@ -410,9 +377,8 @@
       "refs": [
         "2:6",
         "2:7",
-        "psalm",
-        "gittin",
-        "1:2"
+        "2:8",
+        "psalm"
       ],
       "people": [
         "scribe",
@@ -443,37 +409,43 @@
       "title": "The Fire of Modi’in",
       "date": "167–166 BCE",
       "art": "hills",
-      "hook": "A priest refused. Then he became an outlaw.",
+      "hook": "The king’s officers come to Modi’in to demand a sacrifice.",
       "panels": [
         [
-          "Mattathias",
-          "In the town of Modi'in lived a priest named Mattathias and his five sons. The king's officers came and demanded sacrifice. Mattathias refused: even if every nation in the king's realm obeys him, I and my sons and my brothers will live by the covenant of our ancestors. When another Jew stepped forward to comply, Mattathias killed him at the altar, killed the royal officer with him, and tore the altar down. First Maccabees praises his zeal and likens him to Phinehas. The revolt began in defiance of a king, and also with a Jew killing a Jew. Honest memory holds both.",
+          "Five sons in Modi’in",
+          "Mattathias, son of John and grandson of Simeon, was a priest of the house of Joarib who lived at Modi’in. His sons were John called Gaddi, Simon called Thassi, Judah called Maccabee, Eleazar called Avaran, and Jonathan called Apphus. When word came of what had been done to Jerusalem, Mattathias and his sons tore their clothes and put on sackcloth.",
           "1:2"
         ],
         [
-          "Shabbat in the wilderness",
-          "Let everyone who is zealous for the law and stands by the covenant come out after me! he cried. The family fled to the hills, leaving everything behind, and others followed. Then came a terrible test. Royal troops attacked a band of fugitives on Shabbat, and they would not lift a hand to defend themselves. About a thousand died. Mattathias and his followers decided: if attacked on Shabbat, they would fight. Otherwise there would soon be no Jews left to keep it. This was not a rejection of Shabbat. It was a ruling made to preserve the people who keep it: an early chapter in the long Jewish insistence that the law is given to live by.",
+          "The lament of Mattathias",
+          "Mattathias asked why he had been born to see the holy city given up to her enemies. He spoke of the vessels carried away, children killed in the streets and young men fallen to the sword. Jerusalem, he said, had gone from freedom to slavery. The sanctuary had been their glory. He asked his sons what they had left to live for.",
           "1:2"
         ],
         [
-          "A coalition, not a family",
-          "The family was not alone. Others joined, among them the group First Maccabees calls the Hasideans, the pious. The book praises their zeal, and also records that the rebels forcibly circumcised the boys they found uncircumcised (1 Maccabees 2:46). That is not freedom of conscience, and it should not be dressed up as one. The movement united people devoted to the covenant. It did not unite them on who might enforce it, or on what peace should look like.",
+          "At the altar",
+          "The king’s officers called on Mattathias to sacrifice first. They offered him silver, gold and a place among the king’s friends. Mattathias answered that he and his sons and brothers would walk in their fathers’ covenant. As he finished speaking, a Jew stepped forward to offer the sacrifice. Mattathias killed him on the altar, killed the king’s officer, and tore the altar down. First Maccabees compares him to Phinehas. He called out for everyone zealous for the law and the covenant to follow him. He and his sons left all they owned in the town and fled to the hills.",
           "1:2"
         ],
         [
-          "No way back",
-          "First Maccabees says Mattathias left behind everything he owned. Think of what flight meant: harvests abandoned, elders and children on the move, every ordinary arrangement of life undone. The book gives only glimpses of the people who fed and sheltered the rebels. Their names are lost. The revolt was theirs too.",
+          "The caves on Shabbat",
+          "Families had fled into the wilderness with their children and livestock. The king’s troops found them and attacked on Shabbat. The fugitives would not throw a stone or block the mouths of their hiding places. They called heaven and earth to witness that they were being killed unjustly. First Maccabees says about a thousand people died, with their livestock. Mattathias and his companions mourned them and resolved to defend themselves if attacked on Shabbat.",
+          "1:2"
+        ],
+        [
+          "The men who joined him",
+          "The Hasideans, men devoted to the law, joined Mattathias. So did others escaping persecution. They struck their Jewish opponents, some of whom fled to the king’s side. They tore down altars across the country and forcibly circumcised the uncircumcised boys they found.",
           "1:2"
         ],
         [
           "The last testament",
-          "Mattathias did not live to see Jerusalem. On his deathbed, First Maccabees says, he reminded his sons of those who had kept faith before them: Abraham tested, Joseph in Egypt, David, Elijah, Daniel among the lions. They were not the founders of Israel's covenant. They were its heirs, and heirs answer for what they pass on. He named Simon their counselor and Judah their commander. Then he died, and left a question: could a movement born of one man's refusal survive him?",
+          "As Mattathias lay dying, he called his sons to give their lives for the covenant. He named Abraham tested, Joseph in distress, Phinehas zealous for the priesthood, Joshua and Caleb, David and Elijah, the three men in the furnace, and Daniel among the lions. He told them to heed Simon as a man of counsel and to take Judah as their commander. His sons buried him with his fathers at Modi’in, and Israel mourned him.",
           "1:2"
         ],
         [
-          "Five sons",
-          "John, Simon, Judah, Eleazar, Jonathan. First Maccabees names them together; their paths would part. Judah would win the battles. Jonathan would win the negotiations. Simon would win the state. Not one of them would die in peace. For now, they had nothing but a cause.",
-          "1:2"
+          "The burial at Modi’in",
+          "Mattathias blessed his sons. They buried him in the tomb of their ancestors at Modi’in. First Maccabees says all Israel mourned him. Judah rose in his place, and all his brothers went with him.",
+          "1:2",
+          "1:3"
         ]
       ],
       "quote": [
@@ -485,6 +457,7 @@
       ],
       "refs": [
         "1:2",
+        "1:3",
         "exodus",
         "greek2"
       ],
@@ -509,27 +482,26 @@
         "tone": "earth",
         "shots": {
           "0": "hills",
-          "1": "road",
-          "4": "shield",
-          "5": "shield",
-          "3": "camp"
+          "2": "road",
+          "3": "camp",
+          "5": "shield"
         },
         "pauses": [
           0,
-          1,
-          4
+          2,
+          5
         ],
         "quick": [
           0,
-          2
+          3
         ],
         "lead": "hills",
         "leadRaster": "mattathias",
         "rasterShots": {
-          "0": "modiin-refusal",
-          "4": "mattathias-testament",
-          "5": "five-brothers",
-          "3": "judean-refugees"
+          "0": "five-brothers",
+          "2": "modiin-refusal",
+          "3": "judean-refugees",
+          "5": "mattathias-testament"
         }
       }
     },
@@ -538,26 +510,27 @@
       "title": "The Hammer",
       "date": "166–165 BCE",
       "art": "shield",
-      "hook": "The priest's son inherited an uprising, not an army.",
+      "hook": "Judah succeeds Mattathias.",
       "panels": [
         [
-          "The Hammer",
-          "The third son became the commander. First Maccabees greets Judah with a poem: he was like a lion in his deeds, like a lion cub roaring for prey. The name Maccabee is often linked to the word for hammer. Jewish tradition also reads it as the initials of Mi chamocha ba'elim Adonai: Who is like You among the mighty, O Lord? No one can say for certain which is right. Both fit.",
-          "1:3"
-        ],
-        [
-          "Gathering the faithful",
-          "Second Maccabees remembers how it began: Judah and his companions slipping quietly into the villages, calling on their kinsmen and on everyone who had held fast to Judaism, until they had about six thousand. No treasury, no fortress, no royal title. Only people who had decided that some things were worth more than safety.",
+          "Judah takes command",
+          "Judah took his father’s place, and his brothers and his father’s followers fought alongside him. First Maccabees likens him to a lion roaring for prey. He welcomed those who were near destruction, pursued his opponents through the towns of Judea and burned those the book calls the oppressors of his people. Second Maccabees says he and his companions went secretly through the villages, gathering relatives and others who had stayed faithful to the law.",
+          "1:3",
           "2:8"
         ],
         [
-          "Apollonius' sword",
-          "His first recorded victory was over a royal commander named Apollonius, who fell in the fighting. Judah took his sword and fought with it for the rest of his life. The detail is small. The symbolism is not: the weapon of empire had passed into the hands of Israel's defender. The priest's son had become a commander.",
+          "The prayer before the campaigns",
+          "Second Maccabees says about six thousand gathered around Judah. They prayed for their people, for the sanctuary and for the city that was being destroyed. The book says that once Judah had assembled his men, the enemy could no longer withstand him, for God’s wrath had turned to mercy.",
+          "2:8"
+        ],
+        [
+          "Apollonius’ sword",
+          "Apollonius brought a force from Samaria. Judah went out to meet him and killed him. The survivors fled, and Judah took Apollonius’ sword from the spoils. First Maccabees says he fought with it for the rest of his life.",
           "1:3"
         ],
         [
-          "Beth Horon",
-          "Next came Seron, a commander of the Syrian army, up the steep ascent of Beth Horon. Judah's men were few, hungry and afraid. How can so few fight so many? they asked. Judah answered that victory does not depend on the size of an army; strength comes from Heaven. They won. The ancient numbers should not be taken at face value, and the odds remained badly unequal. But a band of fugitives could no longer be dismissed as a local disturbance.",
+          "Hungry men at Beth Horon",
+          "Seron came looking for a victory that would make his name at court. Judah’s men saw the size of his force and asked how so few could fight it when they were faint from fasting. Judah told them that strength came from Heaven, that the enemy had come to destroy their families and take their goods, and that they fought for their lives and their laws. Seron’s army broke and fled down from Beth Horon into the plain.",
           "1:3"
         ]
       ],
@@ -609,37 +582,43 @@
       "title": "Against the Empire",
       "date": "c. 165 BCE",
       "art": "camp",
-      "hook": "The empire could no longer dismiss the rebels.",
+      "hook": "The king’s army camps at Emmaus.",
       "panels": [
         [
-          "A royal expedition",
-          "The rebellion had outgrown the first attempts to crush it. With Antiochus away in the east, his regent Lysias sent a real army, under the commanders Ptolemy son of Dorymenes, Nicanor and Gorgias, with the resources of an established monarchy behind them. For Judea, defeat would mean more than lost freedom.",
+          "The king leaves Lysias in charge",
+          "Antiochus paid his soldiers a year’s wages and ordered them to be ready. First Maccabees says his revenues fell amid the troubles his decrees had caused. He went east to collect tribute and left Lysias with part of the army and charge of his young son. The king ordered him to destroy Israel’s strength, erase the memory of Jerusalem, and settle foreigners on the land. Lysias sent Ptolemy son of Dorymenes, Nicanor and Gorgias. Their army camped at Emmaus.",
           "1:3"
         ],
         [
-          "Merchants with chains",
-          "Second Maccabees adds a chilling detail. Nicanor planned to pay the king's tribute to Rome by selling Jewish captives, and offered the coastal cities ninety slaves for a talent. Defeat would not only end a rebellion. It would break up families and sell children into slavery.",
+          "A price for captives",
+          "Merchants brought silver and gold to the royal camp to buy captives. Second Maccabees says Nicanor advertised ninety Jews for a talent, intending to pay tribute to Rome from the proceeds. Some of Judah’s people fled at the news. Others sold what they had and prayed for the people Nicanor had put up for sale before the battle was fought.",
+          "1:3",
           "2:8"
         ],
         [
-          "Mizpah",
-          "Before the battle, the people gathered at Mizpah, once a place of prayer for Israel. They fasted, put on sackcloth, scattered ashes on their heads, and spread out a scroll of the Torah. Then Judah did what the Torah commands before battle: he sent home the men who had built new houses, betrothed wives or planted vineyards, and those who were afraid. They did not know whether deliverance would come. That is what gave the prayer its force. For First Maccabees, faith and action were not alternatives. They were one act.",
+          "The unanswered question at Mizpah",
+          "At Mizpah the assembly fasted. They wore sackcloth, put ashes on their heads and opened a scroll of the law. They brought the priests’ garments, first fruits and tithes, and the Nazirites whose vows had run their course. With the sanctuary trampled and the priests brought low, they asked Heaven where they could take any of these things. Then they sounded the trumpets. Judah sent home men building houses, planting vineyards, betrothed to women, or afraid, as the law prescribed.",
           "1:3"
         ],
         [
           "The empty camp",
-          "The royal commander Gorgias took five thousand men and a thousand horsemen and slipped out at night to surprise Judah in his camp. Judah had already left it. While Gorgias hunted through the hills, Judah fell at dawn on the main royal camp at Emmaus. When Gorgias's men returned, they saw the smoke rising from their own camp, and fled.",
+          "Gorgias left the king’s camp at night to surprise Judah. Men from the citadel in Jerusalem showed him the way. When he reached the camp and found no one there, he took his men into the mountains, thinking the Jews had fled. At dawn Judah and his men stood on the plain at Emmaus, facing the king’s main camp.",
           "1:4"
         ],
         [
-          "Emmaus",
-          "At Emmaus, Judah reminded his men of the sea: remember how our ancestors were saved when Pharaoh pursued them with an army. They were part of that story now. The royal force was routed. Second Maccabees tells the battle its own way, but both books agree on what mattered: the empire's attempt to crush the revolt had failed.",
+          "The smoke over Emmaus",
+          "At dawn Judah pointed his men back to the sea where their fathers escaped Pharaoh. He asked them to cry to Heaven for mercy and for God to remember the covenant. After the first victory he stopped his men from taking the spoils while Gorgias was still nearby. Gorgias’s men saw the smoke from their camp and fled. Judah’s men took silver, gold and purple cloth and sang that God’s mercy endures forever.",
           "1:4"
         ],
         [
-          "After the victory",
-          "Then the stillness after battle. The rebels gathered weapons and supplies from the abandoned camp, and gave thanks. A movement without a treasury now had the means to go on. But the king still had armies, and the Temple still lay desecrated.",
-          "1:4"
+          "Nicanor comes back alone",
+          "Second Maccabees says Nicanor, who had summoned buyers for the captives, escaped dressed as a slave and reached Antioch without his army. The man who had promised to pay the king’s tribute with the sale of Jews now said their God fought for them because they followed His laws. In Jerusalem, the men celebrating their victory found Callisthenes, whom the book blames for setting fire to the sacred gates. They burned him alive.",
+          "2:8"
+        ],
+        [
+          "Before Shabbat",
+          "Second Maccabees says Eleazar read from the sacred book before battle and Judah gave the watchword that help comes from God. After victory the men stopped the pursuit for Shabbat. They thanked God for their deliverance and afterward shared the spoils with people who had suffered under persecution, with widows and with orphans.",
+          "2:8"
         ]
       ],
       "quote": [
@@ -651,8 +630,8 @@
       ],
       "refs": [
         "1:3",
-        "1:4",
         "2:8",
+        "1:4",
         "exodus"
       ],
       "people": [
@@ -670,23 +649,23 @@
           "0": "empire",
           "2": "flame",
           "4": "camp",
-          "5": "camp"
+          "6": "camp"
         },
         "pauses": [
           2,
           4,
-          5
+          6
         ],
         "quick": [
           4,
-          5
+          6
         ],
         "lead": "camp",
         "leadRaster": "seleucid",
         "rasterShots": {
           "0": "seleucid",
           "2": "mizpah-prayer",
-          "5": "emmaus-aftermath"
+          "6": "emmaus-aftermath"
         }
       }
     },
@@ -695,7 +674,7 @@
       "title": "The Road to Jerusalem",
       "date": "c. 164 BCE",
       "art": "fort",
-      "hook": "The road to the sanctuary opened, but not forever.",
+      "hook": "Lysias marches into Judea.",
       "panels": [
         [
           "Beth Zur",
@@ -703,26 +682,30 @@
           "1:4"
         ],
         [
-          "A crisis beyond Judea",
-          "Far to the east, Antiochus IV fell ill and died in 164 BCE. His heir was a child. The men around the boy, Lysias among them, now had a throne to guard as well as a province to subdue. The Maccabim earned their victories; the empire's troubles they did not create. But they knew how to use them.",
+          "The king hears the news",
+          "First Maccabees says Antiochus failed to seize the riches of a sanctuary in the east. Then he heard that his armies had been beaten, the sacrilege removed and the Jerusalem sanctuary fortified. He took to his bed. He told his friends he remembered the vessels he had seized and the people of Judea he had ordered destroyed without cause. Before he died he gave Philip his crown, robe and signet and charged him with bringing up his son.",
           "1:6"
         ],
         [
-          "When did the king die?",
-          "First Maccabees places Antiochus's death after the rededication; Second Maccabees, before it. Ancient authors arranged events to teach as well as to record, and the sequence remains uncertain. The destination does not. Both books lead to the same place: the sanctuary in Jerusalem.",
-          "2:10"
+          "The death of Antiochus in Second Maccabees",
+          "In Second Maccabees, Antiochus hears of his commanders’ defeats and threatens to make Jerusalem a graveyard for Jews. Pain seizes him, he falls from his chariot, and his body rots and breeds worms while he is still alive. He vows to adorn the sanctuary, free Jerusalem and become a Jew himself. The book recounts his death before returning to Judah and the cleansing of the Temple. First Maccabees tells of the dedication before it tells of the king’s death.",
+          "2:9",
+          "2:10",
+          "1:4",
+          "1:6"
         ],
         [
-          "An opening, not a surrender",
-          "Judah did not control the country. The garrison still held its citadel in Jerusalem. But something that had seemed impossible three years earlier was now within reach: the Temple. Sovereignty could wait. Worship could not.",
-          "1:4"
+          "The white horse",
+          "Second Maccabees tells of a mounted figure in gold armor appearing on a white horse as Judah went to relieve Beth Zur. The men praised God and went on to fight. Lysias escaped and sought terms. Among the letters preserved in the book is one authorizing the Jews to retain their ancestral customs and another promising that those who went home by a fixed date could eat according to their laws.",
+          "2:11"
         ]
       ],
       "refs": [
         "1:4",
         "1:6",
+        "2:9",
         "2:10",
-        "1:3"
+        "2:11"
       ],
       "people": [
         "lysias",
@@ -760,51 +743,52 @@
       "title": "Let There Be Light",
       "date": "25 Kislev · 164 BCE",
       "art": "temple",
-      "hook": "The Maccabim had fought for this moment.",
+      "hook": "The priests rebuild the altar on Mount Zion.",
       "panels": [
         [
-          "The ruined sanctuary",
-          "They went up to Mount Zion and found the sanctuary desolate: the altar profaned, the gates burned, shrubs growing in the courts as in a forest. They tore their garments and wept. Before they could celebrate, they had to grieve.",
+          "The army goes up to Zion",
+          "Judah and his brothers called the army together to cleanse and dedicate the sanctuary. On reaching Mount Zion, they found the altar profaned, the gates burned and the court overgrown. They tore their clothes and fell on their faces. Judah assigned men to fight the garrison in the citadel while the cleansing went on.",
           "1:4"
         ],
         [
-          "Stones that were holy",
-          "Then the work began. Priests faithful to the law cleansed the sanctuary. The stones of the old altar were not treated as rubble; they were stored on the Temple mount until a prophet should come and say what to do with them. A new altar rose of whole stones, as the Torah requires. New vessels, a new menorah, a new table. Freedom brought a duty: to make the holy place fit for holiness.",
+          "The stones of the old altar",
+          "Priests who held to the law carried the defiled stones out of the sanctuary. They took down the altar of burnt offerings and stored its stones on the Temple mount until a prophet should tell them what to do. They built a new altar like the first, of whole stones untouched by iron. They brought in new vessels, the lampstand, the incense altar and the table. They burned incense, lit the lamps, set the loaves out and hung the curtains.",
           "1:4"
         ],
         [
-          "Dedication",
-          "On the twenty-fifth of Kislev, on the very day the altar had been defiled three years before, they offered sacrifice on the new altar, with songs, harps, lutes and cymbals. All the people fell on their faces. They celebrated for eight days. Hanukkah means dedication.",
+          "The twenty-fifth of Kislev",
+          "They rose early on the twenty-fifth of Kislev and offered sacrifice on the new altar on the anniversary of its defilement. There were songs, harps and cymbals. The people fell on their faces and gave thanks to the God of heaven. For eight days they kept the dedication with offerings, and adorned the front of the sanctuary with gold crowns and shields. They repaired the gates and priests’ rooms and hung doors again.",
           "1:4"
         ],
         [
           "A day for every year",
-          "It could have remained a single, unrepeatable moment. Instead Judah and the assembly decreed that these days be kept every year from the twenty-fifth of Kislev, for eight days, with joy. Second Maccabees links the eight days to Sukkot (2 Maccabees 10:6), which the people had spent hiding in the mountains, and describes them carrying branches and palm fronds. An event in Judea's history became a date in the Jewish calendar, kept by children not yet born.",
+          "Judah, his brothers and the whole assembly decreed that the dedication of the altar should be kept every year for eight days from the twenty-fifth of Kislev, with joy.",
           "1:4"
         ],
         [
-          "The oil",
-          "The story most of us know is not in either Book of Maccabees. It comes from the Babylonian Talmud, Shabbat 21b. When the Hasmoneans entered the Temple, it says, they found a single jar of pure oil, still sealed by the high priest, enough for one day. It burned for eight. The rabbis asked, What is Hanukkah? and answered with light. Victory and miracle have lived together in Jewish memory ever since.",
-          "talmud"
+          "Branches and palms",
+          "Second Maccabees says the people celebrated for eight days as at Sukkot. They remembered spending the festival in mountains and caves, and now they carried willows from the brook and palm branches and sang hymns to God for allowing them to cleanse His sanctuary. They sent word that the days should be kept every year.",
+          "2:10"
         ],
         [
-          "Seven and nine",
-          "The Temple menorah had seven lamps (Exodus 25:31–37). The Hanukkah lamp has eight, and a ninth, the shamash, to kindle them. They are different objects; the Temple held no hanukkiah. When we light our own, we are not reenacting the dedication. We are remembering it.",
-          "talmud"
+          "The prayer on the pavement",
+          "Second Maccabees says the men struck fire from stones they had gathered and made the first offering after two years. After the lamps were lit and the bread set out, the people fell on their faces. In the prayer given by Second Maccabees, they asked God to spare them such calamity again, and if they sinned, to discipline them with mercy and keep them from the hands of those who profaned His name.",
+          "2:10"
         ],
         [
           "The garrison remains",
-          "And still the royal garrison held the Acra, the citadel overlooking the Temple. Judah fortified Mount Zion and Beth Zur. Worship was restored; Jerusalem was not yet free. That does not dim the light of Hanukkah. It marks something real, won in the middle of an unfinished war.",
+          "The citadel was still in royal hands. Judah and his men raised walls and towers around Mount Zion and stationed men to guard it. They fortified Beth Zur as well, to defend the people against attacks from Idumea.",
           "1:4"
         ],
         [
-          "A letter to Egypt",
-          "The letters that open Second Maccabees urge the Jews of Egypt to keep the festival too. Far from the Temple, they could still celebrate its restoration on the same days. From its first years, Hanukkah belonged to Jews who had seen none of it.",
-          "2:1"
+          "A letter to the Jews of Egypt",
+          "The letters at the beginning of Second Maccabees ask the Jews of Egypt to keep the festival in Kislev. One recalls a tradition about priests hiding the altar fire before exile. In Nehemiah’s time, their descendants found a thick liquid where the fire had been hidden. When it was poured on the sacrifice and the sun came out, the offering caught fire. A priest named Jonathan led a prayer asking God to gather the scattered people, rescue them and pour out His wrath on their oppressors. The letter also recalls how Judah gathered books scattered in the war, and offers to send them if the Egyptian Jews ask for them.",
+          "2:1",
+          "2:2"
         ],
         [
-          "The lamp in the home",
-          "Centuries later, the Talmud debates where to place the lamps and how many to light. We follow the school of Hillel, adding a light each night, because in holiness we rise and do not descend. The festival moved from the Temple to the doorway, from a national emergency to a family ritual. But in 164 BCE, Judah and his brothers still had a hard road ahead. The lights had returned. The war had not ended.",
+          "The jar of oil",
+          "In the account preserved in Shabbat 21b, the returning Hasmoneans found a single jar still sealed by the high priest, enough to light the lamp for one day. It lasted eight days. The following year the days were fixed for praise and thanksgiving.",
           "talmud"
         ]
       ],
@@ -818,9 +802,9 @@
       "refs": [
         "1:4",
         "2:10",
-        "talmud",
-        "rhyder",
         "2:1",
+        "2:2",
+        "talmud",
         "proverbs"
       ],
       "people": [
@@ -867,46 +851,74 @@
       "title": "The Elephants",
       "date": "163–162 BCE",
       "art": "elephant",
-      "hook": "The next imperial army was not an empty threat.",
+      "hook": "The brothers answer appeals from Galilee and Gilead.",
       "panels": [
         [
-          "The war beyond Jerusalem",
-          "The lamps burned in Jerusalem, but Jews elsewhere were in danger. Desperate letters came from Gilead and Galilee: our neighbors have gathered to destroy us. The brothers marched to help. First Maccabees celebrates those campaigns, and it also records harsh reprisals against whole towns. A history centered on Jewish survival must still see the human cost of war, and must not turn every neighboring people into a single enemy.",
+          "Letters from Gilead",
+          "After the dedication, letters came from Jews besieged at Dathema in Gilead. They said the men in the district of Tob had been killed and their wives and children taken. While the letters were still being read, messengers from Galilee arrived with torn clothes. Judah sent Simon to Galilee and crossed the Jordan with Jonathan. He told Joseph son of Zechariah and Azariah to hold Judea until they returned.",
           "1:5"
         ],
         [
-          "Simon in Galilee",
-          "Simon went north and brought the threatened Jews of Galilee back with him to Judea, with their wives, their children and all they owned, amid great rejoicing. Battles are remembered by name; rescues rarely are. Yet for these families survival meant leaving home and starting again, and the brothers were now responsible for them.",
+          "A name of our own",
+          "While Judah and Jonathan were across the Jordan and Simon was in Galilee, Joseph and Azariah heard what they had done. They said they would make a name for themselves too. Against Judah’s orders they marched on Jamnia. Gorgias came out against them and pursued their men to the borders of Judea. First Maccabees says about two thousand fell. The book lays their defeat at their disobedience and says they were outside the family through whom Israel was delivered.",
           "1:5"
         ],
         [
-          "A child king",
-          "The new king, Antiochus V Eupator, was a boy, and Lysias ruled in his name. When Judah besieged the Acra, the garrison's allies appealed to the court. The court answered with its largest army yet. Before battle, its handlers showed the war elephants the juice of grapes and mulberries to rouse them for the fight. Each beast was escorted by a thousand men in chain mail and five hundred horsemen.",
+          "Simon brings the families home",
+          "Simon fought as far as the gates of Ptolemais and brought the Jews of Galilee and Arbattis to Judea with their wives, children and belongings. Across the Jordan, Nabateans told Judah and Jonathan which towns held the refugees and when the enemy meant to attack. Judah took Bosora, killed its men and burned the town. When he reached Dathema and heard cries from the fortress, he told his men to fight for their brothers. Later, with the families of Gilead in his company, he asked to pass through Ephron. The town refused. He took it, killed its men and led the company through over the bodies. At Zion the returning company made offerings. First Maccabees says they had lost no one on the return.",
+          "1:5"
+        ],
+        [
+          "The towers in Idumea",
+          "Second Maccabees tells of men taking refuge in towers in Idumea. Judah left Simon, Joseph and Zacchaeus with forces to besiege them. Some of Simon’s men took money from the people inside and let them escape. When Judah heard, he called the leaders together, accused the men of selling out their brothers, had the offenders killed and took the towers. The book then tells how five horsemen with golden bridles appeared in battle against Timothy, with two of them guarding Judah.",
+          "2:10"
+        ],
+        [
+          "The boats at Joppa",
+          "People in Joppa invited the Jews who lived with them to go aboard boats with their wives and children, as though there were no ill will between them. Once out at sea they drowned them. Second Maccabees puts the number at about two hundred. Judah and his men called on God to avenge the dead, then burned the harbor and ships and killed those who had taken refuge there. On hearing that Jamnia meant to do the same to its Jews, he burned its harbor too. The book says the blaze was visible in Jerusalem.",
+          "2:12"
+        ],
+        [
+          "The men beneath the tunics",
+          "After a battle with Gorgias, Judah’s company went to Adullam to keep Shabbat. When they returned to bury their fallen, they found objects sacred to the idols of Jamnia under the dead men’s tunics. The Law forbade them to take such things. The survivors prayed that the sin would be blotted out. Judah collected money for a sin offering in Jerusalem. Second Maccabees says he did so because he expected the dead to rise.",
+          "2:12"
+        ],
+        [
+          "A child king and a besieged citadel",
+          "Lysias set the young Antiochus Eupator on the throne. Judah besieged the citadel in Jerusalem, whose men still threatened those going to the sanctuary. Some of its defenders slipped out and appealed to the king, joined by Jews who had served his father. They told him that their fellow Jews had killed some of them and seized their property. The king and Lysias brought an army against Judea.",
           "1:6"
         ],
         [
-          "Beth Zechariah",
-          "At Beth Zechariah the rebels were beaten. Eleazar, one of the five brothers, saw an elephant larger than the rest, armored in royal trappings, and thought the king must be riding it. He cut his way to it, ran beneath it and stabbed it from below. It fell on him, and he died. The king was not on it. First Maccabees honors him for giving his life to save his people and win an everlasting name. Honor did not change the outcome. The family that had buried its father now buried a son.",
+          "Eleazar under the elephant",
+          "At Beth Zechariah, the mountains flashed with the light from the royal army’s shields. Eleazar, Judah’s brother, saw an elephant higher than the others in royal armor and thought the king was riding it. He fought his way to the beast, went underneath it and killed it. The elephant fell on him and killed him. First Maccabees says he meant to deliver his people and win a lasting name. Judah’s men withdrew.",
           "1:6"
         ],
         [
-          "Hunger in Jerusalem",
-          "The royal army besieged Jerusalem, and the food ran out. It was a sabbatical year, when the fields lay fallow, and the refugees brought in from the north had eaten the last of the stores. Children, elders and fighters drew on the same empty jars. Even the freedom to worship depended on whether a city could eat.",
+          "The stores ran out",
+          "Beth Zur surrendered when its food ran out in the sabbatical year. The royal army then besieged the sanctuary. The defenders had siege engines of their own, but the stores had already fed refugees from the neighboring lands. Hunger drove most of the defenders home.",
           "1:6"
         ],
         [
-          "Saved by a rival",
-          "Then Lysias heard that a rival, Philip, was marching on the capital to take control of the young king. Lysias needed peace, quickly. The king granted the Jews the right to live by their own laws: the very thing the decrees had denied. Then, breaking his oath, he tore down the walls of Mount Zion. The Jews had won the right to be Jews. They had not won the right to govern themselves, and what one king granted, the next could revoke.",
-          "1:6"
+          "An oath at Zion",
+          "Lysias heard that Philip had returned with the eastern army and was trying to take control. He urged the king to make peace and let the Jews live by their own laws again. The king swore an oath and the defenders came out. When he saw how strong the place was, he broke the oath and ordered the wall pulled down. In Second Maccabees, the king honors the sanctuary with a sacrifice after making peace.",
+          "1:6",
+          "2:13"
         ],
         [
-          "The end of Menelaus",
-          "Second Maccabees adds a grim footnote. Menelaus, the high priest who had bought his office and served the persecution, was blamed by the court for the whole affair. He was taken to Beroea and put to death in a tower of ash. The author sees justice in it: the man who had defiled the altar's fire and ashes died in ashes.",
+          "The other account of the invasion",
+          "Second Maccabees tells of Judah and the people praying and fasting for three days before they went out to meet the young king. They gathered near Modi’in. Judah’s company struck the king’s camp at night and killed the foremost elephant and the men in its tower. The book gives the deed to the company and tells of repeated setbacks for the king. It also names Rhodocus, a man from the Jewish ranks who gave information to the enemy and was caught and imprisoned.",
+          "2:13"
+        ],
+        [
+          "Menelaus in the ashes",
+          "Second Maccabees says Menelaus accompanied the royal expedition, hoping to recover his office. Lysias told the king that Menelaus was responsible for the troubles. At Beroea the king had him thrown into a tower filled with ashes. The book says he died without burial, in ashes like those of the altar against which he had sinned.",
           "2:13"
         ]
       ],
       "refs": [
         "1:5",
+        "2:10",
+        "2:12",
         "1:6",
         "2:13"
       ],
@@ -923,26 +935,26 @@
         "tone": "crimson",
         "shots": {
           "0": "road",
-          "3": "elephant",
-          "4": "fort",
-          "5": "crown",
-          "1": "road"
+          "7": "elephant",
+          "8": "fort",
+          "9": "crown",
+          "2": "road"
         },
         "pauses": [
-          3,
-          5
+          7,
+          9
         ],
         "quick": [
-          2,
-          3,
-          4
+          6,
+          7,
+          8
         ],
         "lead": "elephant",
         "rasterShots": {
-          "3": "royal-elephant",
-          "4": "jerusalem-shortage",
-          "5": "religious-settlement",
-          "1": "galilee-families"
+          "7": "royal-elephant",
+          "8": "jerusalem-shortage",
+          "9": "religious-settlement",
+          "2": "galilee-families"
         },
         "leadRaster": "royal-elephant"
       }
@@ -952,44 +964,55 @@
       "title": "The Day of Nicanor",
       "date": "162–161 BCE",
       "art": "banner",
-      "hook": "New kings. Old enemies. No lasting peace.",
+      "hook": "Demetrius sends Bacchides, Alcimus and Nicanor.",
       "panels": [
         [
-          "Demetrius",
-          "Demetrius I, a son of Seleucus IV, had spent his youth in Rome as a royal hostage. He escaped, sailed home and took the throne, and Antiochus V and Lysias were put to death. The empire was not one unchanging enemy. Each new king brought new terms, and no agreement with one was safe from his successor.",
+          "Demetrius takes the throne",
+          "Demetrius son of Seleucus left Rome, landed on the coast and took power. When his men caught Antiochus and Lysias, he told them he did not want to see their faces. They killed both. Alcimus and his supporters came to Demetrius and accused Judah and his brothers of killing the king’s friends and driving the rest from their land.",
           "1:7"
         ],
         [
-          "Alcimus",
-          "Alcimus wanted to be high priest, and asked the new king for an army to make it so. Some of the pious trusted him at first; he was, after all, a priest of Aaron's line. First Maccabees says he swore peace to them, then seized sixty of them and killed them in a single day. The old question returned: who has the right to lead the sanctuary? It was never simply Jews against foreigners. And one day the brothers would have to answer it about themselves.",
+          "Sixty who trusted the oath",
+          "Demetrius sent Bacchides with Alcimus, who sought the high priesthood. The Hasideans were among the first to seek peace, saying a priest descended from Aaron would do them no harm. They trusted his oath. Sixty of them were seized and killed in one day. First Maccabees recalls the psalm about blood shed around Jerusalem and bodies left with no one to bury them.",
           "1:7"
         ],
         [
-          "An uneasy friendship",
-          "Second Maccabees remembers something First Maccabees does not: a season of friendship between Judah and the royal commander Nicanor. Nicanor kept Judah close, the book says, and urged him to marry and settle down. Then Alcimus complained to the king, the orders changed, and the friendship ended. For a moment, another outcome had seemed possible.",
+          "When Judah and Nicanor made peace",
+          "Second Maccabees says Nicanor made terms with Judah. He dismissed the troops who had gathered about him and grew so fond of Judah that he urged him to marry and have children. Judah married. Alcimus denounced the agreement to Demetrius, who ordered Nicanor to send Judah to Antioch in chains. Nicanor hated breaking his word but feared disobeying the king. Judah saw that his manner had changed and withdrew. First Maccabees describes Nicanor’s approach as a deception from the outset.",
+          "2:14",
+          "1:7"
+        ],
+        [
+          "Razis, father of the Jews",
+          "Second Maccabees tells of an elder called Razis, known for his devotion to his people. Nicanor sent five hundred men to take him. When they were about to break into the house, Razis fell on his sword. Still alive, he threw himself from a wall, and the men below moved aside. He got to his feet, ran through the crowd to a rock, tore out his entrails and threw them at his pursuers. He called on the Lord of life to give them back to him. Then he died.",
           "2:14"
         ],
         [
-          "The golden sword",
-          "Nicanor stretched out his hand toward the Temple and swore to level it unless Judah was handed over. Before the battle, Second Maccabees says, Judah dreamed. Onias, the murdered high priest, stood praying for the people, and beside him the prophet Jeremiah, who gave Judah a golden sword: Take this holy sword, a gift from God, with which you will strike down your enemies. The dead stood with the living. The covenant has defenders in every generation.",
+          "A hand stretched toward the sanctuary",
+          "Nicanor demanded that the priests give up Judah. When they swore they did not know where he was, he stretched out his hand toward the sanctuary and threatened to tear it down and build a temple to Dionysus in its place. The priests lifted their hands to God and prayed that the house they had just purified would be kept from defilement. Before battle, Judah told his men a dream. Onias was praying for the Jews, and Jeremiah gave Judah a gold sword, a gift from God to strike his enemies.",
+          "2:14",
           "2:15"
         ],
         [
-          "Adasa",
-          "After a first clash at Capharsalama, the armies met at Adasa on the thirteenth of Adar, 161 BCE. Nicanor's army broke, and Nicanor himself fell. The Temple he had threatened still stood. The people declared the day a festival, to be kept every year.",
+          "Who gave you the Sabbath?",
+          "Nicanor planned to attack on Shabbat. The Jews whom he had forced to go with him asked him to honor the day sanctified by God. Nicanor asked whether there was a ruler in heaven who had commanded them to keep it. They said the living Lord had commanded it. Nicanor answered that he was ruler on earth and ordered them to do the king’s business. Second Maccabees says he did not have his way.",
+          "2:15"
+        ],
+        [
+          "The thirteenth of Adar",
+          "At Adasa, Judah recalled the angel who struck the army of Sennacherib and asked God to deal with the man who had spoken against the sanctuary. Nicanor fell in battle. His troops threw down their weapons and fled, and men from Judean towns joined the pursuit. Judah’s men cut off the head and the right hand Nicanor had stretched out and displayed them at Jerusalem. The people appointed the thirteenth of Adar to be kept each year.",
           "1:7"
         ],
         [
-          "The festival that faded",
-          "Nicanor's Day fell on the thirteenth of Adar, the day before Purim. The Talmud still remembers it (Ta'anit 18b). But it slipped out of the calendar, while Hanukkah never did. A decree can create a holiday. Only a people that keeps it can make it last.",
+          "Where Second Maccabees ends",
+          "Second Maccabees adds that Judah ordered Nicanor’s tongue cut out and thrown to the birds. His head was displayed opposite the citadel. The people blessed God for keeping the sanctuary from defilement. The writer puts down his pen after this victory and the establishment of Nicanor’s Day, the day before Purim.",
           "2:15"
         ]
       ],
       "refs": [
         "1:7",
         "2:14",
-        "2:15",
-        "rhyder"
+        "2:15"
       ],
       "people": [
         "demetrius",
@@ -1005,22 +1028,22 @@
         "shots": {
           "0": "crown",
           "1": "temple",
-          "4": "shield",
-          "3": "flame"
+          "6": "shield",
+          "4": "flame"
         },
         "pauses": [
-          3,
-          4
+          4,
+          6
         ],
         "quick": [
-          4,
-          5
+          6,
+          7
         ],
         "lead": "banner",
         "rasterShots": {
           "0": "demetrius-court",
           "1": "alcimus-priest",
-          "3": "judah-vision"
+          "4": "judah-vision"
         },
         "leadRaster": "demetrius-court"
       }
@@ -1030,31 +1053,32 @@
       "title": "The Fall of the Hammer",
       "date": "161–160 BCE",
       "art": "dusk",
-      "hook": "The man who restored the Temple did not live to see independence.",
+      "hook": "Bacchides returns to Judea.",
       "panels": [
         [
-          "Friends in Rome",
-          "Judah looked beyond the Seleucids. He had heard of the Romans: their power, their senate, their habit of humbling kings. He sent envoys, and First Maccabees records a treaty of friendship and alliance. Its real force is debated; no Roman legion came when Judah needed one. And there is an irony the author could not see. Within a century, the power Judea courted would rule it.",
-          "1:8"
-        ],
-        [
-          "Bacchides returns",
-          "Demetrius sent Bacchides and Alcimus back with a fresh army. Judah's camp melted away. First Maccabees says only eight hundred remained, and they begged him to withdraw and fight another day. Judah refused: Far be it from us to flee. If our time has come, let us die bravely, and leave no stain on our honor.",
+          "Two envoys to Rome",
+          "Judah had heard of the power of Rome, which First Maccabees describes as defeating kings and keeping faith with allies. He sent Eupolemus son of John and Jason son of Eleazar to ask the Senate for friendship and an alliance. The agreement preserved in the book pledges help if either people is attacked and bars aid to the enemy. The book records the Roman warning to Demetrius, then returns to the war in Judea.",
+          "1:8",
           "1:9"
         ],
         [
-          "Elasa",
-          "He fell at Elasa in 160 BCE, four years after the dedication. Where exactly it happened is uncertain, and the account is written with love for him. What his death meant is not uncertain: the revolt had lost the commander around whom it had formed.",
+          "Eight hundred remain",
+          "Demetrius sent Bacchides and Alcimus back. At Elasa, most of Judah’s three thousand men slipped away when they saw the size of the royal army. Eight hundred remained. They urged Judah to save their lives and return to fight once they had gathered their brothers. Judah was distressed and had no time to gather them. He told those who stayed that if their time had come, they would die for their brothers.",
           "1:9"
         ],
         [
-          "Home to Modi'in",
-          "Jonathan and Simon carried their brother home and buried him in the family tomb at Modi'in, where the revolt had begun. All Israel mourned him for many days: How is the mighty fallen, the defender of Israel!",
+          "From morning until evening",
+          "The trumpets sounded on both sides. First Maccabees says the earth shook at the sound and the battle lasted all day. Judah drove back the wing commanded by Bacchides. The other wing came up behind him. Many fell on both sides. Judah was killed, and those left alive fled.",
           "1:9"
         ],
         [
-          "The candles do not erase Elasa",
-          "The familiar Hanukkah story ends with the lamps. Judah's did not. The candles do not erase Elasa. They remember an achievement that outlived the man who led it. He had restored the Temple, survived army after army and sought allies beyond the empire. He did not win independence, and he could not make safe what he had won. That task fell to the brothers who remained.",
+          "Home to Modi’in",
+          "Jonathan and Simon took their brother’s body and buried him in their father’s tomb at Modi’in. Israel mourned him for many days. First Maccabees gives their lament: How has the mighty man fallen, the one who delivered Israel?",
+          "1:9"
+        ],
+        [
+          "Famine and reprisals",
+          "After Judah’s death, famine struck. Bacchides placed local allies in authority. They hunted down Judah’s companions and handed them over to him. First Maccabees calls it an affliction unlike any Israel had seen since the prophets ceased to appear. The men who had followed Judah came to Jonathan and asked him to lead them in his brother’s place.",
           "1:9"
         ]
       ],
@@ -1110,31 +1134,73 @@
       "title": "The Brothers Who Remained",
       "date": "160–c. 142 BCE",
       "art": "road",
-      "hook": "The revolution did not die with Judah.",
+      "hook": "After Judah’s death, his followers choose Jonathan.",
       "panels": [
         [
-          "Jonathan takes command",
-          "There was no throne to inherit, only a hunted movement. Judah's followers chose his brother Jonathan to lead it. Soon another brother, John, was killed by raiders while escorting the family's goods. For years Jonathan fought Bacchides from the wilderness, until the two came to terms and Bacchides withdrew. Jonathan settled at Michmash and began, First Maccabees says, to judge the people, like the judges of old. Jonathan's achievement was not to repeat Judah's victories. It was to keep the movement alive.",
+          "John never reaches the Nabateans",
+          "Jonathan and Simon fled when Bacchides came after them. Jonathan sent their brother John to ask their Nabatean friends to take charge of their baggage. The sons of Jambri came out of Medeba and seized John and everything he had. The book says his brothers later avenged his death. When word came of a wedding in that family, Jonathan and Simon watched from the hills as the bridegroom came out with his friends to music and drums. They fell on the wedding party to avenge their brother, killed many and took their goods. The wedding turned to mourning.",
           "1:9"
         ],
         [
-          "Rival kings come calling",
-          "Then the empire split. Alexander Balas claimed the throne against Demetrius I, and both men needed allies. Suddenly the family that had fled royal persecution was being courted by two kings, each bidding with privileges and honors. In 152 BCE Balas named Jonathan high priest and sent him a purple robe and a golden crown. Jonathan ringed Mount Zion with walls of squared stone, and he had mastered a hard art: turning other men's rivalries into his people's leverage.",
+          "Across the Jordan",
+          "Bacchides came against Jonathan at the Jordan on Shabbat. With the river, marsh and brush hemming them in, Jonathan told his men to cry to Heaven. They fought, then leapt into the river and swam across. Later Bacchides besieged the brothers at Bethbasi. Simon stayed inside the stronghold and burned the siege works during the fighting. In the peace that followed, Jonathan secured the return of prisoners and settled at Michmash to govern.",
+          "1:9"
+        ],
+        [
+          "The hostages in the tower",
+          "After the fighting at the Jordan, Bacchides fortified towns across Judea and took the sons of leading men as hostages. He kept them in Jerusalem’s citadel. Alcimus ordered a wall of the inner court pulled down, a work First Maccabees ascribes to the prophets. As he began, he suffered a stroke and lost his speech. He could give no instructions for his house. After his death Bacchides went back to the king, and Judea had two years’ rest before he came again.",
+          "1:9"
+        ],
+        [
+          "Two kings write to Jonathan",
+          "When Alexander Balas challenged Demetrius, both sought Jonathan’s help. Demetrius ordered the Jerusalem garrison to give up its hostages. Jonathan handed them back to their parents. Alexander sent a purple robe and a gold crown and named him high priest. Demetrius answered with promises of tax relief and more. The people remembered what Demetrius had done to them and put their trust in Alexander. At Sukkot, Jonathan put on the sacred vestments.",
           "1:10"
         ],
         [
-          "A letter to Sparta",
-          "First Maccabees preserves a letter that Jonathan sent to Sparta, renewing a friendship the Spartans claimed went back to a common ancestry with Abraham. The claim was surely more diplomacy than genealogy. But it shows how far the brothers had come. A movement that began among fugitives in the hills was now writing to Greek cities as an equal.",
+          "Purple in the streets of Ptolemais",
+          "Alexander married Cleopatra, daughter of the king of Egypt, at Ptolemais. Jonathan came and brought gifts to both kings. Some of his own people came to accuse him. Alexander refused to hear them. He had Jonathan clothed in purple and led through the city with the proclamation that no one could bring a complaint against him. The accusers fled. Alexander counted Jonathan among his chief friends and gave him military and civil rank.",
+          "1:10"
+        ],
+        [
+          "Joppa and the temple of Dagon",
+          "Apollonius challenged Jonathan to come out of the hills and fight him on the plain. Simon joined Jonathan. They took Joppa, and Simon helped rout Apollonius’s infantry. Fugitives took shelter in the temple of Dagon at Azotus. Jonathan burned it with the people inside and burned the neighboring towns. When Ptolemy came by afterward, people showed him the ruins and the bodies by the road, hoping he would condemn Jonathan. He said nothing.",
+          "1:10",
+          "1:11"
+        ],
+        [
+          "Jonathan and the rivals of Demetrius",
+          "After Alexander fell, Demetrius II confirmed Jonathan as high priest. When the people of Antioch rose against Demetrius, Jonathan sent three thousand men to help him. First Maccabees says they set fire to the city and killed a great number. Demetrius then turned against Jonathan. Tryphon brought forward Alexander’s young son Antiochus, who confirmed Jonathan’s priesthood and made Simon commander along the coast. Jonathan also sent Numenius and Antipater to renew friendship with Rome and to carry letters to Sparta.",
+          "1:11",
           "1:12"
         ],
         [
-          "The robes and the contradiction",
-          "At Sukkot, Jonathan put on the high priest's vestments. A son of the family that had fled Modi'in now stood at the altar in Jerusalem. But consider the irony. The brothers had risen against a king who tried to control Jewish worship. Now one of them held its highest office by a king's appointment. Royal favor could protect the people. It could also breed the dependence that had once torn Jerusalem apart. The Temple belonged to Israel: not to one family, and not to Balas.",
-          "1:10"
+          "Two men stay with Jonathan",
+          "When a force sent by Demetrius surprised Jonathan on the plain of Hazor, his men ran. Two commanders stayed with him. They were Mattathias son of Absalom and Judah son of Chalphi. Jonathan tore his clothes, threw earth on his head and prayed. He turned back into the fight. The men who had fled saw that the enemy was giving way and returned to join him.",
+          "1:11"
         ],
         [
-          "Tryphon",
-          "Kings rose and fell, and Jonathan bargained with each. Then a general named Tryphon, reaching for the throne, lured Jonathan to Ptolemais with a small escort, seized him, and later had him killed, around 142 BCE. Of the five sons who had stood beside their father, four were gone. Simon remained, heir to their grief and to their unfinished work. Royal promises had proved as fragile as the kings who made them.",
+          "The holy books in our hands",
+          "Jonathan’s letter to Sparta calls the Spartans brothers. It recalls a letter to the high priest Onias claiming common descent from Abraham. Jonathan says his people have the holy books to comfort them and have not needed to trouble allies with their wars, because they have had help from Heaven. Yet he asks to renew the friendship so they will not become strangers to one another. He says they remember the Spartans at their feasts and in their offerings and prayers.",
+          "1:12"
+        ],
+        [
+          "The gates of Ptolemais",
+          "Tryphon wanted the crown for himself and feared Jonathan would oppose him. He received Jonathan with honors at Beth-shan and promised him Ptolemais if he sent most of his troops home. Jonathan went with a thousand men. The gates closed behind them. Tryphon took Jonathan prisoner and killed the men who had gone in with him.",
+          "1:12"
+        ],
+        [
+          "The men he sent away",
+          "Jonathan had sent two thousand of his men toward Galilee before entering Ptolemais. Tryphon sent troops after them. When they heard what had happened inside the gates, the men closed ranks, ready to fight for their lives. Their pursuers turned back. They got home safely and mourned for Jonathan and for the men who had gone into the city with him. Neighboring peoples began to say Judea had no commander left.",
+          "1:12"
+        ],
+        [
+          "The ransom and the tomb",
+          "Tryphon demanded a hundred talents and two of Jonathan’s sons. Simon suspected deceit, but sent both because the people might say he had let his brother die by refusing. Tryphon kept Jonathan and killed him at Bascama. Simon brought his brother’s bones back to Modi’in. He erected seven pyramids for his parents and brothers, with carved arms and ships on pillars, which First Maccabees says could be seen from the sea.",
+          "1:13"
+        ],
+        [
+          "Snow in the hills",
+          "With Jonathan still his prisoner, Tryphon tried to reach the garrison in the Jerusalem citadel, which had asked for provisions. Simon opposed him as he marched. Tryphon meant to send his horsemen that night, but heavy snow fell. He turned toward Gilead. It was there, at Bascama, that he put Jonathan to death.",
           "1:13"
         ]
       ],
@@ -1156,14 +1222,13 @@
       "direction": {
         "tone": "earth",
         "shots": {
-          "0": "road",
-          "1": "coin",
-          "4": "broken",
-          "3": "temple"
+          "3": "coin",
+          "4": "temple",
+          "11": "broken"
         },
         "pauses": [
           0,
-          4
+          6
         ],
         "quick": [
           1
@@ -1171,52 +1236,63 @@
         "lead": "road",
         "leadRaster": "jonathan",
         "rasterShots": {
-          "0": "jonathan-council",
-          "1": "jonathan-diplomacy",
-          "3": "jonathan-priest"
+          "3": "jonathan-diplomacy",
+          "4": "jonathan-priest"
         }
       }
     },
     {
       "id": "nation",
       "title": "A Nation Reborn",
-      "date": "142–140 BCE and after",
+      "date": "142–134 BCE",
       "art": "coin",
-      "hook": "A priest's rebellion became a Jewish polity.",
+      "hook": "Simon leads Judea after the deaths of his brothers.",
       "panels": [
         [
-          "The yoke is lifted",
-          "In the year 170 of the Seleucid era, about 142 BCE, Demetrius II released Judea from tribute. The yoke of the nations was removed from Israel, writes First Maccabees, and the people began to date their contracts: In the first year of Simon, great high priest, commander and leader of the Jews. A rebellion had become a government, able to act in its own name.",
+          "Simon is left",
+          "When Judea heard that Tryphon was coming, Simon told the people that his brothers had fallen for Israel and that he was left alone. They asked him to fight their battles. Simon repaired the walls of Jerusalem and fortified towns. He sent to Demetrius II for relief from tribute. The king agreed. People began dating contracts by Simon’s first year as high priest, governor and leader of the Jews. First Maccabees says the yoke was lifted from Israel.",
           "1:13"
         ],
         [
-          "The citadel falls",
-          "For more than twenty years the Acra had loomed over the Temple, a foreign fortress in the heart of Jerusalem. In 141 BCE Simon forced it to surrender, and entered with praise and palm branches, with harps, cymbals and songs, because a great enemy had been crushed. Judah had restored worship. Simon finally freed the city around it.",
+          "The citadel starves",
+          "Simon took Gezer after its inhabitants came to the walls with their families and begged for mercy. He spared them, expelled them and settled men there who kept the law. In Jerusalem the people in the citadel could no longer go out to buy or sell, and many starved. When they surrendered, Simon expelled them and cleansed the place. His people went in with palm branches, harps, cymbals and hymns. He appointed a day of rejoicing each year and gave his son John command of the army.",
           "1:13"
         ],
         [
-          "Under the vine and fig tree",
-          "First Maccabees pauses for a hymn to Simon's years of peace. The land yielded its harvest and the trees their fruit. Old men sat in the streets and talked of good things; the young wore the glory of war. Each sat under his vine and fig tree, and no one made them afraid. The words are the prophet Micah's (Micah 4:4). The author had seen them, he believed, come true.",
+          "Old men in the streets",
+          "In its account of Simon’s rule, First Maccabees remembers the sea opening to Judea through Joppa. It says the fields yielded and the trees bore fruit. Old men sat in the streets talking of the good they had seen. Each man sat under his vine and fig tree and no one frightened him. The same account says Simon strengthened the lowly, drove out those who broke the law and supplied new vessels for the sanctuary.",
           "1:14"
         ],
         [
-          "Until a true prophet arises",
-          "Around 140 BCE a great assembly of priests, people and elders confirmed Simon as high priest, commander and leader, and set the decree on bronze tablets on Mount Zion. One phrase stands out: this would hold until a trustworthy prophet should arise. The new order claimed legitimacy, but not finality. Even at its moment of triumph, it left room for a higher judgment.",
+          "Until a faithful prophet should arise",
+          "The priests, elders and people set up a bronze record crediting Simon and his brothers with risking their lives for the law and sanctuary. It named him leader and high priest until a faithful prophet should arise. It gave him charge of the sanctuary, fortresses and arms, and said that public acts were to be written in his name. Copies were kept in the treasury for Simon and his sons.",
           "1:14"
         ],
         [
-          "The price of power",
-          "Simon did not die in peace. Around 135 BCE his son-in-law Ptolemy invited him and two of his sons to a banquet in a fortress near Jericho, and murdered them there. Another son, John Hyrcanus, survived and took power.",
+          "The letter that went out from Rome",
+          "Simon sent Numenius to Rome with a gold shield to confirm the alliance. First Maccabees preserves a letter sent out in the name of the consul Lucius. It asks kings and cities to leave the Jews, their towns and their territory unharmed, to withhold help from their enemies, and to hand fugitives over to Simon for judgment under their own law. A copy went to Simon.",
+          "1:14",
+          "1:15"
+        ],
+        [
+          "The king wants the cities back",
+          "Antiochus VII confirmed Simon’s privileges and gave him leave to coin money. Later he refused Simon’s troops and gifts and demanded Joppa, Gezer and the Jerusalem citadel, or a thousand talents. Simon answered that he held his fathers’ inheritance and offered a hundred talents for Joppa and Gezer. The king sent Cendebeus against Judea. Simon, now old, sent his sons John and Judah out in his place. When their soldiers hesitated at a stream, John crossed first. Judah was wounded and John carried on.",
+          "1:15",
           "1:16"
         ],
         [
-          "A dynasty is not a covenant",
-          "The later Hasmoneans inherited a name that meant deliverance. They did not inherit righteousness. Freedom from a foreign ruler does not make one's own rulers just. A people has the right to govern itself; those who govern it must still answer for how they use that power. The covenant is older than the dynasty and cannot be bent to its interests. That is how we can honor Mattathias and his sons without excusing their descendants.",
-          "posen"
+          "A night at Modi’in",
+          "On the way to meet Cendebeus, John and Judah spent the night at Modi’in, where their grandfather Mattathias had lived and their uncles lay buried. After John crossed the stream and the men followed him, the sacred trumpets sounded and Cendebeus’s forces retreated. Judah had been wounded. John went after the fugitives as far as the towers in the fields of Azotus and burned them before returning to Judea.",
+          "1:16"
         ],
         [
-          "The last page",
-          "First Maccabees does not end with a king at peace. It ends with Simon murdered and his son taking up the work. A fitting close: the family had done something extraordinary, and it was not safe from betrayal. But another inheritance, one that needed no dynasty, was already passing from home to home.",
+          "The banquet at Dok",
+          "Ptolemy son of Abubus, Simon’s son-in-law, wanted Judea for himself. He welcomed Simon and his sons Mattathias and Judah to a banquet at the fortress of Dok near Jericho. Armed men were hidden there. After the guests had drunk freely, Ptolemy’s men killed Simon, his two sons and some of his servants.",
+          "1:16"
+        ],
+        [
+          "A runner reaches John",
+          "Ptolemy sent men to Gezer to kill John, and others to take Jerusalem and the Temple mount. Someone reached John first and told him that his father and brothers were dead. John seized and killed the men sent against him. First Maccabees ends by referring its readers to the chronicles of John’s high priesthood for the rest of his deeds, his battles and the walls he built.",
           "1:16"
         ]
       ],
@@ -1230,10 +1306,9 @@
       "refs": [
         "1:13",
         "1:14",
+        "1:15",
         "1:16",
-        "oxford",
-        "genesis",
-        "posen"
+        "genesis"
       ],
       "people": [
         "simon",
@@ -1246,13 +1321,12 @@
         "shots": {
           "0": "coin",
           "1": "fort",
-          "5": "crown",
           "3": "temple"
         },
         "pauses": [
           0,
-          5,
-          6
+          7,
+          8
         ],
         "quick": [
           1
@@ -1262,7 +1336,6 @@
         "rasterShots": {
           "0": "simon-government",
           "1": "acra-celebration",
-          "5": "hasmonean-legacy",
           "3": "simon-assembly"
         }
       }
@@ -1272,35 +1345,37 @@
       "title": "A Flame That Never Died",
       "date": "From antiquity to every Kislev",
       "art": "flame",
-      "hook": "A military victory became a ritual of memory.",
+      "hook": "Jerusalem writes to the Jews of Egypt.",
       "panels": [
         [
-          "After the dynasty",
-          "In 63 BCE the Roman general Pompey stepped into a Hasmonean succession quarrel and took Jerusalem. Hasmonean rule ended in 37 BCE. In 70 CE Rome destroyed the Second Temple. The state was gone. The sanctuary was gone. The festival remained. It needed no throne and no treasury, only a date remembered and a lamp lit: things a people could carry wherever it went.",
-          "posen"
+          "The letters and the feast",
+          "The letter from Jerusalem opens with a blessing for the Jews of Egypt. It asks God to remember His covenant with Abraham, Isaac and Jacob, and to give them a heart to serve Him. It remembers the burned gate and the blood shed in Judea, then the offering, the lamps and the bread set out before God. It asks them to keep the festival in Kislev.",
+          "2:1"
+        ],
+        [
+          "Books gathered after the war",
+          "The letter remembers Jeremiah giving the exiles the law so they would keep it in their hearts. It says he hid the tent, the ark and the incense altar in a cave, to remain hidden until God gathers His people. It recalls Nehemiah collecting books and says Judah likewise gathered the books scattered in the war. The writers offer to send them to Egypt if asked.",
+          "2:2"
         ],
         [
           "The festival of Lights",
-          "Writing in the first century CE, the historian Josephus calls the festival Lights, because freedom to worship had shone upon the Jews when they least expected it. He says nothing of the oil. His account leans on First Maccabees, but it shows the name the festival already carried in his day.",
+          "Josephus recounts the restoration of sacrifice and the eight days of celebration. He says the feast is called Lights, and supposes the name came from the unexpected recovery of the freedom to worship.",
           "josephus"
         ],
         [
-          "A candle in the window",
-          "A candle in a window is a different kind of declaration from a royal decree. It belongs to a family, not a ruler. Jews carried Hanukkah to lands far from Judea, through times when they could celebrate openly and times when, the Talmud says, it was enough to set the lamp on the table, away from hostile eyes. The ritual takes a few minutes and needs no army. It joins every home that keeps it to the moment worship was restored after persecution.",
+          "The lamps at the doorway",
+          "The rabbis tell of the sealed jar in Shabbat 21b. The same passage places the lamp at the outside entrance of a house, or in a window for someone living upstairs. In a time of danger it says that putting the lamp on the table is enough.",
           "talmud"
         ],
         [
-          "A prayer that names no general",
-          "On Hanukkah, Jews add Al HaNissim to their prayers. It thanks God for delivering the strong into the hands of the weak, the many into the hands of the few. It names Mattathias and his sons. It does not praise their generalship. In the memory the rabbis chose to keep, the hero of Hanukkah is not an army. It is the God who saved, and a people who would not let go.",
+          "Thanksgiving",
+          "Al HaNissim recalls the attempt to make Israel forget the Torah and leave its statutes. It thanks God for handing the mighty to the weak and the many to the few. It recalls the return to the sanctuary, its cleansing, the lamps and the appointment of eight days for thanksgiving and praise.",
           "alhanissim"
         ],
         [
-          "Remember with open eyes",
-          "We have walked through a divided Jerusalem, a cruel persecution, the courage of martyrs and fighters, compromise, victory and loss. None of it needs to be erased to honor the Maccabim. They did not reject every idea from beyond Judea, and their victory did not make their heirs righteous. They affirmed something simpler and harder: no king has the right to erase a people and its covenant. Gratitude and judgment, triumph and mourning, can share a single memory."
-        ],
-        [
-          "Light the lamps",
-          "The brothers fought for the survival of Jewish life. The truest tribute to them is not to copy every choice they made. It is to continue the life they fought to protect. The kings are gone. The dynasty is gone. We are still here. It is time to light the lamps."
+          "The twenty-fifth of Kislev",
+          "Judah and his brothers and the whole assembly established the days of the dedication of the altar, beginning on the twenty-fifth of Kislev, to be kept for eight days every year with rejoicing.",
+          "1:4"
         ]
       ],
       "quote": [
@@ -1311,21 +1386,20 @@
         "dreidel"
       ],
       "refs": [
-        "talmud",
-        "oxford",
-        "rhyder",
+        "2:1",
+        "2:2",
         "josephus",
-        "genesis",
-        "posen",
-        "alhanissim"
+        "talmud",
+        "alhanissim",
+        "1:4",
+        "dreidel"
       ],
       "people": [],
       "direction": {
         "tone": "ember",
         "shots": {
-          "0": "dusk",
-          "4": "flame",
-          "2": "candles"
+          "3": "candles",
+          "4": "flame"
         },
         "pauses": [
           0,
@@ -1335,39 +1409,39 @@
         "quick": [],
         "lead": "flame",
         "rasterShots": {
-          "2": "generations-of-light"
+          "3": "generations-of-light"
         }
       }
     }
   ],
   "summary": [
     [
-      "An empire and a covenant",
-      "After Alexander, Judea fell under the Seleucid kings. Many Jews spoke Greek and kept the Torah. The trouble began when rivals for the high priesthood invited the king in."
+      "The high priesthood",
+      "Jason bought the high priesthood from Antiochus and set up a gymnasium in Jerusalem. Menelaus outbid him. When a false report came that the king had died, Jason attacked Jerusalem and killed his fellow citizens. Antiochus took it for revolt, stormed the city and plundered the sanctuary."
     ],
     [
       "The persecution",
-      "In 167 BCE Antiochus IV burned Torah scrolls, banned Shabbat and circumcision, and defiled the Temple. Some chose death rather than betray their faith."
+      "The king forbade sacrifices at the Temple, Shabbat and circumcision. His officers burned scrolls of the Torah and killed women who had circumcised their sons. Second Maccabees tells how the scribe Eleazar and a mother and her seven sons died after refusing to eat pork."
     ],
     [
-      "The revolt",
-      "In Modi'in the priest Mattathias refused to sacrifice and fled to the hills with his sons. His son Judah, the Maccabee, beat army after army."
+      "Mattathias and his sons",
+      "Mattathias refused to sacrifice at Modi’in. He killed the Jew who stepped up to the altar and the king’s officer, tore down the altar and fled with John, Simon, Judah, Eleazar and Jonathan. His followers defended themselves on Shabbat after families were slaughtered in hiding, and forcibly circumcised boys they found uncircumcised. Mattathias charged Simon with counsel and Judah with command."
     ],
     [
-      "The first Hanukkah",
-      "In 164 BCE they cleansed the Temple, built a new altar and celebrated for eight days. Centuries later the Talmud told of one jar of oil that burned for eight (Shabbat 21b)."
+      "The dedication",
+      "After victories at Emmaus and Beth Zur, Judah and his brothers went up to the ruined sanctuary. The priests put the old altar stones aside until a prophet should come, built a new altar and lit the lamps. They dedicated the altar on the twenty-fifth of Kislev and established eight days of rejoicing. Second Maccabees remembers branches and palms and a celebration like Sukkot."
     ],
     [
-      "The cost",
-      "The war went on. Judah's brother Eleazar died beneath a war elephant. Judah himself fell at Elasa in 160 BCE."
+      "Eleazar and Judah",
+      "Simon brought Jews from Galilee to Judea. Judah and Jonathan fought in Gilead and brought families home from across the Jordan. At Beth Zechariah, Eleazar killed a royal war elephant and died beneath it. Judah later defeated Nicanor, whose head and right hand were displayed at Jerusalem. Judah fell at Elasa. Jonathan and Simon buried him at Modi’in."
     ],
     [
-      "Independence",
-      "His brothers Jonathan and Simon fought and bargained on. In 142 BCE, First Maccabees says, the yoke of the nations was lifted from Israel."
+      "John, Jonathan and Simon",
+      "The sons of Jambri seized John and killed him. Jonathan and Simon struck their wedding party in revenge. Jonathan became high priest under Alexander Balas. Tryphon trapped him at Ptolemais and killed him even after Simon sent money and two of Jonathan’s sons. Simon brought his bones to Modi’in and built a monument for his parents and brothers."
     ],
     [
-      "What we remember",
-      "The kings are gone, and so is the dynasty. The lamps remain, and with them a simple claim: a people has the right to remain itself."
+      "Simon and his sons",
+      "Demetrius lifted the tribute and Simon took the Jerusalem citadel after a siege. The assembly named him leader and high priest until a faithful prophet should arise. Years later, his son-in-law Ptolemy killed him and two of his sons at a banquet. A runner reached Simon’s son John in time to warn him. First Maccabees ends with John’s succession."
     ]
   ],
   "toddler": [

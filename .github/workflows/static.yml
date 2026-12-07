@@ -25,6 +25,8 @@ jobs:
         run: |
           mkdir -p _site/assets/art
           cp index.html _site/
+          mkdir -p _site/sources
+          cp sources/*.txt _site/sources/
           cp assets/sefaria-powered.png _site/assets/
           mkdir -p _site/assets/historical
           cp assets/historical/*.webp assets/historical/sources.json _site/assets/historical/

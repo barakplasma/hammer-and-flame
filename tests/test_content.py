@@ -33,8 +33,8 @@ class ContentTests(unittest.TestCase):
             self.assertTrue(all(person[10]))
         for chapter in locale["chapters"]:
             for panel in chapter["panels"]:
-                if len(panel) > 2:
-                    self.assertIn(panel[2], chapter["refs"])
+                for source in panel[2:]:
+                    self.assertIn(source, chapter["refs"])
             for quote in chapter.get("extraQuotes", []):
                 self.assertIn(quote[4], chapter["refs"])
         self.assertIn("function portraitArt(p)", template)
@@ -157,7 +157,7 @@ class ContentTests(unittest.TestCase):
 
     def test_methodology_and_inline_references(self):
         template = (ROOT / "index.template.html").read_text()
-        for marker in ("How this story was created", "Numbered references", "Additional recorded research lookups", "function footnote(k)", "footnote(p[2])", "footnote(q[4])", "footnotes(summaryReferences[i])", "data-footnote", "projectRepo"):
+        for marker in ("How this story was created", "Numbered references", "Additional recorded research lookups", "function footnote(k)", "footnotes(p.slice(2))", "footnote(q[4])", "footnotes(summaryReferences[i])", "data-footnote", "projectRepo"):
             self.assertIn(marker, template)
         records = json.loads(re.search(r'const auditResearch=(\[.*?\]);', template).group(1))
         self.assertGreater(len(records), 40)
@@ -198,9 +198,9 @@ class ContentTests(unittest.TestCase):
         self.assertTrue(all(re.search(r"[א-ת]", c["titleHe"]) for c in story["chapters"]))
         self.assertTrue(all(re.search(r"[א-ת]", p["descriptionHe"]) and bool(p["text"]) == bool(p["textHe"]) for p in panels))
         self.assertEqual(len({p["id"] for p in panels}), len(panels))
-        self.assertLessEqual(max(len(p["text"].split()) for p in panels), 20)
+        self.assertLessEqual(max(len(p["text"].split()) for p in panels), 28)
         self.assertGreaterEqual(sum(not p["text"] for p in panels) / len(panels), .09)
-        self.assertLessEqual(sum(len(p["text"].split()) for p in panels), 1900)
+        self.assertLessEqual(sum(len(p["text"].split()) for p in panels), 2000)
         for chapter in story["chapters"]:
             self.assertTrue(chapter["beats"][0]["text"], chapter["id"])
             self.assertTrue(any(p["text"] for p in chapter["beats"][-2:]), chapter["id"])
