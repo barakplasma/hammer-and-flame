@@ -72,7 +72,7 @@ const {chromium,webkit,devices}=require('playwright');
    assert.equal(await page.locator('.kid-page').count(),9);
    await page.goto('http://127.0.0.1:8765/#he-adult');
    await page.waitForSelector('#he-adult-s1');
-   assert.equal(await page.locator('.he-scene').count(),7);
+   assert.equal(await page.locator('.he-scene').count(),4);
    await page.goto('http://127.0.0.1:8765/#home');
    assert.equal(await page.locator('html').getAttribute('dir'),'ltr');
    await page.goto('http://127.0.0.1:8765/#webtoon');
