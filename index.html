@@ -117,6 +117,11 @@ body:has(.floating-audio:not([hidden])) .shell{padding-bottom:calc(72px + env(sa
 .visual-image::before,.visual-image::after{content:"";position:absolute;inset-inline:0;height:clamp(12px,4vw,28px);z-index:1;pointer-events:none}
 .visual-image::before{inset-block-start:0;background:linear-gradient(to bottom,#141511,transparent)}
 .visual-image::after{inset-block-end:0;background:linear-gradient(to top,#141511,transparent)}
+.visual-strip{--panel-blend:clamp(12px,4vw,28px)}
+.visual-beat.gutter-close:has(+ .visual-beat){margin-block-end:calc(-1 * var(--panel-blend))}
+.visual-beat.gutter-close:has(+ .visual-beat) .visual-image::after,
+.visual-beat.gutter-close + .visual-beat .visual-image::before{display:none}
+.visual-beat.gutter-close + .visual-beat .visual-image{mask-image:linear-gradient(to bottom,transparent,#000 var(--panel-blend))}
 .visual-image .raster-shell,.visual-image .raster-art{height:100%}
 .visual-image .raster-art img:not([hidden]){min-height:100%;object-fit:cover}
 .visual-caption{z-index:2;justify-self:center;align-self:end;width:min(37ch,calc(100% - 1rem));max-width:none;margin:.5rem auto!important;padding:.55rem .8rem;background:#151713f2;border-radius:.25rem;color:#fff8e9;font-size:clamp(1rem,4vw,1.18rem);font-weight:400;line-height:1.45;text-align:start;text-wrap:pretty}
