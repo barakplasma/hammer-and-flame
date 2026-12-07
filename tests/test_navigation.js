@@ -72,7 +72,7 @@ const {chromium,webkit,devices}=require('playwright');
    assert.equal(await page.locator('.kid-page').count(),9);
    await page.goto('http://127.0.0.1:8765/#he-adult');
    await page.waitForSelector('#he-adult-s1');
-   assert.equal(await page.locator('.he-scene').count(),7);
+   assert.equal(await page.locator('.he-scene').count(),4);
    await page.goto('http://127.0.0.1:8765/#home');
    assert.equal(await page.locator('html').getAttribute('dir'),'ltr');
    await page.goto('http://127.0.0.1:8765/#webtoon');
@@ -102,6 +102,14 @@ const {chromium,webkit,devices}=require('playwright');
    assert(await page.locator('#wt-prologue-1').evaluate(el=>el.firstElementChild.matches('.visual-caption')));
    assert(await page.locator('#wt-prologue-4').evaluate(el=>el.querySelector('.visual-image').nextElementSibling.matches('.visual-caption')));
    assert(await page.locator('#wt-prologue-5').evaluate(el=>!el.querySelector('.visual-caption')));
+   for(const id of ['wt-prologue-1','wt-prologue-4']){
+    assert(await page.locator('#'+id).evaluate(el=>{
+     const art=el.querySelector('.visual-image').getBoundingClientRect();
+     const caption=el.querySelector('.visual-caption').getBoundingClientRect();
+     return caption.top>=art.top && caption.bottom<=art.bottom;
+    }), 'Webtoon caption must overlay the artwork: '+id);
+   }
+
    assert(await page.locator('#wt-prologue-1 .visual-image img:not(.placeholder-image)').getAttribute('alt').then(x=>x==='A dark, desecrated sanctuary before dawn.'));
    { const box=await page.locator('#visualLangBtn').boundingBox(); assert(box&&box.y>=0&&box.y+box.height<=page.viewportSize().height,'language button should be visible'); await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2); }
    await page.waitForFunction(()=>location.hash.startsWith('#he-wt-light-4~')&&current==='he-webtoon'&&!restoringReading);

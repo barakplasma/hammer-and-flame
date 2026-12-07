@@ -11,11 +11,11 @@ python3 build.py
 python3 -m unittest discover -s tests -v
 ```
 
-Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then rebuild. Source-linked scene records have the shape `[heading, text, optionalSourceId]`.
+Edit `en.json`, `characters.json`, `battles.json` or `index.template.html`, then rebuild. Source-linked scene records have the shape `[heading, text, ...sourceIds]`.
 
 ## Editorial status
 
-- 16 chapters; 101 scenes; 6,714 main-narrative words; about 37 minutes at 180 words per minute, excluding optional biographies and reference reading.
+- 16 chapters; 116 scenes; approximately 7,700 main-narrative words; about 43 minutes at 180 words per minute, excluding optional biographies and reference reading.
 - 31 expanded character dossiers with distinct symbolic portraits, life and career, significance, uncertainties and source links; eight campaign dossiers; separate TL;DR and toddler editions.
 - Ancient texts, modern scholarly references, short original-language quotations, historical source notes.
 - Public-domain historical illustrations are credited individually. The engravings and accessible text descriptions are not archaeological reconstructions. Original painted comic art and complete Hebrew localization remain outstanding.
@@ -36,6 +36,8 @@ References to Sefaria texts show their textual citation inline. Sefaria Linker o
 See [art bible](docs/art-bible.md). The rendering pipeline supports local responsive 480px and 960px WebP illustrations, lazy loading, an explicit artwork manifest and accessible text descriptions. The first nine image pairs are committed and enabled in `assets/art/manifest.js`. For future batches, add both WebP sizes for each ID and update the manifest; no HTML rebuild is needed for activating existing catalog IDs. The toddler art is intentionally separate.
 
 ## Source policy
+
+The two English Sefaria exports are available as [plain-text files with edition credits](sources/README.md).
 
 Use Sefaria first for Tanakh, rabbinic texts, 1–2 Maccabees and Josephus. Prefer Jewish translations when available (including the Kahana Hebrew edition of 1 Maccabees); Sefaria may also host non-Jewish translations, whose provenance should be checked before quoting. For ancient Greek wording, use academic critical editions or scholarly digital transcriptions. Use Jewish historical scholarship, Israeli institutions and other academic sources for historical context. Do not cite Catholic or other Christian religious websites for biblical or Jewish religious texts. The project's English narrative and short original-language quotations are distinct from linked translations.
 
