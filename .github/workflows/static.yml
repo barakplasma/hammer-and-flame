@@ -33,6 +33,8 @@ jobs:
           cp assets/art/*.webp assets/art/manifest.js _site/assets/art/
           mkdir -p _site/assets/webtoon
           cp assets/webtoon/*.webp assets/webtoon/manifest.js assets/webtoon/manifest.json _site/assets/webtoon/
+          mkdir -p _site/assets/maps
+          cp assets/maps/*.webp _site/assets/maps/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
