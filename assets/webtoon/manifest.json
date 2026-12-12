@@ -308,15 +308,15 @@
     "sha256": "176eb5716c49e48731e2243137c70cfa139becf169bde7b4b1ca284b26c866b6"
   },
   "v-prayer": {
-    "id": "7vwe06ymj9rmy0d24d5abcqf4m",
-    "model": "black-forest-labs/flux-kontext-pro",
+    "id": "exec-074f2a6c-edfa-45d1-8b95-1fd35bb6ca33",
+    "model": "OpenAI ImageGen",
     "type": "vertical narrative illustration",
     "source": "assets/art/mizpah-prayer-480.webp",
-    "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
-    "note": "Generated artistic interpretation, not an archaeological reconstruction.",
-    "width": 752,
-    "height": 1392,
-    "sha256": "d71f07586e89114e03d88d77122c3eb6031007945cb7f29a35c0b1c4cfeaa2ae"
+    "description": "At Mizpah, Judeans in sackcloth pray with open hands around an unfurled Torah scroll.",
+    "note": "Illustration based on 1 Maccabees 3:46–54. Generated using the previous v-prayer.webp panel as a reference.",
+    "width": 800,
+    "height": 1421,
+    "sha256": "e5c04f0d58f4699ff230c27bcc574bea51ce5354f4c0ef861f782e2f3e7d62d8"
   },
   "v-camp": {
     "id": "v3ncv98n95rmt0d24d5tnk2v48",

@@ -812,13 +812,13 @@
         {
           "id": "emmaus-3",
           "key": "v-prayer",
-          "text": "Judah reminded his followers of the deliverance of Israel from Egypt, according to First Maccabees.",
-          "description": "Close portrait of a worshipper with closed eyes and hands raised in prayer.",
-          "source": "1:4",
+          "text": "They opened the book of the Law and cried to Heaven. How could they stand without God’s help?",
+          "description": "At Mizpah, Judeans in sackcloth pray with open hands around an unfurled Torah scroll.",
+          "source": "1:3",
           "shape": "portrait",
           "pause": "normal",
-          "textHe": "לפי ספר מקבים א׳, הזכיר יהודה לאנשיו את הצלת ישראל ממצרים.",
-          "descriptionHe": "דיוקן מתפלל בעיניים עצומות ובידיים מורמות.",
+          "textHe": "הם פתחו את ספר התורה וזעקו לשמים. איך יעמדו בלי עזרת אלוהים?",
+          "descriptionHe": "במצפה מתפללים בני יהודה לבושי שק, בידיים פתוחות, סביב ספר תורה פרוש.",
           "captionPosition": "after",
           "gutter": "close"
         },
