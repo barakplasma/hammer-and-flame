@@ -850,7 +850,7 @@ function showMap(selected){
  for(const lon of [34.5,34.75,35,35.25,35.5])L.polyline([[judeaBounds[0][0],lon],[judeaBounds[1][0],lon]],{color:'#7b704e',weight:1,opacity:.28,dashArray:'2 5',interactive:false}).addTo(map);
  L.control.scale({imperial:false,maxWidth:90}).addTo(map);
  L.circleMarker([31.778,35.235],{radius:4,color:'#fff',weight:1,fillColor:'#292417',fillOpacity:1,interactive:false}).addTo(map);
- for(const [point,label,style] of [[[31.778,35.253],'Jerusalem','map-city-label'],[[31.99,34.48],'Mediterranean','map-water-label'],[[31.56,35.46],'Dead Sea','map-water-label']]){
+ for(const [point,label,style] of [[[31.778,35.253],'Jerusalem','map-city-label'],[[31.84,34.42],'Mediterranean','map-water-label'],[[31.56,35.36],'Dead Sea','map-water-label']]){
   L.marker(point,{interactive:false,keyboard:false,icon:L.divIcon({className:style,html:label,iconSize:[0,18],iconAnchor:[0,9]})}).addTo(map);
  }
  battles.forEach((b,i)=>{
