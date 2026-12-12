@@ -37,7 +37,7 @@ See [art bible](docs/art-bible.md). The rendering pipeline supports local respon
 
 ## Source policy
 
-The two English Sefaria exports are available as [plain-text files with edition credits](sources/README.md).
+Complete English and Hebrew editions of both books and the English Sefaria excerpts are available with [edition credits](sources/README.md).
 
 Use Sefaria first for Tanakh, rabbinic texts, 1–2 Maccabees and Josephus. Prefer Jewish translations when available (including the Kahana Hebrew edition of 1 Maccabees); Sefaria may also host non-Jewish translations, whose provenance should be checked before quoting. For ancient Greek wording, use academic critical editions or scholarly digital transcriptions. Use Jewish historical scholarship, Israeli institutions and other academic sources for historical context. Do not cite Catholic or other Christian religious websites for biblical or Jewish religious texts. The project's English narrative and short original-language quotations are distinct from linked translations.
 
