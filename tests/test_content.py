@@ -125,7 +125,7 @@ class ContentTests(unittest.TestCase):
         for key in ids:
             self.assertEqual(catalog[key]["type"], "storybook")
             self.assertTrue((ROOT / "assets/art" / f"{key}-480.webp").is_file())
-        self.assertIn("rasterArt(toddlerArtwork[i]", template)
+        self.assertIn("(kids?toddlerArtwork:summaryArtwork)[i]", template)
 
     def test_all_character_cards_have_art(self):
         template = (ROOT / "index.template.html").read_text()
@@ -157,7 +157,7 @@ class ContentTests(unittest.TestCase):
 
     def test_methodology_and_inline_references(self):
         template = (ROOT / "index.template.html").read_text()
-        for marker in ("How this story was created", "Numbered references", "Additional recorded research lookups", "function footnote(k)", "footnotes(p.slice(2))", "footnote(q[4])", "footnotes(summaryReferences[i])", "data-footnote", "projectRepo"):
+        for marker in ("How this story was created", "Numbered references", "Additional recorded research lookups", "function footnote(k)", "footnotes(p.slice(2))", "footnote(q[4])", "footnotes(refs)", "data-footnote", "projectRepo"):
             self.assertIn(marker, template)
         records = json.loads(re.search(r'const auditResearch=(\[.*?\]);', template).group(1))
         self.assertGreater(len(records), 40)
