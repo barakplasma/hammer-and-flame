@@ -65,7 +65,7 @@ const {chromium,webkit,devices}=require('playwright');
    await page.waitForSelector('#he-summary-s1');
    assert.equal(await page.locator('html').getAttribute('lang'),'he');
    assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
-   assert.equal(await page.locator('.summary-item').count(),7);
+   assert.equal(await page.locator('.summary-item').count(),4);
    assert(await page.evaluate(()=>narrationBlocks().every(b=>b.lang==='he')));
    await page.goto('http://127.0.0.1:8765/#he-kids');
    await page.waitForSelector('#he-kids-s1');

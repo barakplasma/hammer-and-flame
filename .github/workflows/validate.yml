@@ -34,4 +34,5 @@ jobs:
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium webkit
           python -m http.server 8765 --bind 127.0.0.1 &
+          curl --fail --silent --show-error --retry 5 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null
           node tests/test_navigation.js
